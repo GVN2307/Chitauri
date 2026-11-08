@@ -1,67 +1,58 @@
-# Rust build artifacts
-target/
-**/target/
-**/*.rs.bk
-Cargo.lock.bk
+# Dependencies & Package Managers
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
 
-# Flutter build artifacts
-chitauri_flutter/build/
-**/build/
-chitauri_flutter/.dart_tool/
-**/.dart_tool/
-chitauri_flutter/.flutter-plugins
-chitauri_flutter/.flutter-plugins-dependencies
-chitauri_flutter/.pub-cache/
-chitauri_flutter/.pub/
-
-# Android build & secrets
-**/.gradle/
-**/local.properties
-**/android/app/debug/
-**/android/app/profile/
-**/android/app/release/
-*.keystore
+# Build & Bundler outputs
 dist/
-**/dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+app/build/
 *.apk
 *.aab
-*.zip
 
-# Python cache & virtual environments
-app_venv/
+# Archives & Large binaries (>50MB safe)
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.iso
+*.bin
+*.onnx
+*.pt
+*.safetensors
+Mobile app.zip
+candidates.jsonl.gz
+
+# Environment & Credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+secrets.json
+credentials.json
+serviceAccountKey.json
+auth.json
+token.json
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Python
 venv/
+.venv/
 env/
 __pycache__/
 *.pyc
-*.pyo
 
-# Temp / test captures
-screen*.png
-*screen*.png
-proof_*.png
-running_app.png
-scratch*.m4a
-*.tmp
-*.part
-*.ytdl
-
-# Whitelist official showcase screenshots for GitHub documentation
-!screenshot_1_search.png
-!screenshot_2_library.png
-!screenshot_3_player.png
-!screenshot_4_profile.png
-!screenshot_desktop_search.png
-!screenshot_desktop_library.png
-!screenshot_desktop_player.png
-
-# IDE & OS
+# Rust / Dart / Java / IDE
+target/
+.dart_tool/
 .idea/
 .vscode/
-*.iml
-.DS_Store
-Thumbs.db
 *.log
-
-node_modules/
-.env
-.venv/
