@@ -77,43 +77,45 @@ class OpenCatalogService {
         endpoints.addAll([
           {'country': 'IN', 'term': 'Telugu Hits', 'lang': 'telugu'},
           {'country': 'IN', 'term': 'Telugu Cinema 2024', 'lang': 'telugu'},
-          {'country': 'IN', 'term': 'Ilaiyaraaja Telugu', 'lang': 'telugu'},
-          {'country': 'IN', 'term': 'M.M. Keeravani Telugu', 'lang': 'telugu'},
-          {'country': 'IN', 'term': 'Thaman S Telugu', 'lang': 'telugu'},
-          {'country': 'IN', 'term': 'Devi Sri Prasad Telugu', 'lang': 'telugu'},
-          {'country': 'IN', 'term': 'Sid Sriram Telugu', 'lang': 'telugu'},
+          {'country': 'IN', 'term': 'Telugu Melody Songs', 'lang': 'telugu'},
+          {'country': 'IN', 'term': 'Telugu Classics', 'lang': 'telugu'},
+          {'country': 'IN', 'term': 'Telugu Folk Songs', 'lang': 'telugu'},
         ]);
       }
 
       if (language == 'tamil' || language == 'all') {
         endpoints.addAll([
           {'country': 'IN', 'term': 'Tamil Hits', 'lang': 'tamil'},
-          {'country': 'IN', 'term': 'Anirudh Tamil', 'lang': 'tamil'},
-          {'country': 'IN', 'term': 'A.R. Rahman Tamil', 'lang': 'tamil'},
+          {'country': 'IN', 'term': 'Tamil Cinema 2024', 'lang': 'tamil'},
+          {'country': 'IN', 'term': 'Tamil Melody Songs', 'lang': 'tamil'},
+          {'country': 'IN', 'term': 'Tamil Classics', 'lang': 'tamil'},
         ]);
       }
 
       if (language == 'malayalam' || language == 'all') {
         endpoints.addAll([
           {'country': 'IN', 'term': 'Malayalam Hits', 'lang': 'malayalam'},
-          {'country': 'IN', 'term': 'Sushin Shyam Malayalam', 'lang': 'malayalam'},
-          {'country': 'IN', 'term': 'Hesham Abdul Wahab Malayalam', 'lang': 'malayalam'},
+          {'country': 'IN', 'term': 'Malayalam Cinema 2024', 'lang': 'malayalam'},
+          {'country': 'IN', 'term': 'Malayalam Melody', 'lang': 'malayalam'},
+          {'country': 'IN', 'term': 'Malayalam Classics', 'lang': 'malayalam'},
         ]);
       }
 
       if (language == 'kannada' || language == 'all') {
         endpoints.addAll([
           {'country': 'IN', 'term': 'Kannada Hits', 'lang': 'kannada'},
-          {'country': 'IN', 'term': 'KGF Kannada', 'lang': 'kannada'},
-          {'country': 'IN', 'term': 'Ajaneesh Loknath Kannada', 'lang': 'kannada'},
+          {'country': 'IN', 'term': 'Kannada Cinema 2024', 'lang': 'kannada'},
+          {'country': 'IN', 'term': 'Kannada Melody', 'lang': 'kannada'},
+          {'country': 'IN', 'term': 'Kannada Classics', 'lang': 'kannada'},
         ]);
       }
 
       if (language == 'hindi' || language == 'all') {
         endpoints.addAll([
           {'country': 'IN', 'term': 'Bollywood Hits', 'lang': 'hindi'},
-          {'country': 'IN', 'term': 'Arijit Singh Hindi', 'lang': 'hindi'},
-          {'country': 'IN', 'term': 'Pritam Hindi', 'lang': 'hindi'},
+          {'country': 'IN', 'term': 'Bollywood 2024', 'lang': 'hindi'},
+          {'country': 'IN', 'term': 'Hindi Melody Songs', 'lang': 'hindi'},
+          {'country': 'IN', 'term': 'Hindi Classics', 'lang': 'hindi'},
         ]);
       }
 
@@ -191,8 +193,8 @@ class OpenCatalogService {
   TeluguSong? parseItunesTrack(Map<dynamic, dynamic> item, String lang) {
     final trackId = item['trackId']?.toString().trim();
     final trackName = item['trackName']?.toString().trim();
-    final artistName = item['artistName']?.toString().trim() ?? 'Music Artist';
-    if (trackId == null || trackName == null || trackName.isEmpty) return null;
+    final artistName = item['artistName']?.toString().trim() ?? '';
+    if (trackId == null || trackName == null || trackName.isEmpty || artistName.isEmpty) return null;
 
     final rawCollection = item['collectionName']?.toString() ?? '';
     final cleanCollection = rawCollection
@@ -251,7 +253,11 @@ class OpenCatalogService {
     return TeluguSong(
       id: 'itunes_${lang}_$trackId',
       title: trackName,
-      movie: cleanCollection.isNotEmpty ? cleanCollection : (lang == 'english' ? 'Global Single' : 'Telugu Track'),
+      movie: cleanCollection.isNotEmpty
+          ? cleanCollection
+          : (lang == 'english'
+              ? 'Global Single'
+              : (lang.isNotEmpty ? '${lang[0].toUpperCase()}${lang.substring(1)} Track' : 'Cinema Track')),
       year: year,
       decade: decade,
       composer: singers.isNotEmpty ? singers.first : artistName,

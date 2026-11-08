@@ -276,7 +276,17 @@ class TeluguSong {
   /// Compact era badge for card UI: "1991 • Aditya 369"
   String get eraBadge => movie.isNotEmpty ? '$year • $movie' : '$year • $composer';
 
-  /// Formatted subtitle: "Ilaiyaraaja • S. P. Balasubrahmanyam, Jikki"
+  /// Validates that song metadata contains real title, composer, and valid release year
+  bool get isValidSong =>
+      title.isNotEmpty &&
+      composer.isNotEmpty &&
+      composer.toLowerCase() != 'unknown' &&
+      composer.toLowerCase() != 'unknown composer' &&
+      composer.toLowerCase() != 'sri' &&
+      year >= 1950 &&
+      year <= 2030;
+
+  /// Formatted subtitle: "Composer • Singers"
   String get subtitle {
     final s = singers.isNotEmpty ? singers.join(', ') : '';
     if (s.isNotEmpty && s != composer) {

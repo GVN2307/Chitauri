@@ -1,8 +1,8 @@
 [
   {
     "id": "tel_2012_abrpbrr_1143",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2012,
     "decade": "2010s",
     "composer": "Varikuppala Yadagiri",
@@ -76,8 +76,8 @@
   },
   {
     "id": "tel_2012_fbrebrb_1129",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2012,
     "decade": "2010s",
     "composer": "C. R. Subbaraman",
@@ -436,8 +436,8 @@
   },
   {
     "id": "tel_2016_fbrebrb_1302",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2016,
     "decade": "2010s",
     "composer": "Ghibran Vaibodha",
@@ -541,8 +541,8 @@
   },
   {
     "id": "tel_2019_jbrubrl_1467",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2019,
     "decade": "2010s",
     "composer": "Aadi Saikumar",
@@ -601,8 +601,8 @@
   },
   {
     "id": "tel_2011_mbrabry_1101",
-    "title": "M<br>A<br>Y (Original Soundtrack)",
-    "movie": "M<br>A<br>Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2011,
     "decade": "2010s",
     "composer": "Sukumar",
@@ -706,8 +706,8 @@
   },
   {
     "id": "tel_2014_dbrebrc_1251",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2014,
     "decade": "2010s",
     "composer": "Mahesh Shankar",
@@ -721,8 +721,8 @@
   },
   {
     "id": "tel_2015_fbrebrb_1258",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2015,
     "decade": "2010s",
     "composer": "M. M. Srilekha",
@@ -766,8 +766,8 @@
   },
   {
     "id": "tel_2018_abrubrg_1374",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2018,
     "decade": "2010s",
     "composer": "Ramajogayya Sastry",
@@ -871,8 +871,8 @@
   },
   {
     "id": "tel_2010_dbrebrc_1087",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2010,
     "decade": "2010s",
     "composer": "Shaan Rahman",
@@ -925,21 +925,6 @@
       "Ramesh Naidu"
     ],
     "mood": "Romantic",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2012_abrubrg_1152",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
-    "year": 2012,
-    "decade": "2010s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
     "popularity": 94,
     "language": "telugu",
     "bannerUrl": null
@@ -1051,8 +1036,8 @@
   },
   {
     "id": "tel_2016_jbrubrl_1324",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2016,
     "decade": "2010s",
     "composer": "Bappi Lahiri",
@@ -1125,21 +1110,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2018_dbrebrc_1386",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 2018,
-    "decade": "2010s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2019_guna369_632",
     "title": "Guna 369 (Original Soundtrack)",
     "movie": "Guna 369",
@@ -1186,8 +1156,8 @@
   },
   {
     "id": "tel_2019_dbrebrc_1489",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2019,
     "decade": "2010s",
     "composer": "B. Narsing Rao",
@@ -1351,8 +1321,8 @@
   },
   {
     "id": "tel_2015_jbrabrn_1255",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2015,
     "decade": "2010s",
     "composer": "Sirpy",
@@ -1426,8 +1396,8 @@
   },
   {
     "id": "tel_2017_dbrebrc_1437",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2017,
     "decade": "2010s",
     "composer": "R. Govardhanam",
@@ -1553,21 +1523,6 @@
     "composer": "Shekar Chandra",
     "singers": [
       "Shekar Chandra"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2010_nagamani_697",
-    "title": "Nagamani (Original Soundtrack)",
-    "movie": "Nagamani",
-    "year": 2010,
-    "decade": "2010s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
     ],
     "mood": "Romantic",
     "popularity": 92,
@@ -1711,8 +1666,8 @@
   },
   {
     "id": "tel_2011_obrcbrt_1119",
-    "title": "O<br>C<br>T (Original Soundtrack)",
-    "movie": "O<br>C<br>T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2011,
     "decade": "2010s",
     "composer": "Shankar–Jaikishan",
@@ -1868,21 +1823,6 @@
     "composer": "Ravi",
     "singers": [
       "Ravi"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2012_13_1126",
-    "title": "13 (Original Soundtrack)",
-    "movie": "13",
-    "year": 2012,
-    "decade": "2010s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
     ],
     "mood": "Melody",
     "popularity": 92,
@@ -2296,8 +2236,8 @@
   },
   {
     "id": "tel_2016_obrcbrt_1332",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2016,
     "decade": "2010s",
     "composer": "V. Nagayya",
@@ -2416,8 +2356,8 @@
   },
   {
     "id": "tel_2017_mbrabrr_1401",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2017,
     "decade": "2010s",
     "composer": "M. S. Viswanathan",
@@ -2776,8 +2716,8 @@
   },
   {
     "id": "tel_2012_mbrabrr_1137",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2012,
     "decade": "2010s",
     "composer": "G. K. Venkatesh",
@@ -3061,8 +3001,8 @@
   },
   {
     "id": "tel_2010_nbrobrv_1086",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2010,
     "decade": "2010s",
     "composer": "A. R. Rahman",
@@ -3166,8 +3106,8 @@
   },
   {
     "id": "tel_2013_dbrebrc_1203",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2013,
     "decade": "2010s",
     "composer": "Ramesh Naidu",
@@ -3421,8 +3361,8 @@
   },
   {
     "id": "tel_2011_jbrubrl_1108",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2011,
     "decade": "2010s",
     "composer": "Ravi",
@@ -3541,8 +3481,8 @@
   },
   {
     "id": "tel_2014_mbrabrr_1221",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2014,
     "decade": "2010s",
     "composer": "P.V.R. Raja",
@@ -3556,8 +3496,8 @@
   },
   {
     "id": "tel_2015_nbrobrv_1290",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2015,
     "decade": "2010s",
     "composer": "C. N. Pandurangan",
@@ -3736,8 +3676,8 @@
   },
   {
     "id": "tel_2013_jbrubrn_1185",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2013,
     "decade": "2010s",
     "composer": "Sai Karthik",
@@ -3916,8 +3856,8 @@
   },
   {
     "id": "tel_2019_mbrabry_1458",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2019,
     "decade": "2010s",
     "composer": "Kalyani Malik",
@@ -4036,8 +3976,8 @@
   },
   {
     "id": "tel_2013_mbrabrr_1171",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2013,
     "decade": "2010s",
     "composer": "Ghantasala",
@@ -4051,8 +3991,8 @@
   },
   {
     "id": "tel_2013_jbrubrl_1188",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2013,
     "decade": "2010s",
     "composer": "M. M. Keeravani",
@@ -4103,21 +4043,6 @@
     "composer": "S. Thaman",
     "singers": [
       "S. Thaman"
-    ],
-    "mood": "Melody",
-    "popularity": 87,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2015_noothilokappalu_578",
-    "title": "Noothi Lo Kappalu (Original Soundtrack)",
-    "movie": "Noothi Lo Kappalu",
-    "year": 2015,
-    "decade": "2010s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
     ],
     "mood": "Melody",
     "popularity": 87,
@@ -4291,8 +4216,8 @@
   },
   {
     "id": "tel_2019_fbrebrb_1444",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2019,
     "decade": "2010s",
     "composer": "Vinod Kumar Alva",
@@ -4381,8 +4306,8 @@
   },
   {
     "id": "tel_2011_jbrabrn_1089",
-    "title": "J<br/>A<br/>N (Original Soundtrack)",
-    "movie": "J<br/>A<br/>N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2011,
     "decade": "2010s",
     "composer": "Rahul Raj",
@@ -4411,8 +4336,8 @@
   },
   {
     "id": "tel_2014_obrcbrt_1248",
-    "title": "O<br/>C<br/>T (Original Soundtrack)",
-    "movie": "O<br/>C<br/>T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2014,
     "decade": "2010s",
     "composer": "Shakthikanth Karthick",
@@ -4486,8 +4411,8 @@
   },
   {
     "id": "tel_2016_dbrebrc_1339",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2016,
     "decade": "2010s",
     "composer": "G. V. Prakash Kumar",
@@ -4531,8 +4456,8 @@
   },
   {
     "id": "tel_2017_abrubrg_1419",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2017,
     "decade": "2010s",
     "composer": "Sukumar Writings",
@@ -4576,8 +4501,8 @@
   },
   {
     "id": "tel_2018_sbrebrpbr_1378",
-    "title": "S<br />E<br />P<br /> (Original Soundtrack)",
-    "movie": "S<br />E<br />P<br />",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2018,
     "decade": "2010s",
     "composer": "Shakthikanth Karthick",
@@ -4598,36 +4523,6 @@
     "composer": "Sunil Kashyap",
     "singers": [
       "Sunil Kashyap"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2010_sadhyam_197",
-    "title": "Sadhyam (Original Soundtrack)",
-    "movie": "Sadhyam",
-    "year": 2010,
-    "decade": "2010s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2010_kalavarking_248",
-    "title": "Kalavar King (Original Soundtrack)",
-    "movie": "Kalavar King",
-    "year": 2010,
-    "decade": "2010s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
     ],
     "mood": "Melody",
     "popularity": 85,
@@ -5671,8 +5566,8 @@
   },
   {
     "id": "tel_2014_mbrabry_1228",
-    "title": "M<br/>A<br/>Y (Original Soundtrack)",
-    "movie": "M<br/>A<br/>Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2014,
     "decade": "2010s",
     "composer": "Manu Ramesan",
@@ -5926,8 +5821,8 @@
   },
   {
     "id": "tel_2014_abrubrg_1239",
-    "title": "A<br/>U<br/>G (Original Soundtrack)",
-    "movie": "A<br/>U<br/>G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2014,
     "decade": "2010s",
     "composer": "S. V. Krishna Reddy",
@@ -5986,8 +5881,8 @@
   },
   {
     "id": "tel_2015_dbrebrc_1294",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2015,
     "decade": "2010s",
     "composer": "Chakri",
@@ -6121,8 +6016,8 @@
   },
   {
     "id": "tel_2018_mbrabry_1363",
-    "title": "M<br/>A<br/>Y (Original Soundtrack)",
-    "movie": "M<br/>A<br/>Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2018,
     "decade": "2010s",
     "composer": "P. Adinarayana Rao",
@@ -6331,8 +6226,8 @@
   },
   {
     "id": "tel_2019_sbrebrp_1477",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2019,
     "decade": "2010s",
     "composer": "Aadi Saikumar",
@@ -6346,8 +6241,8 @@
   },
   {
     "id": "tel_2011_mbrabrr_1096",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2011,
     "decade": "2010s",
     "composer": "T. K. Ramamoorthy",
@@ -6571,8 +6466,8 @@
   },
   {
     "id": "tel_2019_jbrabrn_1440",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2019,
     "decade": "2010s",
     "composer": "Ilaiyaraaja",
@@ -6751,8 +6646,8 @@
   },
   {
     "id": "tel_2014_abrpbrr_1224",
-    "title": "A<br/>P<br/>R (Original Soundtrack)",
-    "movie": "A<br/>P<br/>R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2014,
     "decade": "2010s",
     "composer": "S. A. Rajkumar",
@@ -6886,8 +6781,8 @@
   },
   {
     "id": "tel_2010_mbrabrr_1063",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2010,
     "decade": "2010s",
     "composer": "Raghu Kunche",
@@ -7081,8 +6976,8 @@
   },
   {
     "id": "tel_2013_mbrabry_1180",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2013,
     "decade": "2010s",
     "composer": "Kondapalli Dasaradh Kumar",
@@ -7216,8 +7111,8 @@
   },
   {
     "id": "tel_2018_abrpbrr_1359",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2018,
     "decade": "2010s",
     "composer": "B. Narsing Rao",
@@ -7230,24 +7125,9 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2019_pichhodu_1022",
-    "title": "Pichhodu (Original Soundtrack)",
-    "movie": "Pichhodu",
-    "year": 2019,
-    "decade": "2010s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 79,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2019_jbrubrn_1462",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2019,
     "decade": "2010s",
     "composer": "V. Nagayya",
@@ -7291,8 +7171,8 @@
   },
   {
     "id": "tel_2010_jbrubrn_1074",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2010,
     "decade": "2010s",
     "composer": "Puttaparthi Narayanacharyulu",
@@ -7336,8 +7216,8 @@
   },
   {
     "id": "tel_2013_abrubrg_1191",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2013,
     "decade": "2010s",
     "composer": "Koti",
@@ -7561,8 +7441,8 @@
   },
   {
     "id": "tel_2011_fbrebrb_1092",
-    "title": "F<br/>E<br/>B (Original Soundtrack)",
-    "movie": "F<br/>E<br/>B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2011,
     "decade": "2010s",
     "composer": "Yuvan Shankar Raja",
@@ -7606,8 +7486,8 @@
   },
   {
     "id": "tel_2012_mbrabry_1147",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2012,
     "decade": "2010s",
     "composer": "Sweekar Agasthi",
@@ -7741,8 +7621,8 @@
   },
   {
     "id": "tel_2017_sbrebrpbr_1422",
-    "title": "S<br />E<br />P<br /> (Original Soundtrack)",
-    "movie": "S<br />E<br />P<br />",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2017,
     "decade": "2010s",
     "composer": "Bheems Ceciroleo",
@@ -7771,8 +7651,8 @@
   },
   {
     "id": "tel_2012_nbrobrv_1158",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2012,
     "decade": "2010s",
     "composer": "Chirrantan Bhatt",
@@ -7891,8 +7771,8 @@
   },
   {
     "id": "tel_2015_jbrubrn_1275",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2015,
     "decade": "2010s",
     "composer": "Achu Rajamani",
@@ -7996,8 +7876,8 @@
   },
   {
     "id": "tel_2019_mbrabrr_1447",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2019,
     "decade": "2010s",
     "composer": "Vinod Kumar Alva",
@@ -8026,8 +7906,8 @@
   },
   {
     "id": "tel_2011_sbrebrp_1114",
-    "title": "S<br>E<br>P (Original Soundtrack)",
-    "movie": "S<br>E<br>P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2011,
     "decade": "2010s",
     "composer": "Ramajogayya Sastry",
@@ -8086,8 +7966,8 @@
   },
   {
     "id": "tel_2013_abrpbrr_1176",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2013,
     "decade": "2010s",
     "composer": "B. Gopalam",
@@ -8200,21 +8080,6 @@
       "S. Thaman"
     ],
     "mood": "Romantic",
-    "popularity": 75,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2019_yatra_484",
-    "title": "Yatra (Original Soundtrack)",
-    "movie": "Yatra",
-    "year": 2019,
-    "decade": "2010s",
-    "composer": "K",
-    "singers": [
-      "K"
-    ],
-    "mood": "Melody",
     "popularity": 75,
     "language": "telugu",
     "bannerUrl": null
@@ -8446,8 +8311,8 @@
   },
   {
     "id": "tel_2017_abrpbrr_1407",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2017,
     "decade": "2010s",
     "composer": "Sweekar Agasthi",
@@ -8536,8 +8401,8 @@
   },
   {
     "id": "tel_2010_sbrebrp_1081",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2010,
     "decade": "2010s",
     "composer": "Sashi Preetam",
@@ -8685,21 +8550,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2017_anandobrahma_359",
-    "title": "Anando Brahma (Original Soundtrack)",
-    "movie": "Anando Brahma",
-    "year": 2017,
-    "decade": "2010s",
-    "composer": "K",
-    "singers": [
-      "K"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2017_kaadhali_657",
     "title": "Kaadhali (Original Soundtrack)",
     "movie": "Kaadhali",
@@ -8761,8 +8611,8 @@
   },
   {
     "id": "tel_2019_obrcbrt_1480",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2019,
     "decade": "2010s",
     "composer": "Karthik Raja",
@@ -8881,8 +8731,8 @@
   },
   {
     "id": "tel_2013_jbrabrn_1161",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2013,
     "decade": "2010s",
     "composer": "Sam C. S.",
@@ -8941,8 +8791,8 @@
   },
   {
     "id": "tel_2016_abrubrg_1326",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2016,
     "decade": "2010s",
     "composer": "Laxmikant–Pyarelal",
@@ -9061,8 +8911,8 @@
   },
   {
     "id": "tel_2011_abrubrg_1110",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2011,
     "decade": "2010s",
     "composer": "Anup Rubens",
@@ -9151,8 +9001,8 @@
   },
   {
     "id": "tel_2017_jbrabrn_1392",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2017,
     "decade": "2010s",
     "composer": "Sunny M.R.",
@@ -9496,8 +9346,8 @@
   },
   {
     "id": "tel_2010_jbrubrl_1077",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2010,
     "decade": "2010s",
     "composer": "John Peter",
@@ -9526,8 +9376,8 @@
   },
   {
     "id": "tel_2013_sbrebrp_1194",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2013,
     "decade": "2010s",
     "composer": "Bappi Lahiri",
@@ -9886,8 +9736,8 @@
   },
   {
     "id": "tel_2018_nbrobrv_1384",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2018,
     "decade": "2010s",
     "composer": "Chandan Shetty",
@@ -10216,8 +10066,8 @@
   },
   {
     "id": "tel_2010_fbrebrb_1058",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2010,
     "decade": "2010s",
     "composer": "M. M. Keeravani",
@@ -10246,8 +10096,8 @@
   },
   {
     "id": "tel_2010_abrubrg_1079",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2010,
     "decade": "2010s",
     "composer": "Gopichand",
@@ -10336,8 +10186,8 @@
   },
   {
     "id": "tel_2011_dbrebrc_1121",
-    "title": "D<br>E<br>C (Original Soundtrack)",
-    "movie": "D<br>E<br>C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2011,
     "decade": "2010s",
     "composer": "Mahesh Shankar",
@@ -10876,8 +10726,8 @@
   },
   {
     "id": "tel_2015_abrpbrr_1268",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2015,
     "decade": "2010s",
     "composer": "Vidyasagar",
@@ -10981,8 +10831,8 @@
   },
   {
     "id": "tel_2016_jbrabrn_1296",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2016,
     "decade": "2010s",
     "composer": "Vishal Chandrashekhar",
@@ -11835,21 +11685,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2012_25_1148",
-    "title": "25 (Original Soundtrack)",
-    "movie": "25",
-    "year": 2012,
-    "decade": "2010s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2013_nuvvalanenila_139",
     "title": "Nuvvala Nenila (Original Soundtrack)",
     "movie": "Nuvvala Nenila",
@@ -12076,8 +11911,8 @@
   },
   {
     "id": "tel_2014_jbrubrn_1232",
-    "title": "J<br/>U<br/>N (Original Soundtrack)",
-    "movie": "J<br/>U<br/>N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2014,
     "decade": "2010s",
     "composer": "Ogirala Ramachandra Rao",
@@ -12406,8 +12241,8 @@
   },
   {
     "id": "tel_2016_nbrobrv_1337",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2016,
     "decade": "2010s",
     "composer": "John Peter",
@@ -12631,8 +12466,8 @@
   },
   {
     "id": "tel_2017_mbrabry_1410",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2017,
     "decade": "2010s",
     "composer": "S. P. Balasubrahmanyam",
@@ -13006,8 +12841,8 @@
   },
   {
     "id": "tel_2010_mbrabry_1070",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2010,
     "decade": "2010s",
     "composer": "Ram Miriyala",
@@ -13426,8 +13261,8 @@
   },
   {
     "id": "tel_2013_nbrobrv_1201",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2013,
     "decade": "2010s",
     "composer": "Amar Mohile",
@@ -13538,21 +13373,6 @@
     "composer": "Mithoon",
     "singers": [
       "Mithoon"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2014_inkaemianukoleduu_865",
-    "title": "Inka Emi Anukoleduu (Original Soundtrack)",
-    "movie": "Inka Emi Anukoleduu",
-    "year": 2014,
-    "decade": "2010s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
     ],
     "mood": "Melody",
     "popularity": 64,
@@ -13756,8 +13576,8 @@
   },
   {
     "id": "tel_2015_jbrubrl_1280",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2015,
     "decade": "2010s",
     "composer": "S. P. Balasubrahmanyam",
@@ -14401,8 +14221,8 @@
   },
   {
     "id": "tel_2019_nbrobrv_1483",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2019,
     "decade": "2010s",
     "composer": "Rajan–Nagendra",
@@ -14611,8 +14431,8 @@
   },
   {
     "id": "tel_2011_abrpbrr_1097",
-    "title": "A<br>P<br>R (Original Soundtrack)",
-    "movie": "A<br>P<br>R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2011,
     "decade": "2010s",
     "composer": "Rajesh Ramanath",
@@ -14761,8 +14581,8 @@
   },
   {
     "id": "tel_2012_dbrebrc_1160",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2012,
     "decade": "2010s",
     "composer": "C. N. Pandurangan",
@@ -15076,8 +14896,8 @@
   },
   {
     "id": "tel_2014_sbrebrp_1244",
-    "title": "S<br/>E<br/>P (Original Soundtrack)",
-    "movie": "S<br/>E<br/>P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2014,
     "decade": "2010s",
     "composer": "Ramajogayya Sastry",
@@ -15361,8 +15181,8 @@
   },
   {
     "id": "tel_2016_sbrebrp_1328",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2016,
     "decade": "2010s",
     "composer": "Kalyani Malik",
@@ -15856,8 +15676,8 @@
   },
   {
     "id": "tel_2019_abrpbrr_1454",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2019,
     "decade": "2010s",
     "composer": "Bappi Lahiri",
@@ -16171,8 +15991,8 @@
   },
   {
     "id": "tel_2012_jbrabrn_1124",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2012,
     "decade": "2010s",
     "composer": "Chandan Shetty",
@@ -16261,8 +16081,8 @@
   },
   {
     "id": "tel_2013_fbrebrb_1166",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2013,
     "decade": "2010s",
     "composer": "Vishal Chandrashekhar",
@@ -16396,8 +16216,8 @@
   },
   {
     "id": "tel_2014_jbrabrn_1208",
-    "title": "J<br/>A<br/>N (Original Soundtrack)",
-    "movie": "J<br/>A<br/>N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2014,
     "decade": "2010s",
     "composer": "Justin Prabhakaran",
@@ -16441,8 +16261,8 @@
   },
   {
     "id": "tel_2014_nbrobrv_1250",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2014,
     "decade": "2010s",
     "composer": "Shankar–Ehsaan–Loy",
@@ -16480,21 +16300,6 @@
       "Sai Karthik"
     ],
     "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2015_dyingtobeme_285",
-    "title": "Dying To Be Me (Original Soundtrack)",
-    "movie": "Dying To Be Me",
-    "year": 2015,
-    "decade": "2010s",
-    "composer": "KK",
-    "singers": [
-      "KK"
-    ],
-    "mood": "Romantic",
     "popularity": 62,
     "language": "telugu",
     "bannerUrl": null
@@ -16546,8 +16351,8 @@
   },
   {
     "id": "tel_2015_mbrabry_1271",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2015,
     "decade": "2010s",
     "composer": "M. S. Viswanathan",
@@ -16561,8 +16366,8 @@
   },
   {
     "id": "tel_2015_sbrebrp_1285",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2015,
     "decade": "2010s",
     "composer": "Chaitan Bharadwaj",
@@ -16636,8 +16441,8 @@
   },
   {
     "id": "tel_2016_abrpbrr_1313",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2016,
     "decade": "2010s",
     "composer": "Harris Jayaraj",
@@ -16673,21 +16478,6 @@
     "composer": "S. Thaman",
     "singers": [
       "S. Thaman"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2017_londonbabulu_373",
-    "title": "London Babulu (Original Soundtrack)",
-    "movie": "London Babulu",
-    "year": 2017,
-    "decade": "2010s",
-    "composer": "K",
-    "singers": [
-      "K"
     ],
     "mood": "Melody",
     "popularity": 62,
@@ -16771,8 +16561,8 @@
   },
   {
     "id": "tel_2017_fbrebrb_1397",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2017,
     "decade": "2010s",
     "composer": "G. K. Venkatesh",
@@ -16966,8 +16756,8 @@
   },
   {
     "id": "tel_2018_mbrabrr_1355",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2018,
     "decade": "2010s",
     "composer": "T. V. Raju",
@@ -17190,21 +16980,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2010_sandadi_698",
-    "title": "Sandadi (Original Soundtrack)",
-    "movie": "Sandadi",
-    "year": 2010,
-    "decade": "2010s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2010_shubhapradham_796",
     "title": "Shubhapradham (Original Soundtrack)",
     "movie": "Shubhapradham",
@@ -17370,21 +17145,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2011_bhadrambecarefulbrot_688",
-    "title": "Bhadram Be Careful Brotheru (Original Soundtrack)",
-    "movie": "Bhadram Be Careful Brotheru",
-    "year": 2011,
-    "decade": "2010s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2011_16_1109",
     "title": "16 (Original Soundtrack)",
     "movie": "16",
@@ -17470,21 +17230,6 @@
       "Prasad Productions Pvt. Ltd."
     ],
     "mood": "Romantic",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2012_jbrubrl_1151",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
-    "year": 2012,
-    "decade": "2010s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 61,
     "language": "telugu",
     "bannerUrl": null
@@ -17731,8 +17476,8 @@
   },
   {
     "id": "tel_2014_fbrebrb_1214",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2014,
     "decade": "2010s",
     "composer": "Ganesh Raghavendra",
@@ -17880,21 +17625,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2015_23_1256",
-    "title": "23 (Original Soundtrack)",
-    "movie": "23",
-    "year": 2015,
-    "decade": "2010s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2015_19_1277",
     "title": "19 (Original Soundtrack)",
     "movie": "19",
@@ -18031,8 +17761,8 @@
   },
   {
     "id": "tel_2016_jbrubrn_1319",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2016,
     "decade": "2010s",
     "composer": "Simon K. King",
@@ -18301,8 +18031,8 @@
   },
   {
     "id": "tel_2018_jbrabrn_1340",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2018,
     "decade": "2010s",
     "composer": "Saikumar",
@@ -18346,8 +18076,8 @@
   },
   {
     "id": "tel_2018_obrcbrt_1382",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2018,
     "decade": "2010s",
     "composer": "Mani Sharma",
@@ -18541,8 +18271,8 @@
   },
   {
     "id": "tel_2010_jbrabrn_1052",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2010,
     "decade": "2010s",
     "composer": "Arun Prasad",
@@ -18915,36 +18645,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2013_satya2_588",
-    "title": "Satya 2 (Original Soundtrack)",
-    "movie": "Satya 2",
-    "year": 2013,
-    "decade": "2010s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Romantic",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2013_jagadguruadishankara_589",
-    "title": "Jagadguru Adi Shankara (Original Soundtrack)",
-    "movie": "Jagadguru Adi Shankara",
-    "year": 2013,
-    "decade": "2010s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2013_sahasra_848",
     "title": "Sahasra (Original Soundtrack)",
     "movie": "Sahasra",
@@ -19186,8 +18886,8 @@
   },
   {
     "id": "tel_2015_abrubrg_1283",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2015,
     "decade": "2010s",
     "composer": "Kaala Bhairava",
@@ -19501,8 +19201,8 @@
   },
   {
     "id": "tel_2017_jbrubrl_1417",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2017,
     "decade": "2010s",
     "composer": "Vijaya Bhaskar",
@@ -19516,8 +19216,8 @@
   },
   {
     "id": "tel_2017_nbrobrv_1430",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2017,
     "decade": "2010s",
     "composer": "Gifton Elias",
@@ -19636,8 +19336,8 @@
   },
   {
     "id": "tel_2018_fbrebrb_1346",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2018,
     "decade": "2010s",
     "composer": "A. R. Rahman",
@@ -19756,8 +19456,8 @@
   },
   {
     "id": "tel_2019_abrubrg_1472",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2019,
     "decade": "2010s",
     "composer": "Radhan",
@@ -19816,8 +19516,8 @@
   },
   {
     "id": "tel_2012_sbrebrp_1153",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2012,
     "decade": "2010s",
     "composer": "Kaala Bhairava",
@@ -19921,8 +19621,8 @@
   },
   {
     "id": "tel_2017_obrcbrt_1428",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2017,
     "decade": "2010s",
     "composer": "Devendran",
@@ -20266,8 +19966,8 @@
   },
   {
     "id": "tel_2010_abrpbrr_1065",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2010,
     "decade": "2010s",
     "composer": "Raghava Lawrence",
@@ -20281,8 +19981,8 @@
   },
   {
     "id": "tel_2011_nbrobrv_1120",
-    "title": "N<br>O<br>V (Original Soundtrack)",
-    "movie": "N<br>O<br>V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2011,
     "decade": "2010s",
     "composer": "Shankar–Ehsaan–Loy",
@@ -20325,21 +20025,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2013_policegame_844",
-    "title": "Police Game (Original Soundtrack)",
-    "movie": "Police Game",
-    "year": 2013,
-    "decade": "2010s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 57,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2013_10th_1182",
     "title": "10th (Original Soundtrack)",
     "movie": "10th",
@@ -20356,8 +20041,8 @@
   },
   {
     "id": "tel_2014_jbrubrl_1237",
-    "title": "J<br/>U<br/>L (Original Soundtrack)",
-    "movie": "J<br/>U<br/>L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2014,
     "decade": "2010s",
     "composer": "R. Rathnam",
@@ -20641,8 +20326,8 @@
   },
   {
     "id": "tel_2017_jbrubrn_1413",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2017,
     "decade": "2010s",
     "composer": "Kaala Bhairava",
@@ -20701,8 +20386,8 @@
   },
   {
     "id": "tel_2018_jbrubrl_1372",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2018,
     "decade": "2010s",
     "composer": "K. Chakravarthy",
@@ -20746,8 +20431,8 @@
   },
   {
     "id": "tel_2012_jbrubrn_1149",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2012,
     "decade": "2010s",
     "composer": "Anand–Milind",
@@ -20836,8 +20521,8 @@
   },
   {
     "id": "tel_2015_mbrabrr_1266",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2015,
     "decade": "2010s",
     "composer": "Amit Trivedi",
@@ -21031,8 +20716,8 @@
   },
   {
     "id": "tel_2011_jbrubrn_1105",
-    "title": "J<br>U<br>N (Original Soundtrack)",
-    "movie": "J<br>U<br>N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2011,
     "decade": "2010s",
     "composer": "S. Rajeswara Rao",
@@ -21466,8 +21151,8 @@
   },
   {
     "id": "tel_2015_obrcbrt_1288",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2015,
     "decade": "2010s",
     "composer": "Chirrantan Bhatt",
@@ -21796,8 +21481,8 @@
   },
   {
     "id": "tel_2016_mbrabrr_1306",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2016,
     "decade": "2010s",
     "composer": "B. Gopalam",
@@ -21841,8 +21526,8 @@
   },
   {
     "id": "tel_2018_jbrubrn_1368",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2018,
     "decade": "2010s",
     "composer": "Ravi",
@@ -21946,8 +21631,8 @@
   },
   {
     "id": "tel_2010_obrcbrt_1083",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2010,
     "decade": "2010s",
     "composer": "Kabir Rafi",
@@ -22036,8 +21721,8 @@
   },
   {
     "id": "tel_2013_obrcbrt_1200",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2013,
     "decade": "2010s",
     "composer": "Ram Miriyala",
@@ -22066,8 +21751,8 @@
   },
   {
     "id": "tel_2016_mbrabry_1317",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2016,
     "decade": "2010s",
     "composer": "Munna Kasi",
@@ -22201,8 +21886,8 @@
   },
   {
     "id": "tel_2012_obrcbrt_1156",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2012,
     "decade": "2010s",
     "composer": "Bharani",

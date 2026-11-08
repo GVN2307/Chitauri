@@ -543,7 +543,7 @@ class TasteProfiler {
       {
         'id': 'mix_underrated_melodies',
         'title': 'Underrated Melody Gems',
-        'subtitle': 'Hidden Telugu & English acoustic pearls',
+        'subtitle': 'Hidden acoustic & melody pearls',
         'icon': 'auto_awesome',
         'filter': (TeluguSong s) =>
             s.tuneDna.vibeCategory.contains('Melody') || s.mood.contains('Melody') || s.mood.contains('Romantic'),
@@ -575,7 +575,7 @@ class TasteProfiler {
       {
         'id': 'mix_retro_gold',
         'title': 'Retro 80s & 90s Pure Gold',
-        'subtitle': 'Ilaiyaraaja, SPB, Chithra & Keeravani classics',
+        'subtitle': 'Timeless vintage melodies & golden era classics',
         'icon': 'album',
         'filter': (TeluguSong s) => s.decade == '1970s' || s.decade == '1980s' || s.decade == '1990s',
       },
@@ -591,8 +591,8 @@ class TasteProfiler {
       },
       {
         'id': 'mix_chill_english',
-        'title': 'Late Night English & Telugu Chill',
-        'subtitle': 'Top international synth & pop grooves',
+        'title': 'Late Night Chill & Lo-Fi',
+        'subtitle': 'Top international synth & mellow grooves',
         'icon': 'public',
         'filter': (TeluguSong s) =>
             s.language == 'english' ||

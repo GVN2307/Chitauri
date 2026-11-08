@@ -1,0 +1,50 @@
+name: Update Regional Rhythm-DNA Catalog
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 0' # Every Sunday at 03:00 UTC
+
+jobs:
+  update-catalog:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Run Regional Rhythm-DNA Catalog Scraper
+        run: |
+          python scripts/build_regional_dna_catalog.py
+
+      - name: Sanitize Catalog & Purge Anachronisms
+        run: |
+          python scripts/sanitize_catalog.py
+
+      - name: Update Catalog Manifest
+        run: |
+          python scripts/update_manifest.py
+
+      - name: Commit and push updated catalog
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add catalog/*.json chitauri_flutter/assets/catalog/*.json
+          if git diff --staged --quiet; then
+            echo "No changes detected in catalog shards."
+          else
+            git commit -m "chore(catalog): automated regional rhythm-dna catalog update [skip ci]"
+            git push origin main
+          fi

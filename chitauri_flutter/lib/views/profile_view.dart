@@ -3,6 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../models/track.dart';
 import '../services/storage_service.dart';
 import '../theme/pulse_theme.dart';
+import '../widgets/language_onboarding_dialog.dart';
 
 class ProfileView extends StatefulWidget {
   final List<Track> tracks;
@@ -19,6 +20,7 @@ class ProfileView extends StatefulWidget {
 class _ProfileViewState extends State<ProfileView> {
   String _userName = 'Music Lover';
   String _favoriteGenre = 'Pop & Acoustic';
+  List<String> _selectedLanguages = ['telugu'];
 
   int get _trackCount => widget.tracks.length;
   int get _totalBytes => widget.tracks.fold<int>(0, (sum, t) => sum + (t.fileSize > 0 ? t.fileSize : 0));
@@ -33,11 +35,13 @@ class _ProfileViewState extends State<ProfileView> {
     final prefs = await SharedPreferences.getInstance();
     final name = prefs.getString('user_profile_name') ?? 'Music Lover';
     final genre = prefs.getString('user_favorite_genre') ?? 'All Genres';
+    final langs = prefs.getStringList('selected_user_languages') ?? ['telugu'];
 
     if (mounted) {
       setState(() {
         _userName = name;
         _favoriteGenre = genre;
+        _selectedLanguages = langs;
       });
     }
   }
@@ -290,6 +294,24 @@ class _ProfileViewState extends State<ProfileView> {
                       final prefs = await SharedPreferences.getInstance();
                       await prefs.setString('user_favorite_genre', selected);
                       setState(() => _favoriteGenre = selected);
+                    }
+                  },
+                ),
+                const Divider(color: Color(0x1AFFFFFF), height: 1),
+                ListTile(
+                  leading: const Icon(Icons.language, color: PulseColors.primaryMint),
+                  title: const Text('Music Languages', style: TextStyle(color: PulseColors.textWhite, fontSize: 14)),
+                  subtitle: Text(
+                    _selectedLanguages.map((l) => l.isNotEmpty ? l[0].toUpperCase() + l.substring(1) : l).join(', '),
+                    style: const TextStyle(color: PulseColors.textMuted, fontSize: 12),
+                  ),
+                  trailing: const Icon(Icons.chevron_right, color: PulseColors.textMuted),
+                  onTap: () async {
+                    final chosen = await LanguageOnboardingDialog.show(context, initial: _selectedLanguages);
+                    if (chosen != null && mounted) {
+                      setState(() {
+                        _selectedLanguages = chosen;
+                      });
                     }
                   },
                 ),

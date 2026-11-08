@@ -390,21 +390,6 @@
     "bannerUrl": null
   },
   {
-    "id": "hin_1980_shivshakti_1008",
-    "title": "Shiv Shakti (Original Soundtrack)",
-    "movie": "Shiv Shakti",
-    "year": 1980,
-    "decade": "1980s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "hindi",
-    "bannerUrl": null
-  },
-  {
     "id": "hin_1982_dilenadaan_158",
     "title": "Dil-E-Nadaan (Original Soundtrack)",
     "movie": "Dil-E-Nadaan",
@@ -3075,21 +3060,6 @@
     "bannerUrl": null
   },
   {
-    "id": "hin_1985_saamri_1135",
-    "title": "Saamri (Original Soundtrack)",
-    "movie": "Saamri",
-    "year": 1985,
-    "decade": "1980s",
-    "composer": "Anirudh Agarwal",
-    "singers": [
-      "Anirudh Agarwal"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "hindi",
-    "bannerUrl": null
-  },
-  {
     "id": "hin_1986_ricky_1183",
     "title": "Ricky (Original Soundtrack)",
     "movie": "Ricky",
@@ -5003,21 +4973,6 @@
     "composer": "Laxmikant-Pyarelal",
     "singers": [
       "Laxmikant-Pyarelal"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "hindi",
-    "bannerUrl": null
-  },
-  {
-    "id": "hin_1983_godam_1032",
-    "title": "Godam (Original Soundtrack)",
-    "movie": "Godam",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "Amit Trivedi",
-    "singers": [
-      "Amit Trivedi"
     ],
     "mood": "Romantic",
     "popularity": 84,
@@ -7005,21 +6960,6 @@
     "bannerUrl": null
   },
   {
-    "id": "hin_1988_sila_1240",
-    "title": "Sila (Original Soundtrack)",
-    "movie": "Sila",
-    "year": 1988,
-    "decade": "1980s",
-    "composer": "Amit Trivedi",
-    "singers": [
-      "Amit Trivedi"
-    ],
-    "mood": "Romantic",
-    "popularity": 77,
-    "language": "hindi",
-    "bannerUrl": null
-  },
-  {
     "id": "hin_1980_aasha_009",
     "title": "Aasha (Original Soundtrack)",
     "movie": "Aasha",
@@ -8453,21 +8393,6 @@
     "composer": "Rahul Dev Burman",
     "singers": [
       "Rahul Dev Burman"
-    ],
-    "mood": "Romantic",
-    "popularity": 70,
-    "language": "hindi",
-    "bannerUrl": null
-  },
-  {
-    "id": "hin_1981_itnisibaat_840",
-    "title": "Itni Si Baat (Original Soundtrack)",
-    "movie": "Itni Si Baat",
-    "year": 1981,
-    "decade": "1980s",
-    "composer": "Amit Trivedi",
-    "singers": [
-      "Amit Trivedi"
     ],
     "mood": "Romantic",
     "popularity": 70,
@@ -10613,21 +10538,6 @@
     "composer": "Anu Malik",
     "singers": [
       "Anu Malik"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "hindi",
-    "bannerUrl": null
-  },
-  {
-    "id": "hin_1989_babul_1281",
-    "title": "Babul (Original Soundtrack)",
-    "movie": "Babul",
-    "year": 1989,
-    "decade": "1980s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
     ],
     "mood": "Romantic",
     "popularity": 66,
@@ -14595,21 +14505,6 @@
     "bannerUrl": null
   },
   {
-    "id": "hin_1985_sajantarasambharna_1136",
-    "title": "Sajan Tara Sambharna (Original Soundtrack)",
-    "movie": "Sajan Tara Sambharna",
-    "year": 1985,
-    "decade": "1980s",
-    "composer": "Amit Trivedi",
-    "singers": [
-      "Amit Trivedi"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "hindi",
-    "bannerUrl": null
-  },
-  {
     "id": "hin_1985_uttarayan_1144",
     "title": "Uttarayan (Original Soundtrack)",
     "movie": "Uttarayan",
@@ -16890,21 +16785,6 @@
     "bannerUrl": null
   },
   {
-    "id": "hin_1986_mohabbatkikasam_529",
-    "title": "Mohabbat Ki Kasam (Original Soundtrack)",
-    "movie": "Mohabbat Ki Kasam",
-    "year": 1986,
-    "decade": "1980s",
-    "composer": "Amit Trivedi",
-    "singers": [
-      "Amit Trivedi"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "hindi",
-    "bannerUrl": null
-  },
-  {
     "id": "hin_1986_ekmisaal_539",
     "title": "Ek Misaal (Original Soundtrack)",
     "movie": "Ek Misaal",
@@ -18690,21 +18570,6 @@
     "bannerUrl": null
   },
   {
-    "id": "hin_1989_santosh_119",
-    "title": "Santosh (Original Soundtrack)",
-    "movie": "Santosh",
-    "year": 1989,
-    "decade": "1980s",
-    "composer": "Amit Trivedi",
-    "singers": [
-      "Amit Trivedi"
-    ],
-    "mood": "Romantic",
-    "popularity": 54,
-    "language": "hindi",
-    "bannerUrl": null
-  },
-  {
     "id": "hin_1981_shradhanjali_916",
     "title": "Shradhanjali (Original Soundtrack)",
     "movie": "Shradhanjali",
@@ -18833,21 +18698,6 @@
     "composer": "Anu Malik",
     "singers": [
       "Anu Malik"
-    ],
-    "mood": "Romantic",
-    "popularity": 53,
-    "language": "hindi",
-    "bannerUrl": null
-  },
-  {
-    "id": "hin_1988_humtochalepardes_1216",
-    "title": "Hum To Chale Pardes (Original Soundtrack)",
-    "movie": "Hum To Chale Pardes",
-    "year": 1988,
-    "decade": "1980s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
     ],
     "mood": "Romantic",
     "popularity": 53,

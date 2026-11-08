@@ -285,21 +285,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1995_ohhooo_470",
-    "title": "Ohhooo (Original Soundtrack)",
-    "movie": "Ohhooo",
-    "year": 1995,
-    "decade": "1990s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1997_kalavida_144",
     "title": "Kalavida (Original Soundtrack)",
     "movie": "Kalavida",
@@ -1305,21 +1290,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1996_aayudha_248",
-    "title": "Aayudha (Original Soundtrack)",
-    "movie": "Aayudha",
-    "year": 1996,
-    "decade": "1990s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
-    ],
-    "mood": "Romantic",
-    "popularity": 91,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1997_honeymoon_539",
     "title": "Honeymoon (Original Soundtrack)",
     "movie": "Honeymoon",
@@ -1575,36 +1545,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1990_polikitty_305",
-    "title": "Poli Kitty (Original Soundtrack)",
-    "movie": "Poli Kitty",
-    "year": 1990,
-    "decade": "1990s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1991_ajagajantara_138",
-    "title": "Ajagajantara (Original Soundtrack)",
-    "movie": "Ajagajantara",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "Arjun Janya",
-    "singers": [
-      "Arjun Janya"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1991_avatarapurusha_348",
     "title": "Avatara Purusha (Original Soundtrack)",
     "movie": "Avatara Purusha",
@@ -1823,21 +1763,6 @@
     "composer": "Hamsalekha",
     "singers": [
       "Hamsalekha"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1992_shambhavi_345",
-    "title": "Shambhavi (Original Soundtrack)",
-    "movie": "Shambhavi",
-    "year": 1992,
-    "decade": "1990s",
-    "composer": "Arjun Janya",
-    "singers": [
-      "Arjun Janya"
     ],
     "mood": "Melody",
     "popularity": 88,
@@ -2565,21 +2490,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1995_killerdiary_458",
-    "title": "Killer Diary (Original Soundtrack)",
-    "movie": "Killer Diary",
-    "year": 1995,
-    "decade": "1990s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1996_simhadri_513",
     "title": "Simhadri (Original Soundtrack)",
     "movie": "Simhadri",
@@ -3000,21 +2910,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1995_baalonduchaduranga_443",
-    "title": "Baalondu Chaduranga (Original Soundtrack)",
-    "movie": "Baalondu Chaduranga",
-    "year": 1995,
-    "decade": "1990s",
-    "composer": "Arjun Janya",
-    "singers": [
-      "Arjun Janya"
-    ],
-    "mood": "Melody",
-    "popularity": 81,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1996_karnatakasuputra_498",
     "title": "Karnataka Suputra (Original Soundtrack)",
     "movie": "Karnataka Suputra",
@@ -3055,21 +2950,6 @@
       "Upendra Kumar"
     ],
     "mood": "Melody",
-    "popularity": 80,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1991_nanaguhendthibeku_378",
-    "title": "Nanagu Hendthi Beku (Original Soundtrack)",
-    "movie": "Nanagu Hendthi Beku",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "Yuvan Shankar Raja",
-    "singers": [
-      "Yuvan Shankar Raja"
-    ],
-    "mood": "Romantic",
     "popularity": 80,
     "language": "kannada",
     "bannerUrl": null
@@ -5190,21 +5070,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1998_agnisakshi_613",
-    "title": "Agni Sakshi (Original Soundtrack)",
-    "movie": "Agni Sakshi",
-    "year": 1998,
-    "decade": "1990s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1998_jaidev_629",
     "title": "Jaidev (Original Soundtrack)",
     "movie": "Jaidev",
@@ -5305,21 +5170,6 @@
       "Manikanth Kadri"
     ],
     "mood": "Romantic",
-    "popularity": 65,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1990_kadinahakki_295",
-    "title": "Kadina Hakki (Original Soundtrack)",
-    "movie": "Kadina Hakki",
-    "year": 1990,
-    "decade": "1990s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 65,
     "language": "kannada",
     "bannerUrl": null
@@ -5920,21 +5770,6 @@
       "Rajan-Nagendra"
     ],
     "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1991_sundarakanda_271",
-    "title": "Sundarakanda (Original Soundtrack)",
-    "movie": "Sundarakanda",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "Arjun Janya",
-    "singers": [
-      "Arjun Janya"
-    ],
-    "mood": "Melody",
     "popularity": 64,
     "language": "kannada",
     "bannerUrl": null
@@ -7155,21 +6990,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1997_vimochane_568",
-    "title": "Vimochane (Original Soundtrack)",
-    "movie": "Vimochane",
-    "year": 1997,
-    "decade": "1990s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1998_kanasaluneenemanasal_631",
     "title": "Kanasalu Neene Manasalu Neene (Original Soundtrack)",
     "movie": "Kanasalu Neene Manasalu Neene",
@@ -7285,21 +7105,6 @@
       "T. G. Lingappa"
     ],
     "mood": "Melody",
-    "popularity": 62,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1990_tigergangu_313",
-    "title": "Tiger Gangu (Original Soundtrack)",
-    "movie": "Tiger Gangu",
-    "year": 1990,
-    "decade": "1990s",
-    "composer": "Yuvan Shankar Raja",
-    "singers": [
-      "Yuvan Shankar Raja"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 62,
     "language": "kannada",
     "bannerUrl": null
@@ -7748,21 +7553,6 @@
     "composer": "Kalyan Kumar",
     "singers": [
       "Kalyan Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1996_sowbhagyadevate_515",
-    "title": "Sowbhagya Devate (Original Soundtrack)",
-    "movie": "Sowbhagya Devate",
-    "year": 1996,
-    "decade": "1990s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
     ],
     "mood": "Melody",
     "popularity": 62,
@@ -8520,36 +8310,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1999_deveeri_011",
-    "title": "Deveeri (Original Soundtrack)",
-    "movie": "Deveeri",
-    "year": 1999,
-    "decade": "1990s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1999_idhuenthapremavayya_664",
-    "title": "Idhu Entha Premavayya (Original Soundtrack)",
-    "movie": "Idhu Entha Premavayya",
-    "year": 1999,
-    "decade": "1990s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1999_underworld_685",
     "title": "Underworld (Original Soundtrack)",
     "movie": "Underworld",
@@ -9075,21 +8835,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1999_avalenannahudugi_654",
-    "title": "Avale Nanna Hudugi (Original Soundtrack)",
-    "movie": "Avale Nanna Hudugi",
-    "year": 1999,
-    "decade": "1990s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Romantic",
-    "popularity": 60,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1999_mrkokila_670",
     "title": "Mr. Kokila (Original Soundtrack)",
     "movie": "Mr. Kokila",
@@ -9338,21 +9083,6 @@
     "composer": "Rajendra Singh Babu",
     "singers": [
       "Rajendra Singh Babu"
-    ],
-    "mood": "Romantic",
-    "popularity": 58,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1997_thavarinatheru_566",
-    "title": "Thavarina Theru (Original Soundtrack)",
-    "movie": "Thavarina Theru",
-    "year": 1997,
-    "decade": "1990s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
     ],
     "mood": "Romantic",
     "popularity": 58,
@@ -9930,21 +9660,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1998_meghabantumegha_639",
-    "title": "Megha Bantu Megha (Original Soundtrack)",
-    "movie": "Megha Bantu Megha",
-    "year": 1998,
-    "decade": "1990s",
-    "composer": "Arjun Janya",
-    "singers": [
-      "Arjun Janya"
-    ],
-    "mood": "Melody",
-    "popularity": 52,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1990_collegehero_291",
     "title": "College Hero (Original Soundtrack)",
     "movie": "College Hero",
@@ -10118,21 +9833,6 @@
     "composer": "Mahati Swara Sagar",
     "singers": [
       "Mahati Swara Sagar"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1991_krama_372",
-    "title": "Krama (Original Soundtrack)",
-    "movie": "Krama",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
     ],
     "mood": "Romantic",
     "popularity": 50,

@@ -241,8 +241,8 @@
   },
   {
     "id": "tel_2022_jbrubrn_981",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2022,
     "decade": "2020s",
     "composer": "Adithyan",
@@ -1996,8 +1996,8 @@
   },
   {
     "id": "tel_2020_jbrabrn_937",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2020,
     "decade": "2020s",
     "composer": "Ogirala Ramachandra Rao",
@@ -3706,8 +3706,8 @@
   },
   {
     "id": "tel_2020_mbrabry_955",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2020,
     "decade": "2020s",
     "composer": "Shankar–Ehsaan–Loy",
@@ -4636,8 +4636,8 @@
   },
   {
     "id": "tel_2021_jbrabrnbrubrabrrbry_969",
-    "title": "J<br />A<br />N<br />U<br />A<br />R<br />Y (Original Soundtrack)",
-    "movie": "J<br />A<br />N<br />U<br />A<br />R<br />Y",
+    "title": "J A N U A R Y (Original Soundtrack)",
+    "movie": "J A N U A R Y",
     "year": 2021,
     "decade": "2020s",
     "composer": "Gopichand Malineni",
@@ -4875,21 +4875,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2024_tenant_306",
-    "title": "Tenant (Original Soundtrack)",
-    "movie": "Tenant",
-    "year": 2024,
-    "decade": "2020s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 78,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2024_tiragabadarasaami_695",
     "title": "Tiragabadara Saami (Original Soundtrack)",
     "movie": "Tiragabadara Saami",
@@ -5085,21 +5070,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2023_callingsahasra_871",
-    "title": "Calling Sahasra (Original Soundtrack)",
-    "movie": "Calling Sahasra",
-    "year": 2023,
-    "decade": "2020s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 77,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2024_chaari111_070",
     "title": "Chaari 111 (Original Soundtrack)",
     "movie": "Chaari 111",
@@ -5251,8 +5221,8 @@
   },
   {
     "id": "tel_2020_sbrebrp_958",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2020,
     "decade": "2020s",
     "composer": "Bobo Shashi",
@@ -5393,21 +5363,6 @@
     "composer": "Justin Prabhakaran",
     "singers": [
       "Justin Prabhakaran"
-    ],
-    "mood": "Melody",
-    "popularity": 75,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_2025_lakshmareddytumma_435",
-    "title": "Lakshma Reddy Tumma (Original Soundtrack)",
-    "movie": "Lakshma Reddy Tumma",
-    "year": 2025,
-    "decade": "2020s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
     ],
     "mood": "Melody",
     "popularity": 75,
@@ -5971,8 +5926,8 @@
   },
   {
     "id": "tel_2020_abrpbrr_954",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2020,
     "decade": "2020s",
     "composer": "Shankar–Jaikishan",
@@ -6960,24 +6915,9 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2020_23_961",
-    "title": "23 (Original Soundtrack)",
-    "movie": "23",
-    "year": 2020,
-    "decade": "2020s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2020_dbrebrc_965",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2020,
     "decade": "2020s",
     "composer": "R. Sudarsanam",
@@ -7861,8 +7801,8 @@
   },
   {
     "id": "tel_2020_mbrabrr_950",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2020,
     "decade": "2020s",
     "composer": "Rajendra Prasad",
@@ -8685,21 +8625,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2020_solobrathukesobetter_177",
-    "title": "Solo Brathuke So Better (Original Soundtrack)",
-    "movie": "Solo Brathuke So Better",
-    "year": 2020,
-    "decade": "2020s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2020_neevallenenunna_494",
     "title": "Neevalle Nenunna (Original Soundtrack)",
     "movie": "Neevalle Nenunna",
@@ -8731,8 +8656,8 @@
   },
   {
     "id": "tel_2020_jbrubrl_956",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2020,
     "decade": "2020s",
     "composer": "Mahesh Shankar",
@@ -8821,8 +8746,8 @@
   },
   {
     "id": "tel_2021_nbrobrv_977",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2021,
     "decade": "2020s",
     "composer": "Viswanathan–Ramamoorthy",
@@ -9526,8 +9451,8 @@
   },
   {
     "id": "tel_2020_fbrebrb_946",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2020,
     "decade": "2020s",
     "composer": "Vivek Sagar",
@@ -10456,8 +10381,8 @@
   },
   {
     "id": "tel_2020_abrubrg_957",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2020,
     "decade": "2020s",
     "composer": "Mani Sharma",
@@ -11161,8 +11086,8 @@
   },
   {
     "id": "tel_2024_nbrobrvbrebrmbrbbreb_985",
-    "title": "N<br />O<br />V<br />E<br />M<br />B<br />E<br />R (Original Soundtrack)",
-    "movie": "N<br />O<br />V<br />E<br />M<br />B<br />E<br />R",
+    "title": "N O V E M B E R (Original Soundtrack)",
+    "movie": "N O V E M B E R",
     "year": 2024,
     "decade": "2020s",
     "composer": "S. P. Balasubrahmanyam",
@@ -11416,8 +11341,8 @@
   },
   {
     "id": "tel_2021_obrcbrtbrobrbbrebrr_975",
-    "title": "O<br />C<br />T<br />O<br />B<br />E<br />R (Original Soundtrack)",
-    "movie": "O<br />C<br />T<br />O<br />B<br />E<br />R",
+    "title": "O C T O B E R (Original Soundtrack)",
+    "movie": "O C T O B E R",
     "year": 2021,
     "decade": "2020s",
     "composer": "Ramesh Vinayakam",
@@ -12225,21 +12150,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2021_romantic_559",
-    "title": "Romantic (Original Soundtrack)",
-    "movie": "Romantic",
-    "year": 2021,
-    "decade": "2020s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2022_kathakanchikimanamin_021",
     "title": "Katha Kanchiki Manam Intiki (Original Soundtrack)",
     "movie": "Katha Kanchiki Manam Intiki",
@@ -12376,8 +12286,8 @@
   },
   {
     "id": "tel_2022_fbrebrb_980",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2022,
     "decade": "2020s",
     "composer": "Achu Rajamani",
@@ -13575,21 +13485,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_2024_caseno15_693",
-    "title": "Case No. 15 (Original Soundtrack)",
-    "movie": "Case No. 15",
-    "year": 2024,
-    "decade": "2020s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 56,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_2024_pushpa2therule_758",
     "title": "Pushpa 2: The Rule (Original Soundtrack)",
     "movie": "Pushpa 2: The Rule",
@@ -14011,8 +13906,8 @@
   },
   {
     "id": "tel_2020_obrcbrt_960",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2020,
     "decade": "2020s",
     "composer": "Sirpy",

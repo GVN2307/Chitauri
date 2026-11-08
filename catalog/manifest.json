@@ -1,7 +1,7 @@
 {
-  "version": "4.0.0",
-  "generated_at": "2026-10-29T16:31:39.667833+00:00",
-  "total_songs": 32614,
+  "version": "4.1.0",
+  "generated_at": "2026-10-30T08:36:00.290792+00:00",
+  "total_songs": 29007,
   "languages": [
     "telugu",
     "tamil",
@@ -10,245 +10,245 @@
     "hindi"
   ],
   "shards": {
-    "telugu_1970s": {
-      "file": "telugu_1970s.json",
-      "language": "telugu",
-      "decade": "1970s",
-      "count": 1116,
-      "size_kb": 385.8,
-      "sha256_short": "99e01cc4a6d9"
-    },
-    "telugu_1980s": {
-      "file": "telugu_1980s.json",
-      "language": "telugu",
-      "decade": "1980s",
-      "count": 814,
-      "size_kb": 279.5,
-      "sha256_short": "c452180612de"
-    },
-    "telugu_1990s": {
-      "file": "telugu_1990s.json",
-      "language": "telugu",
-      "decade": "1990s",
-      "count": 583,
-      "size_kb": 197.1,
-      "sha256_short": "17350f091718"
-    },
-    "telugu_2000s": {
-      "file": "telugu_2000s.json",
-      "language": "telugu",
-      "decade": "2000s",
-      "count": 1127,
-      "size_kb": 371.2,
-      "sha256_short": "fb8cd98cc6f4"
-    },
-    "telugu_2010s": {
-      "file": "telugu_2010s.json",
-      "language": "telugu",
-      "decade": "2010s",
-      "count": 1491,
-      "size_kb": 496.4,
-      "sha256_short": "4cb5efc2edc4"
-    },
-    "telugu_2020s": {
-      "file": "telugu_2020s.json",
-      "language": "telugu",
-      "decade": "2020s",
-      "count": 985,
-      "size_kb": 332.2,
-      "sha256_short": "b111f2d0e551"
-    },
-    "tamil_1970s": {
-      "file": "tamil_1970s.json",
-      "language": "tamil",
-      "decade": "1970s",
-      "count": 1139,
-      "size_kb": 391.4,
-      "sha256_short": "96178ff1bc0a"
-    },
-    "tamil_1980s": {
-      "file": "tamil_1980s.json",
-      "language": "tamil",
-      "decade": "1980s",
-      "count": 695,
-      "size_kb": 236.4,
-      "sha256_short": "9295e83132e5"
-    },
-    "tamil_1990s": {
-      "file": "tamil_1990s.json",
-      "language": "tamil",
-      "decade": "1990s",
-      "count": 1180,
-      "size_kb": 387.2,
-      "sha256_short": "32603918f2db"
-    },
-    "tamil_2000s": {
-      "file": "tamil_2000s.json",
-      "language": "tamil",
-      "decade": "2000s",
-      "count": 1274,
-      "size_kb": 415.6,
-      "sha256_short": "b709821f774f"
-    },
-    "tamil_2010s": {
-      "file": "tamil_2010s.json",
-      "language": "tamil",
-      "decade": "2010s",
-      "count": 2205,
-      "size_kb": 733.3,
-      "sha256_short": "d069d62c1b93"
-    },
-    "tamil_2020s": {
-      "file": "tamil_2020s.json",
-      "language": "tamil",
-      "decade": "2020s",
-      "count": 623,
-      "size_kb": 206.0,
-      "sha256_short": "573427d249ff"
-    },
-    "malayalam_1970s": {
-      "file": "malayalam_1970s.json",
-      "language": "malayalam",
-      "decade": "1970s",
-      "count": 1338,
-      "size_kb": 454.2,
-      "sha256_short": "a94e193c0ef3"
-    },
-    "malayalam_1980s": {
-      "file": "malayalam_1980s.json",
-      "language": "malayalam",
-      "decade": "1980s",
-      "count": 1170,
-      "size_kb": 395.9,
-      "sha256_short": "db790401ca52"
-    },
-    "malayalam_1990s": {
-      "file": "malayalam_1990s.json",
-      "language": "malayalam",
-      "decade": "1990s",
-      "count": 905,
-      "size_kb": 307.9,
-      "sha256_short": "608694e58744"
-    },
-    "malayalam_2000s": {
-      "file": "malayalam_2000s.json",
-      "language": "malayalam",
-      "decade": "2000s",
-      "count": 770,
-      "size_kb": 260.4,
-      "sha256_short": "dc61c8cce354"
-    },
-    "malayalam_2010s": {
-      "file": "malayalam_2010s.json",
-      "language": "malayalam",
-      "decade": "2010s",
-      "count": 1390,
-      "size_kb": 472.1,
-      "sha256_short": "f448a4316422"
-    },
-    "malayalam_2020s": {
-      "file": "malayalam_2020s.json",
-      "language": "malayalam",
-      "decade": "2020s",
-      "count": 223,
-      "size_kb": 75.0,
-      "sha256_short": "2bcd0fd2bd9b"
-    },
-    "kannada_1970s": {
-      "file": "kannada_1970s.json",
-      "language": "kannada",
-      "decade": "1970s",
-      "count": 596,
-      "size_kb": 203.3,
-      "sha256_short": "132927b7d877"
-    },
-    "kannada_1980s": {
-      "file": "kannada_1980s.json",
-      "language": "kannada",
-      "decade": "1980s",
-      "count": 559,
-      "size_kb": 189.8,
-      "sha256_short": "4a5b150b0f3d"
-    },
-    "kannada_1990s": {
-      "file": "kannada_1990s.json",
-      "language": "kannada",
-      "decade": "1990s",
-      "count": 686,
-      "size_kb": 230.7,
-      "sha256_short": "e5b3d71084e4"
-    },
-    "kannada_2000s": {
-      "file": "kannada_2000s.json",
-      "language": "kannada",
-      "decade": "2000s",
-      "count": 1005,
-      "size_kb": 331.6,
-      "sha256_short": "fe66a06b1fa4"
-    },
-    "kannada_2010s": {
-      "file": "kannada_2010s.json",
-      "language": "kannada",
-      "decade": "2010s",
-      "count": 1654,
-      "size_kb": 547.9,
-      "sha256_short": "839de6e76fe5"
-    },
-    "kannada_2020s": {
-      "file": "kannada_2020s.json",
-      "language": "kannada",
-      "decade": "2020s",
-      "count": 153,
-      "size_kb": 51.4,
-      "sha256_short": "b6df1938e5cf"
-    },
     "hindi_1970s": {
       "file": "hindi_1970s.json",
       "language": "hindi",
       "decade": "1970s",
-      "count": 2131,
-      "size_kb": 709.4,
-      "sha256_short": "8dc7682c715a"
+      "count": 932,
+      "size_kb": 312.1,
+      "sha256_short": "16dabe3ac2fa"
     },
     "hindi_1980s": {
       "file": "hindi_1980s.json",
       "language": "hindi",
       "decade": "1980s",
-      "count": 1304,
-      "size_kb": 433.2,
-      "sha256_short": "38523fa720b5"
+      "count": 1294,
+      "size_kb": 429.9,
+      "sha256_short": "2702cc945b9e"
     },
     "hindi_1990s": {
       "file": "hindi_1990s.json",
       "language": "hindi",
       "decade": "1990s",
-      "count": 1152,
-      "size_kb": 380.8,
-      "sha256_short": "15618340c4c6"
+      "count": 1147,
+      "size_kb": 379.0,
+      "sha256_short": "c2b6eae9b07c"
     },
     "hindi_2000s": {
       "file": "hindi_2000s.json",
       "language": "hindi",
       "decade": "2000s",
-      "count": 1317,
-      "size_kb": 439.7,
-      "sha256_short": "a7813307b3a4"
+      "count": 1314,
+      "size_kb": 437.7,
+      "sha256_short": "8858134bb148"
     },
     "hindi_2010s": {
       "file": "hindi_2010s.json",
       "language": "hindi",
       "decade": "2010s",
-      "count": 2057,
-      "size_kb": 687.5,
-      "sha256_short": "1eb03bbd469b"
+      "count": 2056,
+      "size_kb": 685.0,
+      "sha256_short": "b02ce1142f16"
     },
     "hindi_2020s": {
       "file": "hindi_2020s.json",
       "language": "hindi",
       "decade": "2020s",
       "count": 972,
-      "size_kb": 321.6,
-      "sha256_short": "5ebd6d3a8a4a"
+      "size_kb": 320.0,
+      "sha256_short": "29f79ca9c13d"
+    },
+    "kannada_1970s": {
+      "file": "kannada_1970s.json",
+      "language": "kannada",
+      "decade": "1970s",
+      "count": 342,
+      "size_kb": 116.4,
+      "sha256_short": "86c6b26a646b"
+    },
+    "kannada_1980s": {
+      "file": "kannada_1980s.json",
+      "language": "kannada",
+      "decade": "1980s",
+      "count": 546,
+      "size_kb": 185.4,
+      "sha256_short": "9bbb6fa04a8d"
+    },
+    "kannada_1990s": {
+      "file": "kannada_1990s.json",
+      "language": "kannada",
+      "decade": "1990s",
+      "count": 666,
+      "size_kb": 223.9,
+      "sha256_short": "e505c21164a1"
+    },
+    "kannada_2000s": {
+      "file": "kannada_2000s.json",
+      "language": "kannada",
+      "decade": "2000s",
+      "count": 978,
+      "size_kb": 321.9,
+      "sha256_short": "5ac1de78703d"
+    },
+    "kannada_2010s": {
+      "file": "kannada_2010s.json",
+      "language": "kannada",
+      "decade": "2010s",
+      "count": 1644,
+      "size_kb": 541.6,
+      "sha256_short": "378cd28de3dd"
+    },
+    "kannada_2020s": {
+      "file": "kannada_2020s.json",
+      "language": "kannada",
+      "decade": "2020s",
+      "count": 153,
+      "size_kb": 50.8,
+      "sha256_short": "86e6445f946b"
+    },
+    "malayalam_1970s": {
+      "file": "malayalam_1970s.json",
+      "language": "malayalam",
+      "decade": "1970s",
+      "count": 914,
+      "size_kb": 308.6,
+      "sha256_short": "f7aa5f6fe647"
+    },
+    "malayalam_1980s": {
+      "file": "malayalam_1980s.json",
+      "language": "malayalam",
+      "decade": "1980s",
+      "count": 1159,
+      "size_kb": 390.2,
+      "sha256_short": "f4531a915d3a"
+    },
+    "malayalam_1990s": {
+      "file": "malayalam_1990s.json",
+      "language": "malayalam",
+      "decade": "1990s",
+      "count": 891,
+      "size_kb": 302.2,
+      "sha256_short": "a8d79cc217d0"
+    },
+    "malayalam_2000s": {
+      "file": "malayalam_2000s.json",
+      "language": "malayalam",
+      "decade": "2000s",
+      "count": 758,
+      "size_kb": 256.3,
+      "sha256_short": "851aafcdd171"
+    },
+    "malayalam_2010s": {
+      "file": "malayalam_2010s.json",
+      "language": "malayalam",
+      "decade": "2010s",
+      "count": 1378,
+      "size_kb": 464.3,
+      "sha256_short": "21f4c072746f"
+    },
+    "malayalam_2020s": {
+      "file": "malayalam_2020s.json",
+      "language": "malayalam",
+      "decade": "2020s",
+      "count": 223,
+      "size_kb": 74.7,
+      "sha256_short": "24934e66781c"
+    },
+    "tamil_1970s": {
+      "file": "tamil_1970s.json",
+      "language": "tamil",
+      "decade": "1970s",
+      "count": 417,
+      "size_kb": 143.8,
+      "sha256_short": "7be3c9a1f606"
+    },
+    "tamil_1980s": {
+      "file": "tamil_1980s.json",
+      "language": "tamil",
+      "decade": "1980s",
+      "count": 693,
+      "size_kb": 235.7,
+      "sha256_short": "851ae06a952f"
+    },
+    "tamil_1990s": {
+      "file": "tamil_1990s.json",
+      "language": "tamil",
+      "decade": "1990s",
+      "count": 1156,
+      "size_kb": 377.2,
+      "sha256_short": "70d628a46436"
+    },
+    "tamil_2000s": {
+      "file": "tamil_2000s.json",
+      "language": "tamil",
+      "decade": "2000s",
+      "count": 1255,
+      "size_kb": 407.2,
+      "sha256_short": "90ca0b1d87d5"
+    },
+    "tamil_2010s": {
+      "file": "tamil_2010s.json",
+      "language": "tamil",
+      "decade": "2010s",
+      "count": 2187,
+      "size_kb": 725.7,
+      "sha256_short": "561c35593d7f"
+    },
+    "tamil_2020s": {
+      "file": "tamil_2020s.json",
+      "language": "tamil",
+      "decade": "2020s",
+      "count": 623,
+      "size_kb": 205.3,
+      "sha256_short": "43b33d5c4062"
+    },
+    "telugu_1970s": {
+      "file": "telugu_1970s.json",
+      "language": "telugu",
+      "decade": "1970s",
+      "count": 435,
+      "size_kb": 150.5,
+      "sha256_short": "64106458345a"
+    },
+    "telugu_1980s": {
+      "file": "telugu_1980s.json",
+      "language": "telugu",
+      "decade": "1980s",
+      "count": 773,
+      "size_kb": 265.5,
+      "sha256_short": "a0fa7df106cc"
+    },
+    "telugu_1990s": {
+      "file": "telugu_1990s.json",
+      "language": "telugu",
+      "decade": "1990s",
+      "count": 563,
+      "size_kb": 190.4,
+      "sha256_short": "cf77e08daabe"
+    },
+    "telugu_2000s": {
+      "file": "telugu_2000s.json",
+      "language": "telugu",
+      "decade": "2000s",
+      "count": 1090,
+      "size_kb": 357.3,
+      "sha256_short": "4ff4c4d335b4"
+    },
+    "telugu_2010s": {
+      "file": "telugu_2010s.json",
+      "language": "telugu",
+      "decade": "2010s",
+      "count": 1470,
+      "size_kb": 487.5,
+      "sha256_short": "f5eb9c92b80b"
+    },
+    "telugu_2020s": {
+      "file": "telugu_2020s.json",
+      "language": "telugu",
+      "decade": "2020s",
+      "count": 978,
+      "size_kb": 329.6,
+      "sha256_short": "d44028f1db8d"
     }
   }
 }

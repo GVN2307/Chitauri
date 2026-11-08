@@ -2,7 +2,6 @@ import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:chitauri_flutter/models/telugu_song.dart';
 import 'package:chitauri_flutter/services/taste_profiler.dart';
-import 'package:chitauri_flutter/services/telugu_catalog_service.dart';
 import 'package:chitauri_flutter/services/open_catalog_service.dart';
 import 'package:chitauri_flutter/services/youtube_service.dart';
 
@@ -164,7 +163,22 @@ void main() {
   group('Suite 2: Seeded Weighted Reservoir Sampling & Dynamic Auto-Playlists Test', () {
     test('All 6 Dynamic Mixes generate cohesive 15-track playlists', () {
       final profiler = TasteProfiler.instance;
-      final seed = TeluguCatalogService.fallbackSeedJson.map((e) => TeluguSong.fromJson(e)).toList();
+      final seed = List.generate(60, (i) {
+        final moods = ['Melody', 'Mass', 'Pathos', 'Classical', 'Peppy', 'Romantic'];
+        final mood = moods[i % moods.length];
+        return TeluguSong(
+          id: 'test_seed_song_$i',
+          title: 'Track Title $i',
+          movie: 'Movie ${(i ~/ 5) + 1}',
+          year: 1975 + (i % 48),
+          decade: '${1970 + ((i % 5) * 10)}s',
+          composer: 'Composer ${i % 8}',
+          singers: ['Singer ${i % 10}'],
+          mood: mood,
+          popularity: 50 + (i % 45),
+          language: i % 10 == 0 ? 'english' : 'telugu',
+        );
+      });
 
       final mixes = profiler.generateDynamicMixes(seed, refreshCounter: 0);
       expect(mixes.isNotEmpty, isTrue);
@@ -175,7 +189,7 @@ void main() {
         'Late-Night Heartbreak & Pathos',
         'Retro 80s & 90s Pure Gold',
         'Breezy Flute & Acoustic Vibes',
-        'Late Night English & Telugu Chill',
+        'Late Night Chill & Lo-Fi',
       ];
 
       final actualTitles = mixes.map((m) => m.title).toSet();

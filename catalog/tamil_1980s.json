@@ -750,21 +750,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_1980_chinnamanikkuyile_296",
-    "title": "Chinnamanikkuyile (Original Soundtrack)",
-    "movie": "Chinnamanikkuyile",
-    "year": 1980,
-    "decade": "1980s",
-    "composer": "Thaman S",
-    "singers": [
-      "Thaman S"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_1980_naanpottasavaal_495",
     "title": "Naan Potta Savaal (Original Soundtrack)",
     "movie": "Naan Potta Savaal",
@@ -2821,8 +2806,8 @@
   },
   {
     "id": "tam_1987_jbrabrn_688",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1987,
     "decade": "1980s",
     "composer": "Vishal Chandrashekhar",
@@ -3700,21 +3685,6 @@
       "Guru Kalyan"
     ],
     "mood": "Melody",
-    "popularity": 74,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1985_selvi_543",
-    "title": "Selvi (Original Soundtrack)",
-    "movie": "Selvi",
-    "year": 1985,
-    "decade": "1980s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Romantic",
     "popularity": 74,
     "language": "tamil",
     "bannerUrl": null

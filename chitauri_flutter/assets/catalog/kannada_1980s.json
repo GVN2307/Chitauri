@@ -45,21 +45,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1980_varadakshine_345",
-    "title": "Varadakshine (Original Soundtrack)",
-    "movie": "Varadakshine",
-    "year": 1980,
-    "decade": "1980s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1981_mahaprachandaru_055",
     "title": "Maha Prachandaru (Original Soundtrack)",
     "movie": "Maha Prachandaru",
@@ -205,21 +190,6 @@
       "Chellapilla Satyam"
     ],
     "mood": "Melody",
-    "popularity": 96,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1981_shikari_363",
-    "title": "Shikari (Original Soundtrack)",
-    "movie": "Shikari",
-    "year": 1981,
-    "decade": "1980s",
-    "composer": "Yuvan Shankar Raja",
-    "singers": [
-      "Yuvan Shankar Raja"
-    ],
-    "mood": "Romantic",
     "popularity": 96,
     "language": "kannada",
     "bannerUrl": null
@@ -435,21 +405,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1980_kadigehodavaru_330",
-    "title": "Kadige Hodavaru (Original Soundtrack)",
-    "movie": "Kadige Hodavaru",
-    "year": 1980,
-    "decade": "1980s",
-    "composer": "Arjun Janya",
-    "singers": [
-      "Arjun Janya"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1980_mithuna_333",
     "title": "Mithuna (Original Soundtrack)",
     "movie": "Mithuna",
@@ -503,21 +458,6 @@
     "composer": "Chellapilla Satyam",
     "singers": [
       "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 94,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1985_vajramushti_461",
-    "title": "Vajra Mushti (Original Soundtrack)",
-    "movie": "Vajra Mushti",
-    "year": 1985,
-    "decade": "1980s",
-    "composer": "Yuvan Shankar Raja",
-    "singers": [
-      "Yuvan Shankar Raja"
     ],
     "mood": "Romantic",
     "popularity": 94,
@@ -1350,21 +1290,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1988_elusuttinakote_500",
-    "title": "Elu Suttina Kote (Original Soundtrack)",
-    "movie": "Elu Suttina Kote",
-    "year": 1988,
-    "decade": "1980s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1988_tabaranakathe_522",
     "title": "Tabarana Kathe (Original Soundtrack)",
     "movie": "Tabarana Kathe",
@@ -1570,21 +1495,6 @@
       "Gangai Amaran"
     ],
     "mood": "Melody",
-    "popularity": 86,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1985_satisakkubai_453",
-    "title": "Sati Sakkubai (Original Soundtrack)",
-    "movie": "Sati Sakkubai",
-    "year": 1985,
-    "decade": "1980s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Romantic",
     "popularity": 86,
     "language": "kannada",
     "bannerUrl": null
@@ -3555,21 +3465,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1988_bharath_495",
-    "title": "Bharath (Original Soundtrack)",
-    "movie": "Bharath",
-    "year": 1988,
-    "decade": "1980s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Romantic",
-    "popularity": 71,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1982_archana_287",
     "title": "Archana (Original Soundtrack)",
     "movie": "Archana",
@@ -3900,21 +3795,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_1981_henninasedu_357",
-    "title": "Hennina Sedu (Original Soundtrack)",
-    "movie": "Hennina Sedu",
-    "year": 1981,
-    "decade": "1980s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_1982_peddagedda_298",
     "title": "Pedda Gedda (Original Soundtrack)",
     "movie": "Pedda Gedda",
@@ -3940,21 +3820,6 @@
       "Chellapilla Satyam"
     ],
     "mood": "Romantic",
-    "popularity": 66,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1983_aakrosha_304",
-    "title": "Aakrosha (Original Soundtrack)",
-    "movie": "Aakrosha",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Melody",
     "popularity": 66,
     "language": "kannada",
     "bannerUrl": null
@@ -5110,21 +4975,6 @@
       "V. Manohar"
     ],
     "mood": "Melody",
-    "popularity": 64,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1985_thayikanasu_455",
-    "title": "Thayi Kanasu (Original Soundtrack)",
-    "movie": "Thayi Kanasu",
-    "year": 1985,
-    "decade": "1980s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
-    ],
-    "mood": "Romantic",
     "popularity": 64,
     "language": "kannada",
     "bannerUrl": null
@@ -6550,21 +6400,6 @@
       "Rajan-Nagendra"
     ],
     "mood": "Melody",
-    "popularity": 61,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1983_simhasana_269",
-    "title": "Simhasana (Original Soundtrack)",
-    "movie": "Simhasana",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 61,
     "language": "kannada",
     "bannerUrl": null
@@ -8108,36 +7943,6 @@
     "composer": "L. V. Gangadhara Sastry",
     "singers": [
       "L. V. Gangadhara Sastry"
-    ],
-    "mood": "Melody",
-    "popularity": 52,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1985_kartavya_443",
-    "title": "Kartavya (Original Soundtrack)",
-    "movie": "Kartavya",
-    "year": 1985,
-    "decade": "1980s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Romantic",
-    "popularity": 52,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_1986_brahmastra_402",
-    "title": "Brahmastra (Original Soundtrack)",
-    "movie": "Brahmastra",
-    "year": 1986,
-    "decade": "1980s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
     ],
     "mood": "Melody",
     "popularity": 52,

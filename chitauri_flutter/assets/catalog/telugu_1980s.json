@@ -136,8 +136,8 @@
   },
   {
     "id": "tel_1987_obrcbrt_792",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1987,
     "decade": "1980s",
     "composer": "P. Adinarayana Rao",
@@ -203,21 +203,6 @@
     "composer": "Chellapilla Satyam",
     "singers": [
       "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 96,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1980_kaliyugaravanasurudu_594",
-    "title": "Kaliyuga Ravanasurudu (Original Soundtrack)",
-    "movie": "Kaliyuga Ravanasurudu",
-    "year": 1980,
-    "decade": "1980s",
-    "composer": "Yuvan Shankar Raja",
-    "singers": [
-      "Yuvan Shankar Raja"
     ],
     "mood": "Melody",
     "popularity": 96,
@@ -301,8 +286,8 @@
   },
   {
     "id": "tel_1987_mbrabry_780",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1987,
     "decade": "1980s",
     "composer": "T. L. V. Prasad",
@@ -466,8 +451,8 @@
   },
   {
     "id": "tel_1987_sbrebrp_791",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1987,
     "decade": "1980s",
     "composer": "Ogirala Ramachandra Rao",
@@ -1410,21 +1395,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1987_abrpbrr_776",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 1987,
-    "decade": "1980s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1988_aakhariporatam_013",
     "title": "Aakhari Poratam (Original Soundtrack)",
     "movie": "Aakhari Poratam",
@@ -1770,21 +1740,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1982_shamshershanker_690",
-    "title": "Shamsher Shanker (Original Soundtrack)",
-    "movie": "Shamsher Shanker",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "Yuvan Shankar Raja",
-    "singers": [
-      "Yuvan Shankar Raja"
-    ],
-    "mood": "Melody",
-    "popularity": 90,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1983_chandasasanudu_342",
     "title": "Chanda Sasanudu (Original Soundtrack)",
     "movie": "Chanda Sasanudu",
@@ -1846,8 +1801,8 @@
   },
   {
     "id": "tel_1987_jbrubrl_785",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1987,
     "decade": "1980s",
     "composer": "T. K. Ramamoorthy",
@@ -2371,8 +2326,8 @@
   },
   {
     "id": "tel_1987_jbrubrn_783",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1987,
     "decade": "1980s",
     "composer": "Chakravarthy",
@@ -2438,21 +2393,6 @@
     "composer": "Bheems Ceciroleo",
     "singers": [
       "Bheems Ceciroleo"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1982_jayamalini_486",
-    "title": "Jayamalini (Original Soundtrack)",
-    "movie": "Jayamalini",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
     ],
     "mood": "Melody",
     "popularity": 86,
@@ -2700,21 +2640,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1982_eenadu_428",
-    "title": "Eenadu (Original Soundtrack)",
-    "movie": "Eenadu",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1982_dharmavaddi_626",
     "title": "Dharma Vaddi (Original Soundtrack)",
     "movie": "Dharma Vaddi",
@@ -2760,21 +2685,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1983_balidaanam_498",
-    "title": "Balidaanam (Original Soundtrack)",
-    "movie": "Balidaanam",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "Yuvan Shankar Raja",
-    "singers": [
-      "Yuvan Shankar Raja"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1983_idhikadhumugimpu_512",
     "title": "Idhi Kadhu Mugimpu (Original Soundtrack)",
     "movie": "Idhi Kadhu Mugimpu",
@@ -2798,36 +2708,6 @@
     "composer": "Mahati Swara Sagar",
     "singers": [
       "Mahati Swara Sagar"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1983_palleturipidugu_542",
-    "title": "Palleturi Pidugu (Original Soundtrack)",
-    "movie": "Palleturi Pidugu",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "Amit Trivedi",
-    "singers": [
-      "Amit Trivedi"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1983_pulidebba_554",
-    "title": "Puli Debba (Original Soundtrack)",
-    "movie": "Puli Debba",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
     ],
     "mood": "Melody",
     "popularity": 85,
@@ -3435,21 +3315,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1987_14_768",
-    "title": "14 (Original Soundtrack)",
-    "movie": "14",
-    "year": 1987,
-    "decade": "1980s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1981_ranikasularangamma_224",
     "title": "Rani Kasula Rangamma (Original Soundtrack)",
     "movie": "Rani Kasula Rangamma",
@@ -3533,21 +3398,6 @@
     "composer": "Kaala Bhairava",
     "singers": [
       "Kaala Bhairava"
-    ],
-    "mood": "Romantic",
-    "popularity": 83,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1982_amarageetham_685",
-    "title": "Amara Geetham (Original Soundtrack)",
-    "movie": "Amara Geetham",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
     ],
     "mood": "Romantic",
     "popularity": 83,
@@ -4365,21 +4215,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1982_emandoyisrimathigaru_667",
-    "title": "Emandoyi Srimathigaru (Original Soundtrack)",
-    "movie": "Emandoyi Srimathigaru",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Romantic",
-    "popularity": 77,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1984_mayuri_163",
     "title": "Mayuri (Original Soundtrack)",
     "movie": "Mayuri",
@@ -4451,21 +4286,6 @@
     ],
     "mood": "Romantic",
     "popularity": 77,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1980_mahalakshmi_719",
-    "title": "Mahalakshmi (Original Soundtrack)",
-    "movie": "Mahalakshmi",
-    "year": 1980,
-    "decade": "1980s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 76,
     "language": "telugu",
     "bannerUrl": null
   },
@@ -4568,21 +4388,6 @@
     "composer": "Sam C. S.",
     "singers": [
       "Sam C. S."
-    ],
-    "mood": "Romantic",
-    "popularity": 75,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1982_gramakakshalu_485",
-    "title": "Grama Kakshalu (Original Soundtrack)",
-    "movie": "Grama Kakshalu",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
     ],
     "mood": "Romantic",
     "popularity": 75,
@@ -4920,21 +4725,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1980_gayyaligangamma_715",
-    "title": "Gayyali Gangamma (Original Soundtrack)",
-    "movie": "Gayyali Gangamma",
-    "year": 1980,
-    "decade": "1980s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1982_vayyaribhamaluvagala_341",
     "title": "Vayyari Bhamalu Vagalamari Bhartalu (Original Soundtrack)",
     "movie": "Vayyari Bhamalu Vagalamari Bhartalu",
@@ -4943,21 +4733,6 @@
     "composer": "Rajan-Nagendra",
     "singers": [
       "Rajan-Nagendra"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1982_chalakichellamma_684",
-    "title": "Chalaki Chellamma (Original Soundtrack)",
-    "movie": "Chalaki Chellamma",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "A. R. Rahman",
-    "singers": [
-      "A. R. Rahman"
     ],
     "mood": "Melody",
     "popularity": 72,
@@ -5161,8 +4936,8 @@
   },
   {
     "id": "tel_1987_jbrabrn_767",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1987,
     "decade": "1980s",
     "composer": "Justin Prabhakaran",
@@ -5453,21 +5228,6 @@
     "composer": "S. Hanumantha Rao",
     "singers": [
       "S. Hanumantha Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 69,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1983_rajakumar_558",
-    "title": "Rajakumar (Original Soundtrack)",
-    "movie": "Rajakumar",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
     ],
     "mood": "Melody",
     "popularity": 69,
@@ -5790,21 +5550,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1986_jayammanade_040",
-    "title": "Jayam Manade (Original Soundtrack)",
-    "movie": "Jayam Manade",
-    "year": 1986,
-    "decade": "1980s",
-    "composer": "Harris Jayaraj",
-    "singers": [
-      "Harris Jayaraj"
-    ],
-    "mood": "Romantic",
-    "popularity": 67,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1989_bhaledampathulu_399",
     "title": "Bhale Dampathulu (Original Soundtrack)",
     "movie": "Bhale Dampathulu",
@@ -6045,21 +5790,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1982_premasankellu_427",
-    "title": "Prema Sankellu (Original Soundtrack)",
-    "movie": "Prema Sankellu",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1982_cancersukhavyadhulu_625",
     "title": "Cancer-Sukhavyadhulu (Original Soundtrack)",
     "movie": "Cancer-Sukhavyadhulu",
@@ -6070,21 +5800,6 @@
       "Bobo Shashi"
     ],
     "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1982_telugunaadu_638",
-    "title": "Telugunaadu (Original Soundtrack)",
-    "movie": "Telugunaadu",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "Amit Trivedi",
-    "singers": [
-      "Amit Trivedi"
-    ],
-    "mood": "Melody",
     "popularity": 66,
     "language": "telugu",
     "bannerUrl": null
@@ -6240,21 +5955,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1983_manavularamanninchan_532",
-    "title": "Manavulara Manninchandi (Original Soundtrack)",
-    "movie": "Manavulara Manninchandi",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1983_policevenkataswamy_549",
     "title": "Police Venkataswamy (Original Soundtrack)",
     "movie": "Police Venkataswamy",
@@ -6325,21 +6025,6 @@
       "Harshavardhan Rameshwar"
     ],
     "mood": "Romantic",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1983_siripurammonagadu_742",
-    "title": "Siripuram Monagadu (Original Soundtrack)",
-    "movie": "Siripuram Monagadu",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "Harris Jayaraj",
-    "singers": [
-      "Harris Jayaraj"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 66,
     "language": "telugu",
     "bannerUrl": null
@@ -6780,21 +6465,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1982_korukunnamogudu_677",
-    "title": "Korukunna Mogudu (Original Soundtrack)",
-    "movie": "Korukunna Mogudu",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1983_amarajeevi_244",
     "title": "Amarajeevi (Original Soundtrack)",
     "movie": "Amarajeevi",
@@ -7095,21 +6765,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1987_mbrabrr_769",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1987,
-    "decade": "1980s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1987_21_790",
     "title": "21 (Original Soundtrack)",
     "movie": "21",
@@ -7185,21 +6840,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1989_ooranthagolanta_381",
-    "title": "Oorantha Golanta (Original Soundtrack)",
-    "movie": "Oorantha Golanta",
-    "year": 1989,
-    "decade": "1980s",
-    "composer": "Thaman S",
-    "singers": [
-      "Thaman S"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1989_poolarangadu_408",
     "title": "Poola Rangadu (Original Soundtrack)",
     "movie": "Poola Rangadu",
@@ -7210,21 +6850,6 @@
       "Raj-Koti"
     ],
     "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1989_manchukutumbam_475",
-    "title": "Manchu Kutumbam (Original Soundtrack)",
-    "movie": "Manchu Kutumbam",
-    "year": 1989,
-    "decade": "1980s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 65,
     "language": "telugu",
     "bannerUrl": null
@@ -7343,21 +6968,6 @@
     "composer": "R. P. Patnaik",
     "singers": [
       "R. P. Patnaik"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1982_poolapallaki_637",
-    "title": "Poola Pallaki (Original Soundtrack)",
-    "movie": "Poola Pallaki",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "Thaman S",
-    "singers": [
-      "Thaman S"
     ],
     "mood": "Mass / Folk",
     "popularity": 64,
@@ -7710,21 +7320,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1987_27_775",
-    "title": "27 (Original Soundtrack)",
-    "movie": "27",
-    "year": 1987,
-    "decade": "1980s",
-    "composer": "A. R. Rahman",
-    "singers": [
-      "A. R. Rahman"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1987_maharshi_796",
     "title": "Maharshi (Original Soundtrack)",
     "movie": "Maharshi",
@@ -7915,21 +7510,6 @@
       "K. Chakravarthy"
     ],
     "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1980_maabhoomi_718",
-    "title": "Maa Bhoomi (Original Soundtrack)",
-    "movie": "Maa Bhoomi",
-    "year": 1980,
-    "decade": "1980s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Romantic",
     "popularity": 63,
     "language": "telugu",
     "bannerUrl": null
@@ -8205,21 +7785,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1983_agnisamadhi_492",
-    "title": "Agni Samadhi (Original Soundtrack)",
-    "movie": "Agni Samadhi",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "A. R. Rahman",
-    "singers": [
-      "A. R. Rahman"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1983_durgadevi_508",
     "title": "Durga Devi (Original Soundtrack)",
     "movie": "Durga Devi",
@@ -8490,21 +8055,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1986_pavitra_135",
-    "title": "Pavitra (Original Soundtrack)",
-    "movie": "Pavitra",
-    "year": 1986,
-    "decade": "1980s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1986_tandrapaparayudu_294",
     "title": "Tandra Paparayudu (Original Soundtrack)",
     "movie": "Tandra Paparayudu",
@@ -8530,21 +8080,6 @@
       "K. Chakravarthy"
     ],
     "mood": "Romantic",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1986_papikondalu_664",
-    "title": "Papikondalu (Original Soundtrack)",
-    "movie": "Papikondalu",
-    "year": 1986,
-    "decade": "1980s",
-    "composer": "Harris Jayaraj",
-    "singers": [
-      "Harris Jayaraj"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 63,
     "language": "telugu",
     "bannerUrl": null
@@ -8603,21 +8138,6 @@
     "composer": "K. Chakravarthy",
     "singers": [
       "K. Chakravarthy"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1987_12_781",
-    "title": "12 (Original Soundtrack)",
-    "movie": "12",
-    "year": 1987,
-    "decade": "1980s",
-    "composer": "Yuvan Shankar Raja",
-    "singers": [
-      "Yuvan Shankar Raja"
     ],
     "mood": "Melody",
     "popularity": 63,
@@ -8850,21 +8370,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1982_premamurthulu_628",
-    "title": "Prema Murthulu (Original Soundtrack)",
-    "movie": "Prema Murthulu",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1982_subbaraokikopamvachh_670",
     "title": "Subbarao Ki Kopam Vachhindi (Original Soundtrack)",
     "movie": "Subbarao Ki Kopam Vachhindi",
@@ -8965,21 +8470,6 @@
       "Vishal Chandrashekhar"
     ],
     "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1983_amayakudukadhuasadhy_493",
-    "title": "Amayakudu Kadhu Asadhyudu (Original Soundtrack)",
-    "movie": "Amayakudu Kadhu Asadhyudu",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 62,
     "language": "telugu",
     "bannerUrl": null
@@ -9330,21 +8820,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1987_hantakudiveta_387",
-    "title": "Hantakudi Veta (Original Soundtrack)",
-    "movie": "Hantakudi Veta",
-    "year": 1987,
-    "decade": "1980s",
-    "composer": "A. R. Rahman",
-    "singers": [
-      "A. R. Rahman"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1987_13_770",
     "title": "13 (Original Soundtrack)",
     "movie": "13",
@@ -9400,21 +8875,6 @@
       "Raj-Koti"
     ],
     "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1988_dongapelli_375",
-    "title": "Donga Pelli (Original Soundtrack)",
-    "movie": "Donga Pelli",
-    "year": 1988,
-    "decade": "1980s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 62,
     "language": "telugu",
     "bannerUrl": null
@@ -9765,21 +9225,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1983_nijamchebithenerama_541",
-    "title": "Nijam Chebithe Nerama (Original Soundtrack)",
-    "movie": "Nijam Chebithe Nerama",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "Thaman S",
-    "singers": [
-      "Thaman S"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1983_simhamthochelagatam_562",
     "title": "Simhamtho Chelagatam (Original Soundtrack)",
     "movie": "Simhamtho Chelagatam",
@@ -10051,8 +9496,8 @@
   },
   {
     "id": "tel_1987_nbrobrv_793",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1987,
     "decade": "1980s",
     "composer": "S. Hanumantha Rao",
@@ -10620,21 +10065,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1984_rojulumarayi_589",
-    "title": "Rojulu Marayi (Original Soundtrack)",
-    "movie": "Rojulu Marayi",
-    "year": 1984,
-    "decade": "1980s",
-    "composer": "Harris Jayaraj",
-    "singers": [
-      "Harris Jayaraj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1985_chattamthoporatam_006",
     "title": "Chattamtho Poratam (Original Soundtrack)",
     "movie": "Chattamtho Poratam",
@@ -11040,21 +10470,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1983_raakasiloya_557",
-    "title": "Raakasi Loya (Original Soundtrack)",
-    "movie": "Raakasi Loya",
-    "year": 1983,
-    "decade": "1980s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Romantic",
-    "popularity": 58,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1983_pandantikapuraniki12_738",
     "title": "Pandanti Kapuraniki 12 Suthralu (Original Soundtrack)",
     "movie": "Pandanti Kapuraniki 12 Suthralu",
@@ -11416,8 +10831,8 @@
   },
   {
     "id": "tel_1987_abrubrg_788",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1987,
     "decade": "1980s",
     "composer": "Rajendra Prasad",
@@ -11620,21 +11035,6 @@
       "Sam C. S."
     ],
     "mood": "Romantic",
-    "popularity": 54,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1982_pellillaperayya_678",
-    "title": "Pellilla Perayya (Original Soundtrack)",
-    "movie": "Pellilla Perayya",
-    "year": 1982,
-    "decade": "1980s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
-    ],
-    "mood": "Melody",
     "popularity": 54,
     "language": "telugu",
     "bannerUrl": null
@@ -12046,8 +11446,8 @@
   },
   {
     "id": "tel_1987_dbrebrc_795",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1987,
     "decade": "1980s",
     "composer": "T. Chalapathi Rao",
@@ -12190,21 +11590,6 @@
       "K. Chakravarthy"
     ],
     "mood": "Melody",
-    "popularity": 50,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1985_ragilegundelu_459",
-    "title": "Ragile Gundelu (Original Soundtrack)",
-    "movie": "Ragile Gundelu",
-    "year": 1985,
-    "decade": "1980s",
-    "composer": "Harris Jayaraj",
-    "singers": [
-      "Harris Jayaraj"
-    ],
-    "mood": "Romantic",
     "popularity": 50,
     "language": "telugu",
     "bannerUrl": null

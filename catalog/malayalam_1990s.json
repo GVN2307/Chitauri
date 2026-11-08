@@ -226,8 +226,8 @@
   },
   {
     "id": "mal_1996_abrubrg_864",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1996,
     "decade": "1990s",
     "composer": "Ilaiyaraaja",
@@ -256,8 +256,8 @@
   },
   {
     "id": "mal_1998_sbrebrp_878",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1998,
     "decade": "1990s",
     "composer": "Jassie Gift",
@@ -271,8 +271,8 @@
   },
   {
     "id": "mal_1999_mbrabrr_885",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1999,
     "decade": "1990s",
     "composer": "Johnson",
@@ -391,8 +391,8 @@
   },
   {
     "id": "mal_1998_dbrebrc_881",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1998,
     "decade": "1990s",
     "composer": "Ilaiyaraaja",
@@ -556,8 +556,8 @@
   },
   {
     "id": "mal_1997_fbrebrb_893",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1997,
     "decade": "1990s",
     "composer": "Reghu Kumar",
@@ -1531,8 +1531,8 @@
   },
   {
     "id": "mal_1990_jbrubrn_792",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1990,
     "decade": "1990s",
     "composer": "Jagathy Sreekumar",
@@ -1583,21 +1583,6 @@
     "composer": "Prakash Alex",
     "singers": [
       "Prakash Alex"
-    ],
-    "mood": "Melody",
-    "popularity": 90,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1994_varanamalyam_681",
-    "title": "Varanamalyam (Original Soundtrack)",
-    "movie": "Varanamalyam",
-    "year": 1994,
-    "decade": "1990s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
     ],
     "mood": "Melody",
     "popularity": 90,
@@ -1771,8 +1756,8 @@
   },
   {
     "id": "mal_1997_abrubrg_900",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1997,
     "decade": "1990s",
     "composer": "Suresh Gopi",
@@ -1831,8 +1816,8 @@
   },
   {
     "id": "mal_1999_jbrubrn_888",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1999,
     "decade": "1990s",
     "composer": "Mejo Joseph",
@@ -2161,8 +2146,8 @@
   },
   {
     "id": "mal_1996_mbrabry_860",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1996,
     "decade": "1990s",
     "composer": "Rahman",
@@ -2603,21 +2588,6 @@
     "composer": "A. T. Ummer",
     "singers": [
       "A. T. Ummer"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1991_aviraamam_776",
-    "title": "Aviraamam (Original Soundtrack)",
-    "movie": "Aviraamam",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
     ],
     "mood": "Melody",
     "popularity": 85,
@@ -3091,8 +3061,8 @@
   },
   {
     "id": "mal_1997_mbrabry_896",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1997,
     "decade": "1990s",
     "composer": "Ilaiyaraaja",
@@ -3113,21 +3083,6 @@
     "composer": "Kaithapram Damodaran Namboothiri",
     "singers": [
       "Kaithapram Damodaran Namboothiri"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1998_kulirkaattu_738",
-    "title": "Kulirkaattu (Original Soundtrack)",
-    "movie": "Kulirkaattu",
-    "year": 1998,
-    "decade": "1990s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
     ],
     "mood": "Melody",
     "popularity": 85,
@@ -3451,8 +3406,8 @@
   },
   {
     "id": "mal_1996_jbrubrl_863",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1996,
     "decade": "1990s",
     "composer": "Berny–Ignatius",
@@ -3526,8 +3481,8 @@
   },
   {
     "id": "mal_1999_fbrebrb_884",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1999,
     "decade": "1990s",
     "composer": "Uttam Singh",
@@ -3661,8 +3616,8 @@
   },
   {
     "id": "mal_1990_jbrubrl_795",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1990,
     "decade": "1990s",
     "composer": "P. Chandrakumar",
@@ -4021,8 +3976,8 @@
   },
   {
     "id": "mal_1997_obrcbrt_903",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1997,
     "decade": "1990s",
     "composer": "Ouseppachan",
@@ -4216,8 +4171,8 @@
   },
   {
     "id": "mal_1998_mbrabrr_873",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1998,
     "decade": "1990s",
     "composer": "Ishaan Dev",
@@ -4291,8 +4246,8 @@
   },
   {
     "id": "mal_1996_dbrebrc_870",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1996,
     "decade": "1990s",
     "composer": "Aby Tom Cyriac",
@@ -4351,8 +4306,8 @@
   },
   {
     "id": "mal_1999_obrcbrt_891",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1999,
     "decade": "1990s",
     "composer": "Prem Kumar",
@@ -4786,8 +4741,8 @@
   },
   {
     "id": "mal_1997_jbrubrl_899",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1997,
     "decade": "1990s",
     "composer": "Prem Kumar",
@@ -4966,8 +4921,8 @@
   },
   {
     "id": "mal_1996_fbrebrb_855",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1996,
     "decade": "1990s",
     "composer": "M. K. Arjunan",
@@ -5041,8 +4996,8 @@
   },
   {
     "id": "mal_1996_obrcbrt_866",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1996,
     "decade": "1990s",
     "composer": "Sam C. S.",
@@ -5101,8 +5056,8 @@
   },
   {
     "id": "mal_1999_mbrabry_887",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1999,
     "decade": "1990s",
     "composer": "Alphons Joseph",
@@ -5701,8 +5656,8 @@
   },
   {
     "id": "mal_1998_jbrubrn_876",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1998,
     "decade": "1990s",
     "composer": "Raghu Dixit",
@@ -6496,8 +6451,8 @@
   },
   {
     "id": "mal_1990_abrubrg_796",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1990,
     "decade": "1990s",
     "composer": "P. Chandrakumar",
@@ -6640,21 +6595,6 @@
       "S. Balakrishnan"
     ],
     "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1992_entetuitionteacher_592",
-    "title": "Ente Tuition Teacher (Original Soundtrack)",
-    "movie": "Ente Tuition Teacher",
-    "year": 1992,
-    "decade": "1990s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 66,
     "language": "malayalam",
     "bannerUrl": null
@@ -6856,8 +6796,8 @@
   },
   {
     "id": "mal_1996_abrpbrr_858",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1996,
     "decade": "1990s",
     "composer": "Ilaiyaraaja",
@@ -6895,21 +6835,6 @@
       "Ouseppachan"
     ],
     "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1997_ullasapoongattu_058",
-    "title": "Ullasapoongattu (Original Soundtrack)",
-    "movie": "Ullasapoongattu",
-    "year": 1997,
-    "decade": "1990s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
     "popularity": 66,
     "language": "malayalam",
     "bannerUrl": null
@@ -6961,8 +6886,8 @@
   },
   {
     "id": "mal_1997_sbrebrp_901",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1997,
     "decade": "1990s",
     "composer": "Johnson",
@@ -7006,8 +6931,8 @@
   },
   {
     "id": "mal_1998_fbrebrb_872",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1998,
     "decade": "1990s",
     "composer": "Deepak Dev",
@@ -7021,8 +6946,8 @@
   },
   {
     "id": "mal_1998_nbrobrv_880",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1998,
     "decade": "1990s",
     "composer": "Ifthi",
@@ -7531,8 +7456,8 @@
   },
   {
     "id": "mal_1996_sbrebrp_865",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1996,
     "decade": "1990s",
     "composer": "Bijibal",
@@ -7726,8 +7651,8 @@
   },
   {
     "id": "mal_1999_abrpbrr_886",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1999,
     "decade": "1990s",
     "composer": "Anil Johnson",
@@ -7741,8 +7666,8 @@
   },
   {
     "id": "mal_1999_sbrebrp_890",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1999,
     "decade": "1990s",
     "composer": "Johnson",
@@ -7900,21 +7825,6 @@
       "A. T. Ummer"
     ],
     "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1991_mizhikal_647",
-    "title": "Mizhikal (Original Soundtrack)",
-    "movie": "Mizhikal",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
     "popularity": 64,
     "language": "malayalam",
     "bannerUrl": null
@@ -8446,8 +8356,8 @@
   },
   {
     "id": "mal_1998_jbrabrn_871",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1998,
     "decade": "1990s",
     "composer": "V. Dakshinamoorthy",
@@ -8476,8 +8386,8 @@
   },
   {
     "id": "mal_1999_nbrobrv_892",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1999,
     "decade": "1990s",
     "composer": "Isaac Thomas Kottukapally",
@@ -8626,8 +8536,8 @@
   },
   {
     "id": "mal_1990_obrcbrt_801",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1990,
     "decade": "1990s",
     "composer": "Suresh Gopi",
@@ -8970,21 +8880,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1993_vaasarashayya_574",
-    "title": "Vaasarashayya (Original Soundtrack)",
-    "movie": "Vaasarashayya",
-    "year": 1993,
-    "decade": "1990s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1994_kinnaripuzhayoram_105",
     "title": "Kinnaripuzhayoram (Original Soundtrack)",
     "movie": "Kinnaripuzhayoram",
@@ -9241,8 +9136,8 @@
   },
   {
     "id": "mal_1996_mbrabrr_856",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1996,
     "decade": "1990s",
     "composer": "Midhun Asokan",
@@ -9376,8 +9271,8 @@
   },
   {
     "id": "mal_1997_jbrubrn_898",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1997,
     "decade": "1990s",
     "composer": "K. V. Mahadevan",
@@ -9406,8 +9301,8 @@
   },
   {
     "id": "mal_1998_jbrubrl_877",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1998,
     "decade": "1990s",
     "composer": "Jecin George",
@@ -9526,8 +9421,8 @@
   },
   {
     "id": "mal_1990_sbrebrp_799",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1990,
     "decade": "1990s",
     "composer": "Midhun Mukundan",
@@ -9623,21 +9518,6 @@
     "composer": "Basil C J",
     "singers": [
       "Basil C J"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1992_ellarumchollanu_172",
-    "title": "Ellarum Chollanu (Original Soundtrack)",
-    "movie": "Ellarum Chollanu",
-    "year": 1992,
-    "decade": "1990s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
     ],
     "mood": "Mass / Folk",
     "popularity": 62,
@@ -9976,8 +9856,8 @@
   },
   {
     "id": "mal_1996_jbrabrn_854",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1996,
     "decade": "1990s",
     "composer": "Sukumari",
@@ -10066,8 +9946,8 @@
   },
   {
     "id": "mal_1997_dbrebrc_904",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1997,
     "decade": "1990s",
     "composer": "Suresh Gopi",
@@ -10105,21 +9985,6 @@
       "Kaithapram Damodaran Namboothiri"
     ],
     "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1998_thirakalkkappuram_434",
-    "title": "Thirakalkkappuram (Original Soundtrack)",
-    "movie": "Thirakalkkappuram",
-    "year": 1998,
-    "decade": "1990s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
     "popularity": 62,
     "language": "malayalam",
     "bannerUrl": null
@@ -10261,8 +10126,8 @@
   },
   {
     "id": "mal_1999_jbrabrn_883",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1999,
     "decade": "1990s",
     "composer": "M. Jayachandran",
@@ -10396,8 +10261,8 @@
   },
   {
     "id": "mal_1990_fbrebrb_784",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1990,
     "decade": "1990s",
     "composer": "Anil Johnson",
@@ -10605,21 +10470,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1994_dadha_826",
-    "title": "Dadha (Original Soundtrack)",
-    "movie": "Dadha",
-    "year": 1994,
-    "decade": "1990s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1995_kusruthikaatu_226",
     "title": "Kusruthikaatu (Original Soundtrack)",
     "movie": "Kusruthikaatu",
@@ -10771,8 +10621,8 @@
   },
   {
     "id": "mal_1996_nbrobrv_868",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1996,
     "decade": "1990s",
     "composer": "B. A. Chidambaranath",
@@ -10810,21 +10660,6 @@
       "Vidyasagar"
     ],
     "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1997_manasam_264",
-    "title": "Manasam (Original Soundtrack)",
-    "movie": "Manasam",
-    "year": 1997,
-    "decade": "1990s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 61,
     "language": "malayalam",
     "bannerUrl": null
@@ -10951,8 +10786,8 @@
   },
   {
     "id": "mal_1998_obrcbrt_879",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1998,
     "decade": "1990s",
     "composer": "R. Govardhanam",
@@ -11071,8 +10906,8 @@
   },
   {
     "id": "mal_1999_abrubrg_889",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1999,
     "decade": "1990s",
     "composer": "K. J. Joy",
@@ -11146,8 +10981,8 @@
   },
   {
     "id": "mal_1990_mbrabrr_786",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1990,
     "decade": "1990s",
     "composer": "P. Chandrakumar",
@@ -11161,8 +10996,8 @@
   },
   {
     "id": "mal_1990_mbrabry_790",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1990,
     "decade": "1990s",
     "composer": "Isaac Thomas Kottukapally",
@@ -11468,21 +11303,6 @@
     "composer": "S. P. Venkatesh",
     "singers": [
       "S. P. Venkatesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1995_vrudhanmaresookshikk_497",
-    "title": "Vrudhanmare Sookshikkuka (Original Soundtrack)",
-    "movie": "Vrudhanmare Sookshikkuka",
-    "year": 1995,
-    "decade": "1990s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
     ],
     "mood": "Mass / Folk",
     "popularity": 60,
@@ -11806,8 +11626,8 @@
   },
   {
     "id": "mal_1998_abrpbrr_874",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1998,
     "decade": "1990s",
     "composer": "Johnson",
@@ -11956,8 +11776,8 @@
   },
   {
     "id": "mal_1997_abrpbrr_894",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1997,
     "decade": "1990s",
     "composer": "Sooraj S. Kurup",
@@ -12068,21 +11888,6 @@
     "composer": "Raveendran",
     "singers": [
       "Raveendran"
-    ],
-    "mood": "Melody",
-    "popularity": 58,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1992_kallanumpolisum_606",
-    "title": "Kallanum Polisum (Original Soundtrack)",
-    "movie": "Kallanum Polisum",
-    "year": 1992,
-    "decade": "1990s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
     ],
     "mood": "Melody",
     "popularity": 58,
@@ -12210,21 +12015,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1998_kottaramveettileappu_184",
-    "title": "Kottaram Veettile Apputtan (Original Soundtrack)",
-    "movie": "Kottaram Veettile Apputtan",
-    "year": 1998,
-    "decade": "1990s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 58,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1999_pallavurdevanarayana_342",
     "title": "Pallavur Devanarayanan (Original Soundtrack)",
     "movie": "Pallavur Devanarayanan",
@@ -12346,8 +12136,8 @@
   },
   {
     "id": "mal_1996_jbrubrn_861",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1996,
     "decade": "1990s",
     "composer": "Bennet–Veetraag",
@@ -12436,8 +12226,8 @@
   },
   {
     "id": "mal_1998_mbrabry_875",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1998,
     "decade": "1990s",
     "composer": "Stephen Devassy",
@@ -12466,8 +12256,8 @@
   },
   {
     "id": "mal_1990_jbrabrn_782",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1990,
     "decade": "1990s",
     "composer": "Sejo John",
@@ -13201,8 +12991,8 @@
   },
   {
     "id": "mal_1990_abrpbrl_789",
-    "title": "A<br />P<br />L (Original Soundtrack)",
-    "movie": "A<br />P<br />L",
+    "title": "A P L (Original Soundtrack)",
+    "movie": "A P L",
     "year": 1990,
     "decade": "1990s",
     "composer": "Harish Kumar",

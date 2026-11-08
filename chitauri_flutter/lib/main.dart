@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import 'models/track.dart';
 import 'services/storage_service.dart';
@@ -13,6 +14,7 @@ import 'views/profile_view.dart';
 import 'views/queue_view.dart';
 import 'views/telugu_recommendations_view.dart';
 import 'views/youtube_webview.dart';
+import 'widgets/language_onboarding_dialog.dart';
 import 'widgets/mini_player.dart';
 import 'widgets/vinyl_player_sheet.dart';
 
@@ -83,6 +85,19 @@ class _MainScreenState extends State<MainScreen> {
     Future.microtask(() async {
       await YouTubeService.instance.upgradeLegacyTrackNames();
       if (mounted) _loadTracks();
+    });
+
+    // Check first-launch language onboarding
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      final prefs = await SharedPreferences.getInstance();
+      if (!prefs.containsKey('selected_user_languages')) {
+        if (mounted) {
+          final chosen = await LanguageOnboardingDialog.show(context, isFirstLaunch: true);
+          if (chosen != null && mounted) {
+            setState(() {});
+          }
+        }
+      }
     });
   }
 
@@ -420,6 +435,30 @@ class _MainScreenState extends State<MainScreen> {
                     ),
                   ),
                   const Spacer(),
+                  // 🌐 Manage Languages button
+                  GestureDetector(
+                    onTap: () async {
+                      final chosen = await LanguageOnboardingDialog.show(context);
+                      if (chosen != null && mounted) {
+                        setState(() {});
+                      }
+                    },
+                    child: Container(
+                      margin: const EdgeInsets.only(right: 10),
+                      width: 32,
+                      height: 32,
+                      decoration: BoxDecoration(
+                        color: PulseColors.surfaceContainerHigh,
+                        shape: BoxShape.circle,
+                        border: Border.all(color: PulseColors.primaryMint.withOpacity(0.4)),
+                      ),
+                      child: const Icon(
+                        Icons.language,
+                        color: PulseColors.primaryMint,
+                        size: 18,
+                      ),
+                    ),
+                  ),
                   GestureDetector(
                     onTap: () {
                       setState(() {

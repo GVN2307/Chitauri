@@ -525,21 +525,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1992_chittemmamogudu_518",
-    "title": "Chittemma Mogudu (Original Soundtrack)",
-    "movie": "Chittemma Mogudu",
-    "year": 1992,
-    "decade": "1990s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1993_rendillapoojari_442",
     "title": "Rendilla Poojari (Original Soundtrack)",
     "movie": "Rendilla Poojari",
@@ -1980,21 +1965,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1992_drambedkar_349",
-    "title": "Dr. Ambedkar (Original Soundtrack)",
-    "movie": "Dr. Ambedkar",
-    "year": 1992,
-    "decade": "1990s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1992_adharsham_403",
     "title": "Adharsham (Original Soundtrack)",
     "movie": "Adharsham",
@@ -2445,21 +2415,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1993_manavaralipelli_441",
-    "title": "Manavarali Pelli (Original Soundtrack)",
-    "movie": "Manavarali Pelli",
-    "year": 1993,
-    "decade": "1990s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 83,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1999_krishnababu_027",
     "title": "Krishna Babu (Original Soundtrack)",
     "movie": "Krishna Babu",
@@ -2755,21 +2710,6 @@
       "Rajan-Nagendra"
     ],
     "mood": "Melody",
-    "popularity": 80,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1991_premaenthamadhuram_394",
-    "title": "Prema Entha Madhuram (Original Soundtrack)",
-    "movie": "Prema Entha Madhuram",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Romantic",
     "popularity": 80,
     "language": "telugu",
     "bannerUrl": null
@@ -3675,21 +3615,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1991_yugantam_402",
-    "title": "Yugantam (Original Soundtrack)",
-    "movie": "Yugantam",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Romantic",
-    "popularity": 72,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1992_rowdyinspector_070",
     "title": "Rowdy Inspector (Original Soundtrack)",
     "movie": "Rowdy Inspector",
@@ -3758,21 +3683,6 @@
     "composer": "Saluri Koteswara Rao",
     "singers": [
       "Saluri Koteswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1998_papenaapranam_463",
-    "title": "Pape Naa Pranam (Original Soundtrack)",
-    "movie": "Pape Naa Pranam",
-    "year": 1998,
-    "decade": "1990s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
     ],
     "mood": "Melody",
     "popularity": 72,
@@ -3983,21 +3893,6 @@
     "composer": "Mani Sharma",
     "singers": [
       "Mani Sharma"
-    ],
-    "mood": "Romantic",
-    "popularity": 70,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1999_ramasakkanodu_481",
-    "title": "Ramasakkanodu (Original Soundtrack)",
-    "movie": "Ramasakkanodu",
-    "year": 1999,
-    "decade": "1990s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
     ],
     "mood": "Romantic",
     "popularity": 70,
@@ -4320,36 +4215,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1991_athiradhudu_384",
-    "title": "Athiradhudu (Original Soundtrack)",
-    "movie": "Athiradhudu",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1991_nayakuralu_395",
-    "title": "Nayakuralu (Original Soundtrack)",
-    "movie": "Nayakuralu",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1991_yerramandaram_507",
     "title": "Yerra Mandaram (Original Soundtrack)",
     "movie": "Yerra Mandaram",
@@ -4485,21 +4350,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1996_mrugam_115",
-    "title": "Mrugam (Original Soundtrack)",
-    "movie": "Mrugam",
-    "year": 1996,
-    "decade": "1990s",
-    "composer": "Sri",
-    "singers": [
-      "Sri"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1997_master_142",
     "title": "Master (Original Soundtrack)",
     "movie": "Master",
@@ -4613,21 +4463,6 @@
     "composer": "Pendyala",
     "singers": [
       "Pendyala"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1998_subhavartha_580",
-    "title": "Subhavartha (Original Soundtrack)",
-    "movie": "Subhavartha",
-    "year": 1998,
-    "decade": "1990s",
-    "composer": "Devi Sri Prasad",
-    "singers": [
-      "Devi Sri Prasad"
     ],
     "mood": "Melody",
     "popularity": 66,
@@ -5295,21 +5130,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1991_sarpayagam_505",
-    "title": "Sarpayagam (Original Soundtrack)",
-    "movie": "Sarpayagam",
-    "year": 1991,
-    "decade": "1990s",
-    "composer": "Thaman S",
-    "singers": [
-      "Thaman S"
-    ],
-    "mood": "Romantic",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1992_motherindia_039",
     "title": "Mother India (Original Soundtrack)",
     "movie": "Mother India",
@@ -5363,21 +5183,6 @@
     "composer": "Karthik Raja",
     "singers": [
       "Karthik Raja"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1992_bhalekhaideelu_407",
-    "title": "Bhale Khaideelu (Original Soundtrack)",
-    "movie": "Bhale Khaideelu",
-    "year": 1992,
-    "decade": "1990s",
-    "composer": "Yuvan Shankar Raja",
-    "singers": [
-      "Yuvan Shankar Raja"
     ],
     "mood": "Melody",
     "popularity": 64,
@@ -6690,21 +6495,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1999_asalasandadi_473",
-    "title": "Asala Sandadi (Original Soundtrack)",
-    "movie": "Asala Sandadi",
-    "year": 1999,
-    "decade": "1990s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1990_yerramandaram_305",
     "title": "Yerra Mandaram (Original Soundtrack)",
     "movie": "Yerra Mandaram",
@@ -7045,21 +6835,6 @@
       "Mani Sharma"
     ],
     "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1998_snehithulu_579",
-    "title": "Snehithulu (Original Soundtrack)",
-    "movie": "Snehithulu",
-    "year": 1998,
-    "decade": "1990s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 61,
     "language": "telugu",
     "bannerUrl": null
@@ -7500,21 +7275,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1995_ammadonga_522",
-    "title": "Amma Donga (Original Soundtrack)",
-    "movie": "Amma Donga",
-    "year": 1995,
-    "decade": "1990s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1996_maavichiguru_017",
     "title": "Maavichiguru (Original Soundtrack)",
     "movie": "Maavichiguru",
@@ -7695,21 +7455,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tel_1990_anjali_553",
-    "title": "Anjali (Original Soundtrack)",
-    "movie": "Anjali",
-    "year": 1990,
-    "decade": "1990s",
-    "composer": "Harris Jayaraj",
-    "singers": [
-      "Harris Jayaraj"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
     "id": "tel_1994_muddulapriyudu_066",
     "title": "Muddula Priyudu (Original Soundtrack)",
     "movie": "Muddula Priyudu",
@@ -7733,21 +7478,6 @@
     "composer": "K. Chakravarthy",
     "singers": [
       "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1996_akkumbakkum_450",
-    "title": "Akkum Bakkum (Original Soundtrack)",
-    "movie": "Akkum Bakkum",
-    "year": 1996,
-    "decade": "1990s",
-    "composer": "Thaman S",
-    "singers": [
-      "Thaman S"
     ],
     "mood": "Romantic",
     "popularity": 59,
@@ -8005,21 +7735,6 @@
       "Rajendra Prasad"
     ],
     "mood": "Romantic",
-    "popularity": 56,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1994_pellikoduku_451",
-    "title": "Pelli Koduku (Original Soundtrack)",
-    "movie": "Pelli Koduku",
-    "year": 1994,
-    "decade": "1990s",
-    "composer": "Amit Trivedi",
-    "singers": [
-      "Amit Trivedi"
-    ],
-    "mood": "Melody",
     "popularity": 56,
     "language": "telugu",
     "bannerUrl": null
@@ -8498,21 +8213,6 @@
     "composer": "Raj-Koti",
     "singers": [
       "Raj-Koti"
-    ],
-    "mood": "Romantic",
-    "popularity": 52,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1995_aadaallamajaka_521",
-    "title": "Aadaalla Majaka (Original Soundtrack)",
-    "movie": "Aadaalla Majaka",
-    "year": 1995,
-    "decade": "1990s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
     ],
     "mood": "Romantic",
     "popularity": 52,

@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../models/telugu_song.dart';
@@ -10,9 +11,9 @@ import '../services/telugu_catalog_service.dart';
 import '../services/youtube_service.dart';
 import '../theme/pulse_theme.dart';
 import '../widgets/cached_banner_image.dart';
+import '../widgets/language_onboarding_dialog.dart';
 
 enum RecommendationViewMode {
-  largeBanner,
   iconGrid,
   compactList,
 }
@@ -47,7 +48,8 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
   @override
   bool get wantKeepAlive => true;
 
-  String _selectedLanguage = 'all'; // 'all', 'telugu', 'tamil', 'malayalam', 'kannada', 'hindi', 'english'
+  List<String> _userLanguages = ['telugu'];
+  String _selectedLanguage = 'all';
   String _selectedFilter = 'For You';
   RecommendationViewMode _viewMode = RecommendationViewMode.iconGrid;
   RecommendationSortOption _sortOption = RecommendationSortOption.recommended;
@@ -56,11 +58,12 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
   int _refreshCounter = 0;
   List<ScoredTeluguSong> _allRankedSongs = [];
   List<DynamicPlaylistMix> _dynamicMixes = [];
+  List<TeluguSong> _spotlightSongs = [];
   List<String> _topComposers = [];
 
-  // Lazy loading pagination
+  // Lazy loading pagination (+24 per scroll page)
   final ScrollController _scrollController = ScrollController();
-  int _displayedCount = 20;
+  int _displayedCount = 24;
   bool _isLoadingMore = false;
 
   // Active downloads map
@@ -97,7 +100,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     if (_scrollController.position.pixels >= _scrollController.position.maxScrollExtent * 0.75) {
       if (!_isLoadingMore && _displayedCount < _allRankedSongs.length) {
         setState(() {
-          _displayedCount = (_displayedCount + 20).clamp(0, _allRankedSongs.length);
+          _displayedCount = (_displayedCount + 24).clamp(0, _allRankedSongs.length);
         });
       } else if (!_isLoadingMore && _displayedCount >= _allRankedSongs.length) {
         _fetchMoreLiveSongs();
@@ -122,10 +125,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
       if (mounted) {
         setState(() {
           if (event.isCompleted) {
-            _downloadProgress.remove(event.songId);
-            _downloadStatusText.remove(event.songId);
             _completedSongIds.add(event.songId);
-          } else if (event.isFailed) {
             _downloadProgress.remove(event.songId);
             _downloadStatusText.remove(event.songId);
           } else {
@@ -147,6 +147,14 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
 
   Future<void> _initData() async {
     setState(() => _isLoading = true);
+    final prefs = await SharedPreferences.getInstance();
+    _userLanguages = prefs.getStringList('selected_user_languages') ?? ['telugu'];
+    if (_userLanguages.length == 1) {
+      _selectedLanguage = _userLanguages.first;
+    } else {
+      _selectedLanguage = 'all';
+    }
+
     await _tasteProfiler.initialize();
     await _catalogService.initializeCatalog();
     _topComposers = _tasteProfiler.getTopComposers(limit: 5);
@@ -155,34 +163,44 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
   }
 
   void _applyFilterAndSort() {
-    final all = _catalogService.getSongsByLanguage(_selectedLanguage);
-    List<TeluguSong> filteredPool = [];
+    // 1. Strict Language Candidate Pool
+    List<TeluguSong> rawPool;
+    if (_selectedLanguage == 'all') {
+      rawPool = _catalogService.allSongs
+          .where((s) => _userLanguages.contains(s.language.toLowerCase()))
+          .toList();
+    } else {
+      rawPool = _catalogService.allSongs
+          .where((s) => s.language.toLowerCase() == _selectedLanguage.toLowerCase())
+          .toList();
+    }
 
+    // 2. Filter Pool based on Category Filter Chips
+    List<TeluguSong> filteredPool = [];
     switch (_selectedFilter) {
       case 'For You':
-        filteredPool = all;
+        filteredPool = rawPool;
         break;
       case '70s–80s Retro':
-        filteredPool = _catalogService.getRetroSongs(language: _selectedLanguage);
+        filteredPool = rawPool.where((s) => s.decade == '1970s' || s.decade == '1980s').toList();
         break;
       case '90s–00s Gold':
-        filteredPool = _catalogService.getGoldSongs(language: _selectedLanguage);
+        filteredPool = rawPool.where((s) => s.decade == '1990s' || s.decade == '2000s').toList();
         break;
       case '2010s–20s Hits':
-        filteredPool = _catalogService.getModernHits(language: _selectedLanguage);
+        filteredPool = rawPool.where((s) => s.decade == '2010s' || s.decade == '2020s').toList();
         break;
       default:
-        filteredPool = _catalogService.getSongsByComposer(_selectedFilter, language: _selectedLanguage);
+        filteredPool = rawPool.where((s) => s.composer.toLowerCase().contains(_selectedFilter.toLowerCase())).toList();
         break;
     }
 
-    // Rank candidate songs using TasteProfiler with Underrated Gem Boost & Anti-Boredom Decay
+    // 3. Rank candidate songs using TasteProfiler
     var ranked = _tasteProfiler.rankSongs(filteredPool, excludeDownloaded: false);
 
-    // Apply Sorting
+    // 4. Apply Sorting
     switch (_sortOption) {
       case RecommendationSortOption.recommended:
-        // Already scored by TasteProfiler
         break;
       case RecommendationSortOption.titleAsc:
         ranked.sort((a, b) => a.song.title.toLowerCase().compareTo(b.song.title.toLowerCase()));
@@ -198,13 +216,40 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
         break;
     }
 
-    // Generate Dynamic Auto-Playlists for top carousel
-    _dynamicMixes = _tasteProfiler.generateDynamicMixes(all, refreshCounter: _refreshCounter);
+    // 5. Generate Dynamic Mixes strictly scoped to active language
+    _dynamicMixes = _tasteProfiler.generateDynamicMixes(rawPool, refreshCounter: _refreshCounter);
+
+    // 6. Generate Spotlight Shelf for Rhythm-DNA (Popularity 50–78, high rarity)
+    final candidatesForSpotlight = rawPool
+        .where((s) => s.popularity >= 50 && s.popularity <= 78 && s.bannerUrl != null && s.bannerUrl!.isNotEmpty)
+        .toList();
+    candidatesForSpotlight.shuffle(Random(_refreshCounter * 31 + DateTime.now().hour));
+    _spotlightSongs = candidatesForSpotlight.take(12).toList();
+    if (_spotlightSongs.length < 4) {
+      final fallbackSpotlight = rawPool.where((s) => s.popularity >= 50 && s.popularity <= 85).toList();
+      fallbackSpotlight.shuffle(Random(_refreshCounter * 17));
+      _spotlightSongs = fallbackSpotlight.take(12).toList();
+    }
 
     setState(() {
       _allRankedSongs = ranked;
-      _displayedCount = 20.clamp(0, _allRankedSongs.length);
+      _displayedCount = 24.clamp(0, _allRankedSongs.length);
     });
+  }
+
+  Future<void> _openLanguagePreferences() async {
+    final chosen = await LanguageOnboardingDialog.show(context, initial: _userLanguages);
+    if (chosen != null && mounted) {
+      final prefs = await SharedPreferences.getInstance();
+      final freshLangs = prefs.getStringList('selected_user_languages') ?? ['telugu'];
+      setState(() {
+        _userLanguages = freshLangs;
+        if (!_userLanguages.contains(_selectedLanguage) && _selectedLanguage != 'all') {
+          _selectedLanguage = _userLanguages.first;
+        }
+      });
+      _applyFilterAndSort();
+    }
   }
 
   Future<void> _onSongCardTap(TeluguSong song) async {
@@ -240,8 +285,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     setState(() {
       _downloadProgress[song.id] = 0.05;
       _downloadStatusText[song.id] = '0%';
-      // Remove immediately from UI feed so user gets instant responsive feedback
-      _allRankedSongs.removeWhere((item) => item.song.id == song.id);
+      _allRankedSongs.removeWhere((s) => s.song.id == song.id);
     });
 
     if (widget.onStartDownload != null) {
@@ -279,71 +323,6 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
           ),
         );
       }
-      return;
-    }
-
-    try {
-      await YouTubeService.instance.downloadTeluguRecommendation(
-        song,
-        onProgress: (progress, statusText) {
-          if (mounted) {
-            setState(() {
-              _downloadProgress[song.id] = progress;
-              _downloadStatusText[song.id] = statusText;
-            });
-          }
-        },
-      );
-
-      if (mounted) {
-        setState(() {
-          _downloadProgress.remove(song.id);
-          _downloadStatusText.remove(song.id);
-          _completedSongIds.add(song.id);
-        });
-
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Row(
-              children: [
-                const Icon(Icons.check_circle, color: PulseColors.onPrimary, size: 20),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    'Saved "${song.title}" to Offline Library',
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(color: PulseColors.onPrimary, fontWeight: FontWeight.bold, fontSize: 13),
-                  ),
-                ),
-              ],
-            ),
-            backgroundColor: PulseColors.primaryMint,
-            behavior: SnackBarBehavior.floating,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
-            duration: const Duration(seconds: 3),
-          ),
-        );
-      }
-    } catch (e) {
-      if (mounted) {
-        setState(() {
-          _downloadProgress.remove(song.id);
-          _downloadStatusText.remove(song.id);
-        });
-
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text(
-              'Failed to grab "${song.title}": ${e.toString().replaceAll('Exception:', '').trim()}',
-              maxLines: 2,
-              style: const TextStyle(color: Colors.white, fontSize: 12),
-            ),
-            backgroundColor: Colors.redAccent,
-            behavior: SnackBarBehavior.floating,
-          ),
-        );
-      }
     }
   }
 
@@ -357,28 +336,32 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
       ),
       builder: (ctx) {
         List<TeluguSong> currentTracks = List.from(mix.tracks);
+        int localRefresh = _refreshCounter;
         bool isLoadingMoreInModal = false;
 
         return StatefulBuilder(
           builder: (modalContext, setModalState) {
             return DraggableScrollableSheet(
-              initialChildSize: 0.70,
-              minChildSize: 0.40,
+              initialChildSize: 0.75,
+              minChildSize: 0.45,
               maxChildSize: 0.95,
               expand: false,
               builder: (_, sheetScrollController) {
                 sheetScrollController.addListener(() {
                   if (sheetScrollController.position.pixels >= sheetScrollController.position.maxScrollExtent * 0.8) {
-                    if (!isLoadingMoreInModal && currentTracks.length < 50) {
+                    if (!isLoadingMoreInModal && currentTracks.length < 60) {
                       setModalState(() => isLoadingMoreInModal = true);
-                      final allSongs = _catalogService.getSongsByLanguage(_selectedLanguage);
-                      final nextSeedMixes = _tasteProfiler.generateDynamicMixes(
-                        allSongs,
-                        refreshCounter: _refreshCounter + currentTracks.length,
+                      final rawPool = _selectedLanguage == 'all'
+                          ? _catalogService.allSongs.where((s) => _userLanguages.contains(s.language.toLowerCase())).toList()
+                          : _catalogService.allSongs.where((s) => s.language.toLowerCase() == _selectedLanguage.toLowerCase()).toList();
+
+                      final nextMixes = _tasteProfiler.generateDynamicMixes(
+                        rawPool,
+                        refreshCounter: localRefresh + currentTracks.length,
                       );
-                      final match = nextSeedMixes.firstWhere(
+                      final match = nextMixes.firstWhere(
                         (m) => m.title == mix.title,
-                        orElse: () => nextSeedMixes.first,
+                        orElse: () => nextMixes.first,
                       );
                       final fresh = match.tracks.where((t) => !currentTracks.any((c) => c.id == t.id)).toList();
                       setModalState(() {
@@ -437,9 +420,24 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                               ],
                             ),
                           ),
+                          IconButton(
+                            icon: const Icon(Icons.refresh_rounded, color: PulseColors.primaryMint, size: 22),
+                            tooltip: 'Refresh Mix',
+                            onPressed: () {
+                              setModalState(() {
+                                localRefresh += 79;
+                                final rawPool = _selectedLanguage == 'all'
+                                    ? _catalogService.allSongs.where((s) => _userLanguages.contains(s.language.toLowerCase())).toList()
+                                    : _catalogService.allSongs.where((s) => s.language.toLowerCase() == _selectedLanguage.toLowerCase()).toList();
+                                final freshMixes = _tasteProfiler.generateDynamicMixes(rawPool, refreshCounter: localRefresh);
+                                final match = freshMixes.firstWhere((m) => m.title == mix.title, orElse: () => freshMixes.first);
+                                currentTracks = List.from(match.tracks);
+                              });
+                            },
+                          ),
                         ],
                       ),
-                      const SizedBox(height: 16),
+                      const SizedBox(height: 14),
 
                       // Download Full Mix Queue Button
                       SizedBox(
@@ -565,297 +563,469 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
 
     final visibleSongs = _allRankedSongs.take(_displayedCount).toList();
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        // Top Header with Title, View Switcher & Sort Menu
-        Padding(
-          padding: const EdgeInsets.fromLTRB(16, 10, 16, 4),
-          child: Row(
-            children: [
-              const Icon(Icons.auto_awesome, color: PulseColors.primaryMint, size: 20),
-              const SizedBox(width: 8),
-              const Text(
-                'For You',
-                style: TextStyle(
-                  color: PulseColors.textWhite,
-                  fontSize: 20,
-                  fontWeight: FontWeight.bold,
-                  letterSpacing: -0.4,
-                ),
-              ),
-              const Spacer(),
-              // View Switcher Icon Button
-              _buildViewSwitcherButton(),
-              const SizedBox(width: 4),
-              // Sort Menu Button
-              _buildSortMenuButton(),
-            ],
-          ),
-        ),
-
-        // Horizontal Language Pills Bar (All, Telugu, Tamil, Malayalam, Kannada, Hindi, English)
-        SizedBox(
-          height: 34,
-          child: ListView(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            scrollDirection: Axis.horizontal,
-            children: [
-              _buildLanguagePill('All', 'all'),
-              const SizedBox(width: 6),
-              _buildLanguagePill('Telugu', 'telugu'),
-              const SizedBox(width: 6),
-              _buildLanguagePill('Tamil', 'tamil'),
-              const SizedBox(width: 6),
-              _buildLanguagePill('Malayalam', 'malayalam'),
-              const SizedBox(width: 6),
-              _buildLanguagePill('Kannada', 'kannada'),
-              const SizedBox(width: 6),
-              _buildLanguagePill('Hindi', 'hindi'),
-              const SizedBox(width: 6),
-              _buildLanguagePill('English', 'english'),
-            ],
-          ),
-        ),
-
-        // Horizontal Dynamic Mix Banners Carousel
-        if (_dynamicMixes.isNotEmpty)
-          SizedBox(
-            height: 110,
-            child: ListView.separated(
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-              scrollDirection: Axis.horizontal,
-              itemCount: _dynamicMixes.length,
-              separatorBuilder: (_, __) => const SizedBox(width: 12),
-              itemBuilder: (context, index) {
-                final mix = _dynamicMixes[index];
-                return _buildDynamicMixCard(mix);
-              },
-            ),
-          ),
-
-        // Category Filter Chips
-        _buildFilterChips(),
-
-        // Feed of Songs (Large Banner / Grid / List)
-        Expanded(
-          child: RefreshIndicator(
-            color: PulseColors.primaryMint,
-            backgroundColor: PulseColors.cardSurface,
-            onRefresh: () async {
-              setState(() {
-                _refreshCounter++;
-                _tasteProfiler.clearSessionImpressions();
-              });
-              await _catalogService.refreshFromCloud(language: _selectedLanguage);
-              _applyFilterAndSort();
-            },
-            child: visibleSongs.isEmpty
-                ? const Center(
-                    child: Text(
-                      'No songs found for this selection.',
-                      style: TextStyle(color: PulseColors.textMuted),
-                    ),
-                  )
-                : _buildSongsView(visibleSongs),
-          ),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildLanguagePill(String label, String value) {
-    final isSelected = _selectedLanguage == value;
-    return GestureDetector(
-      onTap: () {
-        if (_selectedLanguage != value) {
-          setState(() {
-            _selectedLanguage = value;
-          });
-          _applyFilterAndSort();
-        }
-      },
-      child: AnimatedContainer(
-        duration: const Duration(milliseconds: 180),
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-        decoration: BoxDecoration(
-          color: isSelected ? PulseColors.primaryMint : PulseColors.surfaceContainerHigh,
-          borderRadius: BorderRadius.circular(16),
-          border: Border.all(
-            color: isSelected ? PulseColors.primaryMint : PulseColors.cardBorder,
-            width: 1,
-          ),
-        ),
-        child: Text(
-          label,
-          style: TextStyle(
-            color: isSelected ? PulseColors.onPrimary : PulseColors.textWhite,
-            fontSize: 11,
-            fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
-          ),
-        ),
-      ),
-    );
-  }
-
-  Widget _buildViewSwitcherButton() {
-    IconData icon;
-    switch (_viewMode) {
-      case RecommendationViewMode.largeBanner:
-        icon = Icons.view_agenda_rounded;
-        break;
-      case RecommendationViewMode.iconGrid:
-        icon = Icons.grid_view_rounded;
-        break;
-      case RecommendationViewMode.compactList:
-        icon = Icons.view_headline_rounded;
-        break;
-    }
-
-    return IconButton(
-      icon: Icon(icon, color: PulseColors.primaryMint, size: 20),
-      tooltip: 'Switch View Mode',
-      onPressed: () {
+    return RefreshIndicator(
+      color: PulseColors.primaryMint,
+      backgroundColor: PulseColors.cardSurface,
+      onRefresh: () async {
         setState(() {
-          if (_viewMode == RecommendationViewMode.largeBanner) {
-            _viewMode = RecommendationViewMode.iconGrid;
-          } else if (_viewMode == RecommendationViewMode.iconGrid) {
-            _viewMode = RecommendationViewMode.compactList;
-          } else {
-            _viewMode = RecommendationViewMode.largeBanner;
-          }
+          _refreshCounter++;
+          _tasteProfiler.clearSessionImpressions();
         });
-        SharedPreferences.getInstance().then(
-          (p) => p.setInt('for_you_view_mode', _viewMode.index),
-        );
-      },
-    );
-  }
-
-  Widget _buildSortMenuButton() {
-    return PopupMenuButton<RecommendationSortOption>(
-      icon: const Icon(Icons.sort_rounded, color: PulseColors.textWhite, size: 20),
-      tooltip: 'Sort Songs',
-      color: PulseColors.surfaceContainerHigh,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-      onSelected: (opt) {
-        setState(() {
-          _sortOption = opt;
-        });
+        await _catalogService.refreshFromCloud(language: _selectedLanguage);
         _applyFilterAndSort();
       },
-      itemBuilder: (ctx) => [
-        const PopupMenuItem(
-          value: RecommendationSortOption.recommended,
-          child: Text('Recommended For You', style: TextStyle(color: PulseColors.textWhite, fontSize: 13)),
-        ),
-        const PopupMenuItem(
-          value: RecommendationSortOption.titleAsc,
-          child: Text('Title (A–Z)', style: TextStyle(color: PulseColors.textWhite, fontSize: 13)),
-        ),
-        const PopupMenuItem(
-          value: RecommendationSortOption.titleDesc,
-          child: Text('Title (Z–A)', style: TextStyle(color: PulseColors.textWhite, fontSize: 13)),
-        ),
-        const PopupMenuItem(
-          value: RecommendationSortOption.latestFirst,
-          child: Text('Latest First (2026 → 1970)', style: TextStyle(color: PulseColors.textWhite, fontSize: 13)),
-        ),
-        const PopupMenuItem(
-          value: RecommendationSortOption.oldestFirst,
-          child: Text('Oldest First (1970 → 2026)', style: TextStyle(color: PulseColors.textWhite, fontSize: 13)),
-        ),
-      ],
-    );
-  }
+      child: CustomScrollView(
+        controller: _scrollController,
+        slivers: [
+          // 1. Sticky Control Bar & Filter Header
+          SliverToBoxAdapter(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                // Top Header Row
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
+                  child: Row(
+                    children: [
+                      const Icon(Icons.auto_awesome, color: PulseColors.primaryMint, size: 22),
+                      const SizedBox(width: 8),
+                      const Text(
+                        'For You',
+                        style: TextStyle(
+                          color: PulseColors.textWhite,
+                          fontSize: 22,
+                          fontWeight: FontWeight.bold,
+                          letterSpacing: -0.4,
+                        ),
+                      ),
+                      const Spacer(),
+                      // Refresh Feed Button
+                      IconButton(
+                        icon: const Icon(Icons.refresh_rounded, color: PulseColors.textMuted, size: 22),
+                        tooltip: 'Refresh Feed',
+                        onPressed: () {
+                          setState(() {
+                            _refreshCounter++;
+                            _tasteProfiler.clearSessionImpressions();
+                          });
+                          _applyFilterAndSort();
+                        },
+                      ),
+                      // View Switcher (Square Grid vs List)
+                      _buildViewSwitcherButton(),
+                      // Sort Menu Button
+                      _buildSortMenuButton(),
+                      // Manage Languages Button
+                      IconButton(
+                        icon: const Icon(Icons.language, color: PulseColors.primaryMint, size: 22),
+                        tooltip: 'Manage Languages',
+                        onPressed: _openLanguagePreferences,
+                      ),
+                    ],
+                  ),
+                ),
 
-  Widget _buildDynamicMixCard(DynamicPlaylistMix mix) {
-    return GestureDetector(
-      onTap: () => _showDynamicMixModal(mix),
-      child: Container(
-        width: 220,
-        padding: const EdgeInsets.all(12),
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(16),
-          gradient: const LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: [
-              Color(0xFF1E2822),
-              Color(0xFF16161A),
-            ],
-          ),
-          border: Border.all(color: PulseColors.primaryMint.withOpacity(0.3), width: 1),
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Row(
-              children: [
-                const Icon(Icons.auto_awesome, color: PulseColors.primaryMint, size: 18),
-                const SizedBox(width: 6),
-                Expanded(
+                // Horizontal Language Pills Bar
+                _buildLanguagePillsBar(),
+                const SizedBox(height: 12),
+
+                // Section 1: Spotify-Style 2-Column Compact Mix Grid (6 Mix Cards)
+                if (_dynamicMixes.isNotEmpty) ...[
+                  const Padding(
+                    padding: EdgeInsets.symmetric(horizontal: 16),
+                    child: Text(
+                      'Your Daily Mixes',
+                      style: TextStyle(
+                        color: PulseColors.textWhite,
+                        fontSize: 16,
+                        fontWeight: FontWeight.bold,
+                        letterSpacing: -0.2,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  _buildSpotifyCompactMixGrid(),
+                  const SizedBox(height: 16),
+                ],
+
+                // Section 2: "Picked For Your Rhythm-DNA" Spotlight Shelf
+                if (_spotlightSongs.isNotEmpty) ...[
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 16),
+                    child: Row(
+                      children: [
+                        const Text(
+                          'Picked For Your Rhythm-DNA',
+                          style: TextStyle(
+                            color: PulseColors.textWhite,
+                            fontSize: 16,
+                            fontWeight: FontWeight.bold,
+                            letterSpacing: -0.2,
+                          ),
+                        ),
+                        const Spacer(),
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: PulseColors.primaryMint.withOpacity(0.12),
+                            borderRadius: BorderRadius.circular(10),
+                            border: Border.all(color: PulseColors.primaryMint.withOpacity(0.3)),
+                          ),
+                          child: const Text(
+                            'Pop. 50–78',
+                            style: TextStyle(
+                              color: PulseColors.primaryMint,
+                              fontSize: 10,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  _buildSpotlightShelf(),
+                  const SizedBox(height: 16),
+                ],
+
+                // Section 3: Category Filter Chips Header
+                const Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 16),
                   child: Text(
-                    mix.title,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(
+                    'Discover & Explore',
+                    style: TextStyle(
                       color: PulseColors.textWhite,
+                      fontSize: 16,
                       fontWeight: FontWeight.bold,
-                      fontSize: 13,
+                      letterSpacing: -0.2,
                     ),
                   ),
                 ),
-                GestureDetector(
-                  onTap: () {
-                    setState(() {
-                      _refreshCounter++;
-                    });
-                    _applyFilterAndSort();
-                  },
-                  child: Container(
-                    padding: const EdgeInsets.all(4),
-                    decoration: BoxDecoration(
-                      color: PulseColors.surfaceContainerHigh.withOpacity(0.6),
-                      shape: BoxShape.circle,
-                    ),
-                    child: const Icon(Icons.refresh_rounded, color: PulseColors.primaryMint, size: 14),
-                  ),
-                ),
+                const SizedBox(height: 8),
+                _buildFilterChips(),
+                const SizedBox(height: 10),
               ],
             ),
-            const SizedBox(height: 4),
-            Text(
-              mix.subtitle,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: const TextStyle(color: PulseColors.textMuted, fontSize: 11),
-            ),
-            const SizedBox(height: 8),
-            Row(
-              children: [
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                  decoration: BoxDecoration(
-                    color: PulseColors.primaryMint.withOpacity(0.15),
-                    borderRadius: BorderRadius.circular(8),
-                  ),
+          ),
+
+          // 2. Main Discovery Feed (SliverGrid or SliverList)
+          if (visibleSongs.isEmpty)
+            const SliverToBoxAdapter(
+              child: Padding(
+                padding: EdgeInsets.symmetric(vertical: 40),
+                child: Center(
                   child: Text(
-                    '${mix.tracks.length} Songs',
-                    style: const TextStyle(color: PulseColors.primaryMint, fontSize: 10, fontWeight: FontWeight.bold),
+                    'No songs found for this selection.',
+                    style: TextStyle(color: PulseColors.textMuted),
                   ),
                 ),
-                const Spacer(),
-                const Icon(Icons.arrow_forward_ios_rounded, color: PulseColors.textZinc, size: 12),
+              ),
+            )
+          else if (_viewMode == RecommendationViewMode.iconGrid)
+            SliverPadding(
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              sliver: SliverGrid(
+                gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                  crossAxisCount: 2,
+                  crossAxisSpacing: 12,
+                  mainAxisSpacing: 12,
+                  childAspectRatio: 0.74,
+                ),
+                delegate: SliverChildBuilderDelegate(
+                  (context, index) {
+                    final item = visibleSongs[index];
+                    _tasteProfiler.recordSessionImpression(item.song.id);
+                    return _buildGridCard(item);
+                  },
+                  childCount: visibleSongs.length,
+                ),
+              ),
+            )
+          else
+            SliverPadding(
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              sliver: SliverList(
+                delegate: SliverChildBuilderDelegate(
+                  (context, index) {
+                    final item = visibleSongs[index];
+                    _tasteProfiler.recordSessionImpression(item.song.id);
+                    return _buildCompactListCard(item);
+                  },
+                  childCount: visibleSongs.length,
+                ),
+              ),
+            ),
+
+          // 3. Bottom Spacing & Loading Indicator
+          SliverToBoxAdapter(
+            child: Column(
+              children: [
+                if (_isLoadingMore)
+                  const Padding(
+                    padding: EdgeInsets.all(16.0),
+                    child: Center(
+                      child: CircularProgressIndicator(
+                        strokeWidth: 2,
+                        color: PulseColors.primaryMint,
+                      ),
+                    ),
+                  ),
+                const SizedBox(height: 100),
               ],
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }
 
+  // Language Pills Bar (strictly user-selected languages)
+  Widget _buildLanguagePillsBar() {
+    final List<Map<String, String>> pills = [];
+    if (_userLanguages.length > 1) {
+      pills.add({'label': 'All', 'value': 'all'});
+    }
+    for (final l in _userLanguages) {
+      final title = l.isNotEmpty ? l[0].toUpperCase() + l.substring(1) : l;
+      pills.add({'label': title, 'value': l});
+    }
+
+    return SizedBox(
+      height: 34,
+      child: ListView.separated(
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+        scrollDirection: Axis.horizontal,
+        itemCount: pills.length,
+        separatorBuilder: (_, __) => const SizedBox(width: 8),
+        itemBuilder: (context, index) {
+          final p = pills[index];
+          final isSelected = _selectedLanguage == p['value'];
+
+          return GestureDetector(
+            onTap: () {
+              if (_selectedLanguage != p['value']) {
+                setState(() {
+                  _selectedLanguage = p['value']!;
+                });
+                _applyFilterAndSort();
+              }
+            },
+            child: AnimatedContainer(
+              duration: const Duration(milliseconds: 180),
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+              decoration: BoxDecoration(
+                color: isSelected ? PulseColors.primaryMint : PulseColors.surfaceContainerHigh,
+                borderRadius: BorderRadius.circular(16),
+                border: Border.all(
+                  color: isSelected ? PulseColors.primaryMint : PulseColors.cardBorder,
+                  width: 1,
+                ),
+              ),
+              child: Text(
+                p['label']!,
+                style: TextStyle(
+                  color: isSelected ? PulseColors.onPrimary : PulseColors.textWhite,
+                  fontSize: 12,
+                  fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
+                ),
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  // Section 1: Spotify 2-Column Compact Mix Grid (6 Rectangular Mix Cards)
+  Widget _buildSpotifyCompactMixGrid() {
+    final displayMixes = _dynamicMixes.take(6).toList();
+
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      child: GridView.builder(
+        shrinkWrap: true,
+        physics: const NeverScrollableScrollPhysics(),
+        gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+          crossAxisCount: 2,
+          crossAxisSpacing: 8,
+          mainAxisSpacing: 8,
+          childAspectRatio: 2.7,
+        ),
+        itemCount: displayMixes.length,
+        itemBuilder: (context, index) {
+          final mix = displayMixes[index];
+          final firstBanner = mix.tracks.isNotEmpty ? mix.tracks.first.bannerUrl : null;
+
+          return InkWell(
+            onTap: () => _showDynamicMixModal(mix),
+            borderRadius: BorderRadius.circular(8),
+            child: Container(
+              decoration: BoxDecoration(
+                color: PulseColors.surfaceContainerHigh,
+                borderRadius: BorderRadius.circular(8),
+                border: Border.all(color: const Color(0x1AFFFFFF), width: 0.8),
+              ),
+              child: Row(
+                children: [
+                  ClipRRect(
+                    borderRadius: const BorderRadius.horizontal(left: Radius.circular(8)),
+                    child: CachedBannerImage(
+                      imageUrl: firstBanner,
+                      width: 54,
+                      height: 54,
+                      fit: BoxFit.cover,
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      mix.title,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        color: PulseColors.textWhite,
+                        fontSize: 12,
+                        fontWeight: FontWeight.bold,
+                        height: 1.2,
+                      ),
+                    ),
+                  ),
+                  GestureDetector(
+                    onTap: () {
+                      setState(() {
+                        _refreshCounter++;
+                      });
+                      _applyFilterAndSort();
+                    },
+                    child: Container(
+                      padding: const EdgeInsets.all(6),
+                      margin: const EdgeInsets.only(right: 6),
+                      decoration: BoxDecoration(
+                        color: PulseColors.surfaceContainerLowest.withOpacity(0.5),
+                        shape: BoxShape.circle,
+                      ),
+                      child: const Icon(
+                        Icons.refresh_rounded,
+                        color: PulseColors.primaryMint,
+                        size: 14,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  // Section 2: "Picked For Your Rhythm-DNA" Spotlight Shelf (Horizontal scrolling)
+  Widget _buildSpotlightShelf() {
+    return SizedBox(
+      height: 195,
+      child: ListView.separated(
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+        scrollDirection: Axis.horizontal,
+        itemCount: _spotlightSongs.length,
+        separatorBuilder: (_, __) => const SizedBox(width: 12),
+        itemBuilder: (context, index) {
+          final song = _spotlightSongs[index];
+          final isSaved = _completedSongIds.contains(song.id) || _tasteProfiler.isSongDownloaded(song);
+
+          return GestureDetector(
+            onTap: () => _onSongCardTap(song),
+            child: Container(
+              width: 136,
+              decoration: BoxDecoration(
+                color: PulseColors.cardSurface,
+                borderRadius: BorderRadius.circular(12),
+                border: Border.all(color: PulseColors.cardBorder, width: 0.8),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  ClipRRect(
+                    borderRadius: const BorderRadius.vertical(top: Radius.circular(12)),
+                    child: Stack(
+                      children: [
+                        CachedBannerImage(
+                          imageUrl: song.bannerUrl,
+                          width: 136,
+                          height: 125,
+                          fit: BoxFit.cover,
+                        ),
+                        Positioned(
+                          top: 6,
+                          right: 6,
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                            decoration: BoxDecoration(
+                              color: PulseColors.background.withOpacity(0.85),
+                              borderRadius: BorderRadius.circular(6),
+                            ),
+                            child: Text(
+                              '${song.year}',
+                              style: const TextStyle(
+                                color: PulseColors.primaryMint,
+                                fontSize: 9,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(8, 6, 8, 4),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          children: [
+                            Expanded(
+                              child: Text(
+                                song.title,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(
+                                  color: PulseColors.textWhite,
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.bold,
+                                ),
+                              ),
+                            ),
+                            Icon(
+                              isSaved ? Icons.check_circle_rounded : Icons.download_rounded,
+                              color: PulseColors.primaryMint,
+                              size: 15,
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 2),
+                        Text(
+                          song.subtitle,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            color: PulseColors.textMuted,
+                            fontSize: 10,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  // Category Filter Chips
   Widget _buildFilterChips() {
     final List<String> allFilters = [
       'For You',
@@ -866,9 +1036,9 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     ];
 
     return SizedBox(
-      height: 44,
+      height: 38,
       child: ListView.separated(
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+        padding: const EdgeInsets.symmetric(horizontal: 16),
         scrollDirection: Axis.horizontal,
         itemCount: allFilters.length,
         separatorBuilder: (_, __) => const SizedBox(width: 8),
@@ -883,7 +1053,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
             },
             child: AnimatedContainer(
               duration: const Duration(milliseconds: 180),
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
               decoration: BoxDecoration(
                 color: isSelected ? PulseColors.primaryMint : PulseColors.cardSurface,
                 borderRadius: BorderRadius.circular(20),
@@ -909,229 +1079,64 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     );
   }
 
-  Widget _buildSongsView(List<ScoredTeluguSong> songs) {
-    switch (_viewMode) {
-      case RecommendationViewMode.largeBanner:
-        return ListView.builder(
-          key: const PageStorageKey('for_you_large_banner_list'),
-          controller: _scrollController,
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-          itemCount: songs.length,
-          itemBuilder: (context, index) {
-            final item = songs[index];
-            _tasteProfiler.recordSessionImpression(item.song.id);
-            return _buildLargeBannerCard(item);
-          },
-        );
-
-      case RecommendationViewMode.iconGrid:
-        return GridView.builder(
-          key: const PageStorageKey('for_you_icon_grid'),
-          controller: _scrollController,
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-          gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-            crossAxisCount: 2,
-            crossAxisSpacing: 12,
-            mainAxisSpacing: 12,
-            childAspectRatio: 0.76,
-          ),
-          itemCount: songs.length,
-          itemBuilder: (context, index) {
-            final item = songs[index];
-            _tasteProfiler.recordSessionImpression(item.song.id);
-            return _buildGridCard(item);
-          },
-        );
-
-      case RecommendationViewMode.compactList:
-        return ListView.builder(
-          key: const PageStorageKey('for_you_compact_list'),
-          controller: _scrollController,
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-          itemCount: songs.length,
-          itemBuilder: (context, index) {
-            final item = songs[index];
-            _tasteProfiler.recordSessionImpression(item.song.id);
-            return _buildCompactListCard(item);
-          },
-        );
-    }
+  Widget _buildViewSwitcherButton() {
+    final isGrid = _viewMode == RecommendationViewMode.iconGrid;
+    return IconButton(
+      icon: Icon(
+        isGrid ? Icons.grid_view_rounded : Icons.view_list_rounded,
+        color: PulseColors.textWhite,
+        size: 20,
+      ),
+      tooltip: isGrid ? 'Switch to List View' : 'Switch to Square Tile Grid',
+      onPressed: () async {
+        final nextMode = isGrid ? RecommendationViewMode.compactList : RecommendationViewMode.iconGrid;
+        setState(() => _viewMode = nextMode);
+        final prefs = await SharedPreferences.getInstance();
+        await prefs.setInt('for_you_view_mode', nextMode.index);
+      },
+    );
   }
 
-  // 1. Large 16:9 Banner Card (Default)
-  Widget _buildLargeBannerCard(ScoredTeluguSong item) {
-    final song = item.song;
-    final isSaved = _completedSongIds.contains(song.id) || _tasteProfiler.isSongDownloaded(song);
-    final isDownloading = _downloadProgress.containsKey(song.id);
-
-    return GestureDetector(
-      behavior: HitTestBehavior.opaque,
-      onTap: () => _onSongCardTap(song),
-      child: Container(
-        margin: const EdgeInsets.only(bottom: 16),
-        height: 190,
-      decoration: BoxDecoration(
-        color: PulseColors.cardSurface,
-        borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: PulseColors.cardBorder, width: 1),
-      ),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(16),
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            // Background High-Res Banner
-            CachedBannerImage(
-              imageUrl: song.bannerUrl,
-              width: double.infinity,
-              height: 190,
-              fit: BoxFit.cover,
-            ),
-
-            // Gradient Shade for High-Contrast Legibility
-            Container(
-              decoration: const BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: [
-                    Color(0x330B0B0E),
-                    Color(0x990B0B0E),
-                    Color(0xF00B0B0E),
-                  ],
-                  stops: [0.0, 0.5, 1.0],
-                ),
-              ),
-            ),
-
-            // Card Content
-            Padding(
-              padding: const EdgeInsets.all(14),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  // Top Row: Rationale Pill Badge
-                  Row(
-                    children: [
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                        decoration: BoxDecoration(
-                          color: PulseColors.background.withOpacity(0.85),
-                          borderRadius: BorderRadius.circular(20),
-                          border: Border.all(color: PulseColors.primaryMint.withOpacity(0.6), width: 1),
-                        ),
-                        child: Text(
-                          item.recommendationReason,
-                          style: const TextStyle(
-                            color: PulseColors.primaryMint,
-                            fontSize: 11,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      ),
-                      const Spacer(),
-                      if (song.language == 'english')
-                        Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                          decoration: BoxDecoration(
-                            color: PulseColors.surfaceContainerHigh,
-                            borderRadius: BorderRadius.circular(6),
-                          ),
-                          child: const Text('EN', style: TextStyle(color: PulseColors.textMuted, fontSize: 10)),
-                        ),
-                    ],
-                  ),
-
-                  const Spacer(),
-
-                  // Bottom Row: Details and Instant Action Button
-                  Row(
-                    crossAxisAlignment: CrossAxisAlignment.end,
-                    children: [
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Text(
-                              song.title,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: const TextStyle(
-                                color: PulseColors.textWhite,
-                                fontSize: 17,
-                                fontWeight: FontWeight.bold,
-                                letterSpacing: -0.3,
-                              ),
-                            ),
-                            const SizedBox(height: 3),
-                            Text(
-                              song.subtitle,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: const TextStyle(color: PulseColors.textMuted, fontSize: 12.5),
-                            ),
-                            const SizedBox(height: 2),
-                            Text(
-                              song.eraBadge,
-                              style: const TextStyle(color: PulseColors.textZinc, fontSize: 11),
-                            ),
-                          ],
-                        ),
-                      ),
-                      const SizedBox(width: 12),
-
-                      // One-Tap Download Button
-                      GestureDetector(
-                        onTap: () => _onSongCardTap(song),
-                        child: Container(
-                          width: 44,
-                          height: 44,
-                          decoration: BoxDecoration(
-                            color: isSaved ? PulseColors.surfaceContainerHigh : PulseColors.primaryMint,
-                            shape: BoxShape.circle,
-                            boxShadow: [
-                              if (!isSaved)
-                                BoxShadow(
-                                  color: PulseColors.primaryMint.withOpacity(0.4),
-                                  blurRadius: 10,
-                                ),
-                            ],
-                          ),
-                          child: Center(
-                            child: isDownloading
-                                ? const SizedBox(
-                                    width: 20,
-                                    height: 20,
-                                    child: CircularProgressIndicator(
-                                      strokeWidth: 2.2,
-                                      color: PulseColors.onPrimary,
-                                    ),
-                                  )
-                                : Icon(
-                                    isSaved ? Icons.play_arrow_rounded : Icons.download_rounded,
-                                    color: isSaved ? PulseColors.primaryMint : PulseColors.onPrimary,
-                                    size: 24,
-                                  ),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ],
-              ),
-            ),
-          ],
+  Widget _buildSortMenuButton() {
+    return PopupMenuButton<RecommendationSortOption>(
+      icon: const Icon(Icons.sort_rounded, color: PulseColors.textWhite, size: 20),
+      tooltip: 'Sort Recommendations',
+      color: PulseColors.cardSurface,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+      onSelected: (opt) {
+        setState(() => _sortOption = opt);
+        _applyFilterAndSort();
+      },
+      itemBuilder: (ctx) => [
+        const PopupMenuItem(
+          value: RecommendationSortOption.recommended,
+          child: Text('Recommended For You', style: TextStyle(color: PulseColors.textWhite, fontSize: 13)),
         ),
-      ),
-    ),
-  );
-}
+        const PopupMenuItem(
+          value: RecommendationSortOption.titleAsc,
+          child: Text('Title (A–Z)', style: TextStyle(color: PulseColors.textWhite, fontSize: 13)),
+        ),
+        const PopupMenuItem(
+          value: RecommendationSortOption.titleDesc,
+          child: Text('Title (Z–A)', style: TextStyle(color: PulseColors.textWhite, fontSize: 13)),
+        ),
+        const PopupMenuItem(
+          value: RecommendationSortOption.latestFirst,
+          child: Text('Latest First', style: TextStyle(color: PulseColors.textWhite, fontSize: 13)),
+        ),
+        const PopupMenuItem(
+          value: RecommendationSortOption.oldestFirst,
+          child: Text('Oldest First', style: TextStyle(color: PulseColors.textWhite, fontSize: 13)),
+        ),
+      ],
+    );
+  }
 
-  // 2. Small Icon Grid Card
+  // 1. Persistent Square Tile Grid Card
   Widget _buildGridCard(ScoredTeluguSong item) {
     final song = item.song;
     final isSaved = _completedSongIds.contains(song.id) || _tasteProfiler.isSongDownloaded(song);
+    final isDownloading = _downloadProgress.containsKey(song.id);
 
     return Container(
       decoration: BoxDecoration(
@@ -1190,11 +1195,18 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                           style: const TextStyle(color: PulseColors.textWhite, fontSize: 13, fontWeight: FontWeight.bold),
                         ),
                       ),
-                      Icon(
-                        isSaved ? Icons.check_circle_rounded : Icons.download_rounded,
-                        color: PulseColors.primaryMint,
-                        size: 16,
-                      ),
+                      if (isDownloading)
+                        const SizedBox(
+                          width: 14,
+                          height: 14,
+                          child: CircularProgressIndicator(strokeWidth: 1.8, color: PulseColors.primaryMint),
+                        )
+                      else
+                        Icon(
+                          isSaved ? Icons.check_circle_rounded : Icons.download_rounded,
+                          color: PulseColors.primaryMint,
+                          size: 16,
+                        ),
                     ],
                   ),
                   const SizedBox(height: 2),
@@ -1213,10 +1225,11 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     );
   }
 
-  // 3. Compact List Card
+  // 2. Compact List Card
   Widget _buildCompactListCard(ScoredTeluguSong item) {
     final song = item.song;
     final isSaved = _completedSongIds.contains(song.id) || _tasteProfiler.isSongDownloaded(song);
+    final isDownloading = _downloadProgress.containsKey(song.id);
 
     return Container(
       margin: const EdgeInsets.only(bottom: 8),
@@ -1248,11 +1261,17 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
           style: const TextStyle(color: PulseColors.textMuted, fontSize: 11.5),
         ),
         trailing: IconButton(
-          icon: Icon(
-            isSaved ? Icons.play_arrow_rounded : Icons.download_rounded,
-            color: PulseColors.primaryMint,
-            size: 24,
-          ),
+          icon: isDownloading
+              ? const SizedBox(
+                  width: 20,
+                  height: 20,
+                  child: CircularProgressIndicator(strokeWidth: 2, color: PulseColors.primaryMint),
+                )
+              : Icon(
+                  isSaved ? Icons.play_arrow_rounded : Icons.download_rounded,
+                  color: PulseColors.primaryMint,
+                  size: 24,
+                ),
           onPressed: () => _onSongCardTap(song),
         ),
         onTap: () => _onSongCardTap(song),

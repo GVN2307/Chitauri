@@ -1,8 +1,8 @@
 [
   {
     "id": "mal_1970_fbrebrb_1117",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1970,
     "decade": "1970s",
     "composer": "Thikkurissy Sukumaran Nair",
@@ -26,111 +26,6 @@
     ],
     "mood": "Melody",
     "popularity": 98,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1951_prasanna_951",
-    "title": "Prasanna (Original Soundtrack)",
-    "movie": "Prasanna",
-    "year": 1951,
-    "decade": "1970s",
-    "composer": "S. Balakrishnan",
-    "singers": [
-      "S. Balakrishnan"
-    ],
-    "mood": "Melody",
-    "popularity": 97,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_nbrobrv_1103",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Ishaan Dev",
-    "singers": [
-      "Ishaan Dev"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_chemmeen_358",
-    "title": "Chemmeen (Original Soundtrack)",
-    "movie": "Chemmeen",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Salil Chowdhury",
-    "singers": [
-      "Salil Chowdhury"
-    ],
-    "mood": "Melody",
-    "popularity": 97,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_fbrebrb_1012",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Sejo John",
-    "singers": [
-      "Sejo John"
-    ],
-    "mood": "Melody",
-    "popularity": 97,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_archana_007",
-    "title": "Archana (Original Soundtrack)",
-    "movie": "Archana",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_pakalkkinavu_578",
-    "title": "Pakalkkinavu (Original Soundtrack)",
-    "movie": "Pakalkkinavu",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_mbrabry_1109",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "R. Govardhanam",
-    "singers": [
-      "R. Govardhanam"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -241,8 +136,8 @@
   },
   {
     "id": "mal_1976_fbrebrb_1261",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1976,
     "decade": "1970s",
     "composer": "Sirpy",
@@ -256,8 +151,8 @@
   },
   {
     "id": "mal_1977_jbrubrl_1285",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1977,
     "decade": "1970s",
     "composer": "J. Sasikumar",
@@ -286,8 +181,8 @@
   },
   {
     "id": "mal_1979_dbrebrc_1338",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1979,
     "decade": "1970s",
     "composer": "Justin Varghese",
@@ -301,8 +196,8 @@
   },
   {
     "id": "mal_1972_fbrebrb_1244",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1972,
     "decade": "1970s",
     "composer": "K. Raghavan",
@@ -376,8 +271,8 @@
   },
   {
     "id": "mal_1976_sbrebrp_1271",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1976,
     "decade": "1970s",
     "composer": "Varun Unni",
@@ -421,8 +316,8 @@
   },
   {
     "id": "mal_1977_fbrebrb_1279",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1977,
     "decade": "1970s",
     "composer": "Vishnu Vijay",
@@ -465,51 +360,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1952_marumakal_559",
-    "title": "Marumakal (Original Soundtrack)",
-    "movie": "Marumakal",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "Anand Madhusoodanan",
-    "singers": [
-      "Anand Madhusoodanan"
-    ],
-    "mood": "Romantic",
-    "popularity": 95,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_jbrabrn_1075",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Vishnu Vijay",
-    "singers": [
-      "Vishnu Vijay"
-    ],
-    "mood": "Romantic",
-    "popularity": 95,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_soosi_868",
-    "title": "Soosi (Original Soundtrack)",
-    "movie": "Soosi",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_aasheervaadam_515",
     "title": "Aasheervaadam (Original Soundtrack)",
     "movie": "Aasheervaadam",
@@ -541,8 +391,8 @@
   },
   {
     "id": "mal_1972_obrcbrt_1255",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1972,
     "decade": "1970s",
     "composer": "J. Sasikumar",
@@ -571,8 +421,8 @@
   },
   {
     "id": "mal_1973_fbrebrb_1166",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1973,
     "decade": "1970s",
     "composer": "Blesson Thomas",
@@ -631,8 +481,8 @@
   },
   {
     "id": "mal_1978_mbrabry_1307",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1978,
     "decade": "1970s",
     "composer": "P. Gopikumar",
@@ -646,8 +496,8 @@
   },
   {
     "id": "mal_1978_jbrubrl_1310",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1978,
     "decade": "1970s",
     "composer": "M. S. Viswanathan",
@@ -690,81 +540,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1954_snehaseema_866",
-    "title": "Snehaseema (Original Soundtrack)",
-    "movie": "Snehaseema",
-    "year": 1954,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_arakkillam_1039",
-    "title": "Arakkillam (Original Soundtrack)",
-    "movie": "Arakkillam",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "T. S. Radhakrishnan",
-    "singers": [
-      "T. S. Radhakrishnan"
-    ],
-    "mood": "Romantic",
-    "popularity": 94,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_chekuthantekotta_1061",
-    "title": "Chekuthante Kotta (Original Soundtrack)",
-    "movie": "Chekuthante Kotta",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Rahul Subrahmanian",
-    "singers": [
-      "Rahul Subrahmanian"
-    ],
-    "mood": "Romantic",
-    "popularity": 94,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_anveshichukandethiyi_003",
-    "title": "Anveshichu Kandethiyilla (Original Soundtrack)",
-    "movie": "Anveshichu Kandethiyilla",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_lakshaprabhu_238",
-    "title": "Lakshaprabhu (Original Soundtrack)",
-    "movie": "Lakshaprabhu",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1971_shiksha_735",
     "title": "Shiksha (Original Soundtrack)",
     "movie": "Shiksha",
@@ -781,8 +556,8 @@
   },
   {
     "id": "mal_1971_fbrebrb_1211",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1971,
     "decade": "1970s",
     "composer": "R. Govardhanam",
@@ -796,8 +571,8 @@
   },
   {
     "id": "mal_1972_jbrabrn_1243",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1972,
     "decade": "1970s",
     "composer": "Kumar",
@@ -811,8 +586,8 @@
   },
   {
     "id": "mal_1973_obrcbrt_1177",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1973,
     "decade": "1970s",
     "composer": "Vishnu Vijay",
@@ -901,8 +676,8 @@
   },
   {
     "id": "mal_1979_jbrubrl_1325",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1979,
     "decade": "1970s",
     "composer": "Sirpy",
@@ -911,96 +686,6 @@
     ],
     "mood": "Romantic",
     "popularity": 94,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1950_sasidharan_635",
-    "title": "Sasidharan (Original Soundtrack)",
-    "movie": "Sasidharan",
-    "year": 1950,
-    "decade": "1970s",
-    "composer": "P. Kalinga Rao",
-    "singers": [
-      "P. Kalinga Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 93,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_aayisha_021",
-    "title": "Aayisha (Original Soundtrack)",
-    "movie": "Aayisha",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "R. K. Shekhar",
-    "singers": [
-      "R. K. Shekhar"
-    ],
-    "mood": "Romantic",
-    "popularity": 93,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_agniputhri_027",
-    "title": "Agniputhri (Original Soundtrack)",
-    "movie": "Agniputhri",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 93,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_pooja_664",
-    "title": "Pooja (Original Soundtrack)",
-    "movie": "Pooja",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 93,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_jbrabrn_1105",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Stephen Devassy",
-    "singers": [
-      "Stephen Devassy"
-    ],
-    "mood": "Romantic",
-    "popularity": 93,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_kuruthykkalam_1160",
-    "title": "Kuruthykkalam (Original Soundtrack)",
-    "movie": "Kuruthykkalam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Mohan Sithara",
-    "singers": [
-      "Mohan Sithara"
-    ],
-    "mood": "Melody",
-    "popularity": 93,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -1081,8 +766,8 @@
   },
   {
     "id": "mal_1974_fbrebrb_1229",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1974,
     "decade": "1970s",
     "composer": "Anand Madhusoodanan",
@@ -1200,291 +885,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1951_vanamala_106",
-    "title": "Vanamala (Original Soundtrack)",
-    "movie": "Vanamala",
-    "year": 1951,
-    "decade": "1970s",
-    "composer": "Salil Chowdhury",
-    "singers": [
-      "Salil Chowdhury"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1951_navalokam_265",
-    "title": "Navalokam (Original Soundtrack)",
-    "movie": "Navalokam",
-    "year": 1951,
-    "decade": "1970s",
-    "composer": "M. S. Baburaj",
-    "singers": [
-      "M. S. Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1960_umma_094",
-    "title": "Umma (Original Soundtrack)",
-    "movie": "Umma",
-    "year": 1960,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_umminithanka_939",
-    "title": "Ummini Thanka (Original Soundtrack)",
-    "movie": "Ummini Thanka",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_abrubrg_1067",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "Thikkurissy Sukumaran Nair",
-    "singers": [
-      "Thikkurissy Sukumaran Nair"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_vidhithannavilakku_654",
-    "title": "Vidhi Thanna Vilakku (Original Soundtrack)",
-    "movie": "Vidhi Thanna Vilakku",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_dbrebrc_1033",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Santhosh Pandit",
-    "singers": [
-      "Santhosh Pandit"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_atombomb_070",
-    "title": "Atom Bomb (Original Soundtrack)",
-    "movie": "Atom Bomb",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Br Lakshmanan",
-    "singers": [
-      "Br Lakshmanan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_kalanjukittiyathanka_506",
-    "title": "Kalanju Kittiya Thankam (Original Soundtrack)",
-    "movie": "Kalanju Kittiya Thankam",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_shreeguruvayoorappan_859",
-    "title": "Shree Guruvayoorappan (Original Soundtrack)",
-    "movie": "Shree Guruvayoorappan",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_thacholiothenan_914",
-    "title": "Thacholi Othenan (Original Soundtrack)",
-    "movie": "Thacholi Othenan",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_rosie_764",
-    "title": "Rosie (Original Soundtrack)",
-    "movie": "Rosie",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "M. R. Rajakrishnan",
-    "singers": [
-      "M. R. Rajakrishnan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_khadeeja_101",
-    "title": "Khadeeja (Original Soundtrack)",
-    "movie": "Khadeeja",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_vazhipizhachasanthat_152",
-    "title": "Vazhi Pizhacha Santhathi (Original Soundtrack)",
-    "movie": "Vazhi Pizhacha Santhathi",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_adhyapika_416",
-    "title": "Adhyapika (Original Soundtrack)",
-    "movie": "Adhyapika",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_urangathasundary_037",
-    "title": "Urangatha Sundary (Original Soundtrack)",
-    "movie": "Urangatha Sundary",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_mooladhanam_570",
-    "title": "Mooladhanam (Original Soundtrack)",
-    "movie": "Mooladhanam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_nadhi_597",
-    "title": "Nadhi (Original Soundtrack)",
-    "movie": "Nadhi",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_nurse_779",
-    "title": "Nurse (Original Soundtrack)",
-    "movie": "Nurse",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_anumodhanam_199",
     "title": "Anumodhanam (Original Soundtrack)",
     "movie": "Anumodhanam",
@@ -1561,8 +961,8 @@
   },
   {
     "id": "mal_1970_abrpbrr_1124",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1970,
     "decade": "1970s",
     "composer": "Sooraj S. Kurup",
@@ -2011,8 +1411,8 @@
   },
   {
     "id": "mal_1976_jbrubrl_1268",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1976,
     "decade": "1970s",
     "composer": "Blesson Thomas",
@@ -2325,96 +1725,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1960_sthreehridayam_932",
-    "title": "Sthreehridayam (Original Soundtrack)",
-    "movie": "Sthreehridayam",
-    "year": 1960,
-    "decade": "1970s",
-    "composer": "L.P.R. Varma",
-    "singers": [
-      "L.P.R. Varma"
-    ],
-    "mood": "Romantic",
-    "popularity": 91,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_mbrabry_1099",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Salil Chowdhury",
-    "singers": [
-      "Salil Chowdhury"
-    ],
-    "mood": "Romantic",
-    "popularity": 91,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_sbrebrp_1019",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "J. Sasikumar",
-    "singers": [
-      "J. Sasikumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 91,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_pennmakkal_936",
-    "title": "Pennmakkal (Original Soundtrack)",
-    "movie": "Pennmakkal",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 91,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_thokkukalkadhaparayu_149",
-    "title": "Thokkukal Kadha Parayunnu (Original Soundtrack)",
-    "movie": "Thokkukal Kadha Parayunnu",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 91,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_janmabhoomi_371",
-    "title": "Janmabhoomi (Original Soundtrack)",
-    "movie": "Janmabhoomi",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 91,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_moodalmanju1970_1141",
     "title": "Moodalmanju (1970) (Original Soundtrack)",
     "movie": "Moodalmanju (1970)",
@@ -2566,8 +1876,8 @@
   },
   {
     "id": "mal_1977_obrcbrt_1292",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1977,
     "decade": "1970s",
     "composer": "S. Balakrishnan",
@@ -2621,111 +1931,6 @@
     ],
     "mood": "Romantic",
     "popularity": 91,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1953_velakkaran_517",
-    "title": "Velakkaran (Original Soundtrack)",
-    "movie": "Velakkaran",
-    "year": 1953,
-    "decade": "1970s",
-    "composer": "Chandran Veyattummal",
-    "singers": [
-      "Chandran Veyattummal"
-    ],
-    "mood": "Romantic",
-    "popularity": 90,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_njanasundari_934",
-    "title": "Njanasundari (Original Soundtrack)",
-    "movie": "Njanasundari",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 90,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_fbrebrb_1096",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Sam C. S.",
-    "singers": [
-      "Sam C. S."
-    ],
-    "mood": "Melody",
-    "popularity": 90,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_porterkunjali_667",
-    "title": "Porter Kunjali (Original Soundtrack)",
-    "movie": "Porter Kunjali",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 90,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_nbrobrv_1021",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Reghu Kumar",
-    "singers": [
-      "Reghu Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 90,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_fbrebrb_1076",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Dawn Vincent",
-    "singers": [
-      "Dawn Vincent"
-    ],
-    "mood": "Melody",
-    "popularity": 90,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_karthika_703",
-    "title": "Karthika (Original Soundtrack)",
-    "movie": "Karthika",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 90,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -2791,8 +1996,8 @@
   },
   {
     "id": "mal_1974_jbrabrn_1228",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1974,
     "decade": "1970s",
     "composer": "M. Jayachandran discography",
@@ -2866,8 +2071,8 @@
   },
   {
     "id": "mal_1978_obrcbrt_1314",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1978,
     "decade": "1970s",
     "composer": "Kanhangad Ramachandran",
@@ -2911,8 +2116,8 @@
   },
   {
     "id": "mal_1979_sbrebrp_1331",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1979,
     "decade": "1970s",
     "composer": "M. S. Viswanathan",
@@ -2925,81 +2130,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1954_neelakuyil_769",
-    "title": "Neelakuyil (Original Soundtrack)",
-    "movie": "Neelakuyil",
-    "year": 1954,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_althaara_032",
-    "title": "Althaara (Original Soundtrack)",
-    "movie": "Althaara",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_abrubrg_1082",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Achu Rajamani",
-    "singers": [
-      "Achu Rajamani"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_abrubrg_1046",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Kanhangad Ramachandran",
-    "singers": [
-      "Kanhangad Ramachandran"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_mbrabry_1156",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "R. K. Shekhar",
-    "singers": [
-      "R. K. Shekhar"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1975_sathyathintenizhalil_853",
     "title": "Sathyathinte Nizhalil (Original Soundtrack)",
     "movie": "Sathyathinte Nizhalil",
@@ -3008,21 +2138,6 @@
     "composer": "V. Dakshinamoorthy",
     "singers": [
       "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1975_kamamkrodhammoham_1006",
-    "title": "Kamam Krodham Moham (Original Soundtrack)",
-    "movie": "Kamam Krodham Moham",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
     ],
     "mood": "Melody",
     "popularity": 89,
@@ -3150,141 +2265,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1962_kannumkaralum_142",
-    "title": "Kannum Karalum (Original Soundtrack)",
-    "movie": "Kannum Karalum",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_santhinivas_847",
-    "title": "Santhi Nivas (Original Soundtrack)",
-    "movie": "Santhi Nivas",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Ghantasala Venkateswara Rao",
-    "singers": [
-      "Ghantasala Venkateswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_kallipennu_134",
-    "title": "Kallipennu (Original Soundtrack)",
-    "movie": "Kallipennu",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_ngo_1057",
-    "title": "N.G.O (Original Soundtrack)",
-    "movie": "N.G.O",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Sirpy",
-    "singers": [
-      "Sirpy"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_mullkireedom_574",
-    "title": "Mull Kireedom (Original Soundtrack)",
-    "movie": "Mull Kireedom",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Jerry Amaldev",
-    "singers": [
-      "Jerry Amaldev"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_abrubrg_1112",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Vijay Jacob",
-    "singers": [
-      "Vijay Jacob"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_kuruthykalam_473",
-    "title": "Kuruthykalam (Original Soundtrack)",
-    "movie": "Kuruthykalam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Shyam",
-    "singers": [
-      "Shyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_mrkerala_572",
-    "title": "Mr. Kerala (Original Soundtrack)",
-    "movie": "Mr. Kerala",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Afzal Yusuf",
-    "singers": [
-      "Afzal Yusuf"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_abrubrg_1159",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Sirpy",
-    "singers": [
-      "Sirpy"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_bheekaranimishangal1_1126",
     "title": "Bheekara Nimishangal (1974) (Original Soundtrack)",
     "movie": "Bheekara Nimishangal (1974)",
@@ -3346,8 +2326,8 @@
   },
   {
     "id": "mal_1972_jbrubrn_1250",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1972,
     "decade": "1970s",
     "composer": "Kanhangad Ramachandran",
@@ -3446,96 +2426,6 @@
     ],
     "mood": "Romantic",
     "popularity": 88,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1959_minnalppadayaali_522",
-    "title": "Minnalppadayaali (Original Soundtrack)",
-    "movie": "Minnalppadayaali",
-    "year": 1959,
-    "decade": "1970s",
-    "composer": "Raghu Dixit",
-    "singers": [
-      "Raghu Dixit"
-    ],
-    "mood": "Melody",
-    "popularity": 87,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1959_chathurangam_532",
-    "title": "Chathurangam (Original Soundtrack)",
-    "movie": "Chathurangam",
-    "year": 1959,
-    "decade": "1970s",
-    "composer": "Ahwan Sebastian",
-    "singers": [
-      "Ahwan Sebastian"
-    ],
-    "mood": "Melody",
-    "popularity": 87,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_manavatty_715",
-    "title": "Manavatty (Original Soundtrack)",
-    "movie": "Manavatty",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 87,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_odayilninnu_584",
-    "title": "Odayil Ninnu (Original Soundtrack)",
-    "movie": "Odayil Ninnu",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 87,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_chithramela_488",
-    "title": "Chithramela (Original Soundtrack)",
-    "movie": "Chithramela",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 87,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_pareeksha_1054",
-    "title": "Pareeksha (Original Soundtrack)",
-    "movie": "Pareeksha",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "R. K. Shekhar",
-    "singers": [
-      "R. K. Shekhar"
-    ],
-    "mood": "Melody",
-    "popularity": 87,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -3691,8 +2581,8 @@
   },
   {
     "id": "mal_1977_abrpbrr_1282",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1977,
     "decade": "1970s",
     "composer": "M. S. Viswanathan",
@@ -3706,8 +2596,8 @@
   },
   {
     "id": "mal_1978_fbrebrb_1299",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1978,
     "decade": "1970s",
     "composer": "Ouseppachan",
@@ -3776,51 +2666,6 @@
     ],
     "mood": "Melody",
     "popularity": 87,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_kunjalimarakkar_471",
-    "title": "Kunjali Marakkar (Original Soundtrack)",
-    "movie": "Kunjali Marakkar",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_iruttinteathmavu_170",
-    "title": "Iruttinte Athmavu (Original Soundtrack)",
-    "movie": "Iruttinte Athmavu",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 86,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_ladydoctor_1040",
-    "title": "Lady Doctor (Original Soundtrack)",
-    "movie": "Lady Doctor",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -3901,8 +2746,8 @@
   },
   {
     "id": "mal_1972_nbrobrv_1258",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1972,
     "decade": "1970s",
     "composer": "R. K. Shekhar",
@@ -3916,8 +2761,8 @@
   },
   {
     "id": "mal_1973_abrpbrr_1169",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1973,
     "decade": "1970s",
     "composer": "Varun Unni",
@@ -3961,8 +2806,8 @@
   },
   {
     "id": "mal_1975_jbrabrn_1183",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1975,
     "decade": "1970s",
     "composer": "Samuel Aby",
@@ -4001,291 +2846,6 @@
     ],
     "mood": "Melody",
     "popularity": 86,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1950_nallathanka_099",
-    "title": "Nalla Thanka (Original Soundtrack)",
-    "movie": "Nalla Thanka",
-    "year": 1950,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1950_prasanna_269",
-    "title": "Prasanna (Original Soundtrack)",
-    "movie": "Prasanna",
-    "year": 1950,
-    "decade": "1970s",
-    "composer": "Sam C. S.",
-    "singers": [
-      "Sam C. S."
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1952_lokaneethi_379",
-    "title": "Lokaneethi (Original Soundtrack)",
-    "movie": "Lokaneethi",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "A. T. Ummer",
-    "singers": [
-      "A. T. Ummer"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1956_rarichanennapauran_758",
-    "title": "Rarichan Enna Pauran (Original Soundtrack)",
-    "movie": "Rarichan Enna Pauran",
-    "year": 1956,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1957_jailppulli_782",
-    "title": "Jailppulli (Original Soundtrack)",
-    "movie": "Jailppulli",
-    "year": 1957,
-    "decade": "1970s",
-    "composer": "Vijay Jacob",
-    "singers": [
-      "Vijay Jacob"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_arapavan_005",
-    "title": "Ara Pavan (Original Soundtrack)",
-    "movie": "Ara Pavan",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_lailamajnu_527",
-    "title": "Laila Majnu (Original Soundtrack)",
-    "movie": "Laila Majnu",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_pazhassiraja_651",
-    "title": "Pazhassi Raja (Original Soundtrack)",
-    "movie": "Pazhassi Raja",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "R. K. Shekhar",
-    "singers": [
-      "R. K. Shekhar"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_jbrubrn_1042",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Rahul Raj",
-    "singers": [
-      "Rahul Raj"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_veluthakathreena_178",
-    "title": "Velutha Kathreena (Original Soundtrack)",
-    "movie": "Velutha Kathreena",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_midumidukki_367",
-    "title": "Midumidukki (Original Soundtrack)",
-    "movie": "Midumidukki",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_kaanathaveshangal_499",
-    "title": "Kaanatha Veshangal (Original Soundtrack)",
-    "movie": "Kaanatha Veshangal",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_postman_668",
-    "title": "Post Man (Original Soundtrack)",
-    "movie": "Post Man",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Romantic",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_punnapravayalar_679",
-    "title": "Punnapra Vayalar (Original Soundtrack)",
-    "movie": "Punnapra Vayalar",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_thalirukal_915",
-    "title": "Thalirukal (Original Soundtrack)",
-    "movie": "Thalirukal",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "A. T. Ummer",
-    "singers": [
-      "A. T. Ummer"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_koottukudumbam_333",
-    "title": "Koottukudumbam (Original Soundtrack)",
-    "movie": "Koottukudumbam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_rahasyam_752",
-    "title": "Rahasyam (Original Soundtrack)",
-    "movie": "Rahasyam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_resthouse_763",
-    "title": "Rest House (Original Soundtrack)",
-    "movie": "Rest House",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "M. K. Arjunan",
-    "singers": [
-      "M. K. Arjunan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_padichakallan_810",
-    "title": "Padicha Kallan (Original Soundtrack)",
-    "movie": "Padicha Kallan",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -4336,8 +2896,8 @@
   },
   {
     "id": "mal_1971_mbrabry_1214",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1971,
     "decade": "1970s",
     "composer": "Vijay Jacob",
@@ -4426,8 +2986,8 @@
   },
   {
     "id": "mal_1974_jbrubrn_1235",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1974,
     "decade": "1970s",
     "composer": "Ouseppachan",
@@ -4876,8 +3436,8 @@
   },
   {
     "id": "mal_1979_abrubrg_1328",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1979,
     "decade": "1970s",
     "composer": "M. B. Sreenivasan",
@@ -4886,66 +3446,6 @@
     ],
     "mood": "Melody",
     "popularity": 85,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_unniyarcha_035",
-    "title": "Unniyarcha (Original Soundtrack)",
-    "movie": "Unniyarcha",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_fbrebrb_1025",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Anand Madhusoodanan",
-    "singers": [
-      "Anand Madhusoodanan"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_viruthanshanku_1108",
-    "title": "Viruthan Shanku (Original Soundtrack)",
-    "movie": "Viruthan Shanku",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Jassie Gift",
-    "singers": [
-      "Jassie Gift"
-    ],
-    "mood": "Melody",
-    "popularity": 84,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_nbrobrv_1163",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Rahul Subrahmanian",
-    "singers": [
-      "Rahul Subrahmanian"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -5220,66 +3720,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1951_yachakan_105",
-    "title": "Yachakan (Original Soundtrack)",
-    "movie": "Yachakan",
-    "year": 1951,
-    "decade": "1970s",
-    "composer": "Sam C. S.",
-    "singers": [
-      "Sam C. S."
-    ],
-    "mood": "Melody",
-    "popularity": 83,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_bhakthakuchela_1070",
-    "title": "Bhaktha Kuchela (Original Soundtrack)",
-    "movie": "Bhaktha Kuchela",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "Justin Varghese",
-    "singers": [
-      "Justin Varghese"
-    ],
-    "mood": "Melody",
-    "popularity": 83,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_tharavattamma_920",
-    "title": "Tharavattamma (Original Soundtrack)",
-    "movie": "Tharavattamma",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 83,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_mulkireedam_1064",
-    "title": "Mulkireedam (Original Soundtrack)",
-    "movie": "Mulkireedam",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Blesson Thomas",
-    "singers": [
-      "Blesson Thomas"
-    ],
-    "mood": "Melody",
-    "popularity": 83,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_vivahitha1973_1133",
     "title": "Vivahitha (1973) (Original Soundtrack)",
     "movie": "Vivahitha (1973)",
@@ -5520,96 +3960,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1954_puthradharmam_391",
-    "title": "Puthradharmam (Original Soundtrack)",
-    "movie": "Puthradharmam",
-    "year": 1954,
-    "decade": "1970s",
-    "composer": "Achu Rajamani",
-    "singers": [
-      "Achu Rajamani"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_mbrabrr_1088",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Thikkurissy Sukumaran Nair",
-    "singers": [
-      "Thikkurissy Sukumaran Nair"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_kadalamma_503",
-    "title": "Kadalamma (Original Soundtrack)",
-    "movie": "Kadalamma",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 82,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_obrcbrt_1102",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Deepak Dev",
-    "singers": [
-      "Deepak Dev"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_mbrabrr_1013",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Johnson",
-    "singers": [
-      "Johnson"
-    ],
-    "mood": "Romantic",
-    "popularity": 82,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_arakkillam_006",
-    "title": "Arakkillam (Original Soundtrack)",
-    "movie": "Arakkillam",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_priya1970_1144",
     "title": "Priya (1970) (Original Soundtrack)",
     "movie": "Priya (1970)",
@@ -5656,8 +4006,8 @@
   },
   {
     "id": "mal_1973_jbrabrn_1165",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1973,
     "decade": "1970s",
     "composer": "M. S. Viswanathan",
@@ -5741,51 +4091,6 @@
     ],
     "mood": "Melody",
     "popularity": 82,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_sarppakavu_1024",
-    "title": "Sarppakavu (Original Soundtrack)",
-    "movie": "Sarppakavu",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "M. Jayachandran discography",
-    "singers": [
-      "M. Jayachandran discography"
-    ],
-    "mood": "Melody",
-    "popularity": 81,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_mbrabry_1079",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Afzal Yusuf",
-    "singers": [
-      "Afzal Yusuf"
-    ],
-    "mood": "Romantic",
-    "popularity": 81,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_karutharathrikal_146",
-    "title": "Karutha Rathrikal (Original Soundtrack)",
-    "movie": "Karutha Rathrikal",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 81,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -5881,8 +4186,8 @@
   },
   {
     "id": "mal_1974_abrpbrr_1231",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1974,
     "decade": "1970s",
     "composer": "Govind Vasantha",
@@ -5896,8 +4201,8 @@
   },
   {
     "id": "mal_1975_jbrubrn_1190",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1975,
     "decade": "1970s",
     "composer": "S. Balakrishnan",
@@ -5906,51 +4211,6 @@
     ],
     "mood": "Melody",
     "popularity": 81,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1955_cid_014",
-    "title": "C.I.D. (Original Soundtrack)",
-    "movie": "C.I.D.",
-    "year": 1955,
-    "decade": "1970s",
-    "composer": "Br Lakshmanan",
-    "singers": [
-      "Br Lakshmanan"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1960_poothali_931",
-    "title": "Poothali (Original Soundtrack)",
-    "movie": "Poothali",
-    "year": 1960,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 80,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_ashwamedham_1049",
-    "title": "Ashwamedham (Original Soundtrack)",
-    "movie": "Ashwamedham",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Raveendran",
-    "singers": [
-      "Raveendran"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -6076,8 +4336,8 @@
   },
   {
     "id": "mal_1979_nbrobrv_1335",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1979,
     "decade": "1970s",
     "composer": "Sreekumaran Thampi",
@@ -6090,84 +4350,9 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1961_abrpbrr_1066",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "Sukumari",
-    "singers": [
-      "Sukumari"
-    ],
-    "mood": "Melody",
-    "popularity": 79,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_rajamalli_753",
-    "title": "Rajamalli (Original Soundtrack)",
-    "movie": "Rajamalli",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 79,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_dbrebrc_1060",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Melody",
-    "popularity": 79,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_anchusundarikal_431",
-    "title": "Anchu Sundarikal (Original Soundtrack)",
-    "movie": "Anchu Sundarikal",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 79,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_nbrobrv_1115",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Johnson",
-    "singers": [
-      "Johnson"
-    ],
-    "mood": "Romantic",
-    "popularity": 79,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_abrubrg_1129",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1970,
     "decade": "1970s",
     "composer": "Govind Vasantha",
@@ -6271,8 +4456,8 @@
   },
   {
     "id": "mal_1976_jbrubrn_1267",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1976,
     "decade": "1970s",
     "composer": "Gopi Sundar",
@@ -6360,81 +4545,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1956_aathmaarpanam_310",
-    "title": "Aathmaarpanam (Original Soundtrack)",
-    "movie": "Aathmaarpanam",
-    "year": 1956,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 78,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1958_mariakutty_304",
-    "title": "Mariakutty (Original Soundtrack)",
-    "movie": "Mariakutty",
-    "year": 1958,
-    "decade": "1970s",
-    "composer": "Jerry Amaldev",
-    "singers": [
-      "Jerry Amaldev"
-    ],
-    "mood": "Melody",
-    "popularity": 78,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_swargarajyam_657",
-    "title": "Swargarajyam (Original Soundtrack)",
-    "movie": "Swargarajyam",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Melody",
-    "popularity": 78,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_inapraavugal_486",
-    "title": "Inapraavugal (Original Soundtrack)",
-    "movie": "Inapraavugal",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 78,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_thirichadi_086",
-    "title": "Thirichadi (Original Soundtrack)",
-    "movie": "Thirichadi",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "R. Sudarsanam",
-    "singers": [
-      "R. Sudarsanam"
-    ],
-    "mood": "Melody",
-    "popularity": 78,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1971_navavadhu_600",
     "title": "Navavadhu (Original Soundtrack)",
     "movie": "Navavadhu",
@@ -6496,8 +4606,8 @@
   },
   {
     "id": "mal_1978_mbrabrr_1302",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1978,
     "decade": "1970s",
     "composer": "Alex Paul",
@@ -6506,51 +4616,6 @@
     ],
     "mood": "Melody",
     "popularity": 78,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1958_randidangazhi_756",
-    "title": "Randidangazhi (Original Soundtrack)",
-    "movie": "Randidangazhi",
-    "year": 1958,
-    "decade": "1970s",
-    "composer": "Deepankuran Kaithapram",
-    "singers": [
-      "Deepankuran Kaithapram"
-    ],
-    "mood": "Romantic",
-    "popularity": 77,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_koottukar_165",
-    "title": "Koottukar (Original Soundtrack)",
-    "movie": "Koottukar",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 77,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_fbrebrb_1034",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Alex Paul",
-    "singers": [
-      "Alex Paul"
-    ],
-    "mood": "Melody",
-    "popularity": 77,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -6631,8 +4696,8 @@
   },
   {
     "id": "mal_1973_jbrubrl_1172",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1973,
     "decade": "1970s",
     "composer": "Justin Varghese",
@@ -6691,8 +4756,8 @@
   },
   {
     "id": "mal_1975_abrpbrr_1186",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1975,
     "decade": "1970s",
     "composer": "Jerry Amaldev",
@@ -6810,111 +4875,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1963_ammayekaanaan_064",
-    "title": "Ammaye Kaanaan (Original Soundtrack)",
-    "movie": "Ammaye Kaanaan",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_chilamboli_256",
-    "title": "Chilamboli (Original Soundtrack)",
-    "movie": "Chilamboli",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_nithyakanyaka_267",
-    "title": "Nithya Kanyaka (Original Soundtrack)",
-    "movie": "Nithya Kanyaka",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_kalithozhan_509",
-    "title": "Kalithozhan (Original Soundtrack)",
-    "movie": "Kalithozhan",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 76,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_jbrubrl_1045",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Sajan K. Ram",
-    "singers": [
-      "Sajan K. Ram"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_agnipareeksha_440",
-    "title": "Agni Pareeksha (Original Soundtrack)",
-    "movie": "Agni Pareeksha",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 76,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_dangerbiscuit_163",
-    "title": "Danger Biscuit (Original Soundtrack)",
-    "movie": "Danger Biscuit",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1971_muthassi_625",
     "title": "Muthassi (Original Soundtrack)",
     "movie": "Muthassi",
@@ -6946,8 +4906,8 @@
   },
   {
     "id": "mal_1971_jbrubrl_1217",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1971,
     "decade": "1970s",
     "composer": "Johnson",
@@ -7006,8 +4966,8 @@
   },
   {
     "id": "mal_1974_sbrebrp_1238",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1974,
     "decade": "1970s",
     "composer": "Alex Paul",
@@ -7091,111 +5051,6 @@
     ],
     "mood": "Melody",
     "popularity": 76,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_mbrabry_1028",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Emil Mohammed",
-    "singers": [
-      "Emil Mohammed"
-    ],
-    "mood": "Melody",
-    "popularity": 75,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_bharthavu_245",
-    "title": "Bharthavu (Original Soundtrack)",
-    "movie": "Bharthavu",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 75,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_oralkoodikallanayi_590",
-    "title": "Oral Koodi Kallanayi (Original Soundtrack)",
-    "movie": "Oral Koodi Kallanayi",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Reghu Kumar",
-    "singers": [
-      "Reghu Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 75,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_kochumon_331",
-    "title": "Kochumon (Original Soundtrack)",
-    "movie": "Kochumon",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Achu Rajamani",
-    "singers": [
-      "Achu Rajamani"
-    ],
-    "mood": "Melody",
-    "popularity": 75,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_kuppivala_472",
-    "title": "Kuppivala (Original Soundtrack)",
-    "movie": "Kuppivala",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 75,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_paathirapattu_807",
-    "title": "Paathira Pattu (Original Soundtrack)",
-    "movie": "Paathira Pattu",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "M. K. Arjunan",
-    "singers": [
-      "M. K. Arjunan"
-    ],
-    "mood": "Romantic",
-    "popularity": 75,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_jbrubrl_1111",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 75,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -7425,51 +5280,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1954_sandehi_107",
-    "title": "Sandehi (Original Soundtrack)",
-    "movie": "Sandehi",
-    "year": 1954,
-    "decade": "1970s",
-    "composer": "Thiruthuraipoondi Radhakrishnan Pappa",
-    "singers": [
-      "Thiruthuraipoondi Radhakrishnan Pappa"
-    ],
-    "mood": "Melody",
-    "popularity": 74,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_christmasrathri_489",
-    "title": "Christmas Rathri (Original Soundtrack)",
-    "movie": "Christmas Rathri",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "Br Lakshmanan",
-    "singers": [
-      "Br Lakshmanan"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_snapakayohannan_109",
-    "title": "Snapaka Yohannan (Original Soundtrack)",
-    "movie": "Snapaka Yohannan",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Stephen Devassy",
-    "singers": [
-      "Stephen Devassy"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_moodalmanju_397",
     "title": "Moodalmanju (Original Soundtrack)",
     "movie": "Moodalmanju",
@@ -7546,8 +5356,8 @@
   },
   {
     "id": "mal_1972_abrpbrr_1246",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1972,
     "decade": "1970s",
     "composer": "Rahul Raj",
@@ -7561,8 +5371,8 @@
   },
   {
     "id": "mal_1976_nbrobrv_1274",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1976,
     "decade": "1970s",
     "composer": "Justin Varghese",
@@ -7621,8 +5431,8 @@
   },
   {
     "id": "mal_1978_jbrabrn_1298",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1978,
     "decade": "1970s",
     "composer": "Rajesh Murugesan",
@@ -7695,114 +5505,9 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1951_jeevithanouka_356",
-    "title": "Jeevitha Nouka (Original Soundtrack)",
-    "movie": "Jeevitha Nouka",
-    "year": 1951,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_sreeramapattabhishek_1091",
-    "title": "Sreerama Pattabhishekam (Original Soundtrack)",
-    "movie": "Sreerama Pattabhishekam",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Bennet–Veetraag",
-    "singers": [
-      "Bennet–Veetraag"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_jbrubrn_1016",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Mejo Joseph",
-    "singers": [
-      "Mejo Joseph"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_pinchuhridhayam_655",
-    "title": "Pinchu Hridhayam (Original Soundtrack)",
-    "movie": "Pinchu Hridhayam",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_jeevikkananuvadikku_171",
-    "title": "Jeevikkan Anuvadikku (Original Soundtrack)",
-    "movie": "Jeevikkan Anuvadikku",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Govind Vasantha",
-    "singers": [
-      "Govind Vasantha"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_viplavakarikal_370",
-    "title": "Viplavakarikal (Original Soundtrack)",
-    "movie": "Viplavakarikal",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_kayalkkarayil_390",
-    "title": "Kayalkkarayil (Original Soundtrack)",
-    "movie": "Kayalkkarayil",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Samuel Aby",
-    "singers": [
-      "Samuel Aby"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_dbrebrc_1147",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1970,
     "decade": "1970s",
     "composer": "Sajan K. Ram",
@@ -7950,84 +5655,9 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1961_krishnakuchela_335",
-    "title": "Krishna Kuchela (Original Soundtrack)",
-    "movie": "Krishna Kuchela",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 72,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_bharya_246",
-    "title": "Bharya (Original Soundtrack)",
-    "movie": "Bharya",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_kaliyodam_157",
-    "title": "Kaliyodam (Original Soundtrack)",
-    "movie": "Kaliyodam",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 72,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_aparadhini_313",
-    "title": "Aparadhini (Original Soundtrack)",
-    "movie": "Aparadhini",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_mainatharuvikolacase_711",
-    "title": "Mainatharuvi Kola Case (Original Soundtrack)",
-    "movie": "Mainatharuvi Kola Case",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1971_abrpbrr_1213",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1971,
     "decade": "1970s",
     "composer": "Ilaiyaraaja",
@@ -8071,8 +5701,8 @@
   },
   {
     "id": "mal_1975_sbrebrp_1193",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1975,
     "decade": "1970s",
     "composer": "Bennet–Veetraag",
@@ -8145,111 +5775,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1963_doctor_261",
-    "title": "Doctor (Original Soundtrack)",
-    "movie": "Doctor",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_kayamkulamkochunni_205",
-    "title": "Kayamkulam Kochunni (Original Soundtrack)",
-    "movie": "Kayamkulam Kochunni",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Romantic",
-    "popularity": 71,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_thalirukal_1052",
-    "title": "Thalirukal (Original Soundtrack)",
-    "movie": "Thalirukal",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Ahwan Sebastian",
-    "singers": [
-      "Ahwan Sebastian"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_adimakal_023",
-    "title": "Adimakal (Original Soundtrack)",
-    "movie": "Adimakal",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_aalmaram_362",
-    "title": "Aalmaram (Original Soundtrack)",
-    "movie": "Aalmaram",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "A. T. Ummer",
-    "singers": [
-      "A. T. Ummer"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_jwala_375",
-    "title": "Jwala (Original Soundtrack)",
-    "movie": "Jwala",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_obrcbrt_1162",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_anadha_536",
     "title": "Anadha (Original Soundtrack)",
     "movie": "Anadha",
@@ -8266,8 +5791,8 @@
   },
   {
     "id": "mal_1970_mbrabrr_1121",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1970,
     "decade": "1970s",
     "composer": "Deepankuran Kaithapram",
@@ -8430,69 +5955,9 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1959_aanavalarthiyavanamp_306",
-    "title": "Aana Valarthiya Vanampadi (Original Soundtrack)",
-    "movie": "Aana Valarthiya Vanampadi",
-    "year": 1959,
-    "decade": "1970s",
-    "composer": "Br Lakshmanan",
-    "singers": [
-      "Br Lakshmanan"
-    ],
-    "mood": "Romantic",
-    "popularity": 70,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_nbrobrv_1069",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "Thikkurissy Sukumaran Nair",
-    "singers": [
-      "Thikkurissy Sukumaran Nair"
-    ],
-    "mood": "Romantic",
-    "popularity": 70,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_kadathukaran_505",
-    "title": "Kadathukaran (Original Soundtrack)",
-    "movie": "Kadathukaran",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 70,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_paathirapattu_1063",
-    "title": "Paathirapattu (Original Soundtrack)",
-    "movie": "Paathirapattu",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Gopi Sundar",
-    "singers": [
-      "Gopi Sundar"
-    ],
-    "mood": "Romantic",
-    "popularity": 70,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_sbrebrp_1132",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1970,
     "decade": "1970s",
     "composer": "Rajesh Murugesan",
@@ -8566,8 +6031,8 @@
   },
   {
     "id": "mal_1976_abrubrg_1270",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1976,
     "decade": "1970s",
     "composer": "A. T. Ummer",
@@ -8640,96 +6105,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1960_sbrebrp_1073",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
-    "year": 1960,
-    "decade": "1970s",
-    "composer": "Thikkurissy Sukumaran Nair",
-    "singers": [
-      "Thikkurissy Sukumaran Nair"
-    ],
-    "mood": "Romantic",
-    "popularity": 69,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_fbrebrb_1087",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "M. S. Baburaj",
-    "singers": [
-      "M. S. Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 69,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_thankakudam_918",
-    "title": "Thankakudam (Original Soundtrack)",
-    "movie": "Thankakudam",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 69,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_asuravithu_069",
-    "title": "Asuravithu (Original Soundtrack)",
-    "movie": "Asuravithu",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 69,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_hotelhighrange_198",
-    "title": "Hotel High Range (Original Soundtrack)",
-    "movie": "Hotel High Range",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 69,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_yakshi_885",
-    "title": "Yakshi (Original Soundtrack)",
-    "movie": "Yakshi",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 69,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_madhuvidhu_386",
     "title": "Madhuvidhu (Original Soundtrack)",
     "movie": "Madhuvidhu",
@@ -8761,8 +6136,8 @@
   },
   {
     "id": "mal_1972_abrubrg_1253",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1972,
     "decade": "1970s",
     "composer": "Raveendran",
@@ -8866,8 +6241,8 @@
   },
   {
     "id": "mal_1977_abrubrg_1288",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1977,
     "decade": "1970s",
     "composer": "Jerry Amaldev",
@@ -8881,8 +6256,8 @@
   },
   {
     "id": "mal_1978_abrpbrr_1305",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1978,
     "decade": "1970s",
     "composer": "Pukazhenthi",
@@ -8921,66 +6296,6 @@
     ],
     "mood": "Melody",
     "popularity": 69,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1957_devasundari_264",
-    "title": "Deva Sundari (Original Soundtrack)",
-    "movie": "Deva Sundari",
-    "year": 1957,
-    "decade": "1970s",
-    "composer": "Thiruthuraipoondi Radhakrishnan Pappa",
-    "singers": [
-      "Thiruthuraipoondi Radhakrishnan Pappa"
-    ],
-    "mood": "Romantic",
-    "popularity": 68,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1957_minnunnathellamponna_566",
-    "title": "Minnunnathellam Ponnalla (Original Soundtrack)",
-    "movie": "Minnunnathellam Ponnalla",
-    "year": 1957,
-    "decade": "1970s",
-    "composer": "Gopi Sundar",
-    "singers": [
-      "Gopi Sundar"
-    ],
-    "mood": "Romantic",
-    "popularity": 68,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_abrpbrr_1078",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 68,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_kottayamkolacase_1037",
-    "title": "Kottayam Kolacase (Original Soundtrack)",
-    "movie": "Kottayam Kolacase",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Pukazhenthi",
-    "singers": [
-      "Pukazhenthi"
-    ],
-    "mood": "Romantic",
-    "popularity": 68,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -9046,8 +6361,8 @@
   },
   {
     "id": "mal_1973_sbrebrp_1175",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1973,
     "decade": "1970s",
     "composer": "Vidyadharan",
@@ -9106,8 +6421,8 @@
   },
   {
     "id": "mal_1978_dbrebrc_1316",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1978,
     "decade": "1970s",
     "composer": "R. Rathnam",
@@ -9136,8 +6451,8 @@
   },
   {
     "id": "mal_1979_mbrabry_1323",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1979,
     "decade": "1970s",
     "composer": "Shyam",
@@ -9146,96 +6461,6 @@
     ],
     "mood": "Romantic",
     "popularity": 68,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_veluthambidalawa_656",
-    "title": "Veluthambi Dalawa (Original Soundtrack)",
-    "movie": "Veluthambi Dalawa",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 67,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_jeevithayaathra_104",
-    "title": "Jeevitha Yaathra (Original Soundtrack)",
-    "movie": "Jeevitha Yaathra",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 67,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_bhoomiyilemalakha_247",
-    "title": "Bhoomiyile Malakha (Original Soundtrack)",
-    "movie": "Bhoomiyile Malakha",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Jassie Gift",
-    "singers": [
-      "Jassie Gift"
-    ],
-    "mood": "Melody",
-    "popularity": 67,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_collectormalathy_1048",
-    "title": "Collector Malathy (Original Soundtrack)",
-    "movie": "Collector Malathy",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "R. Rathnam",
-    "singers": [
-      "R. Rathnam"
-    ],
-    "mood": "Melody",
-    "popularity": 67,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_kavalamchundan_194",
-    "title": "Kavalam Chundan (Original Soundtrack)",
-    "movie": "Kavalam Chundan",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 67,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_ladydoctor_526",
-    "title": "Lady Doctor (Original Soundtrack)",
-    "movie": "Lady Doctor",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 67,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -9256,8 +6481,8 @@
   },
   {
     "id": "mal_1971_obrcbrt_1220",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1971,
     "decade": "1970s",
     "composer": "Mejo Joseph",
@@ -9301,8 +6526,8 @@
   },
   {
     "id": "mal_1974_dbrebrc_1241",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1974,
     "decade": "1970s",
     "composer": "Pukazhenthi",
@@ -9346,8 +6571,8 @@
   },
   {
     "id": "mal_1979_obrcbrt_1334",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1979,
     "decade": "1970s",
     "composer": "P. Chandrakumar",
@@ -9356,381 +6581,6 @@
     ],
     "mood": "Melody",
     "popularity": 67,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1951_keralakesari_520",
-    "title": "Kerala Kesari (Original Soundtrack)",
-    "movie": "Kerala Kesari",
-    "year": 1951,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1953_ashadeepam_155",
-    "title": "Ashadeepam (Original Soundtrack)",
-    "movie": "Ashadeepam",
-    "year": 1953,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1953_ponkathir_268",
-    "title": "Ponkathir (Original Soundtrack)",
-    "movie": "Ponkathir",
-    "year": 1953,
-    "decade": "1970s",
-    "composer": "Br Lakshmanan",
-    "singers": [
-      "Br Lakshmanan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1953_lokaneethi_378",
-    "title": "Lokaneethi (Original Soundtrack)",
-    "movie": "Lokaneethi",
-    "year": 1953,
-    "decade": "1970s",
-    "composer": "Dhibu Ninan Thomas",
-    "singers": [
-      "Dhibu Ninan Thomas"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1955_newspaperboy_772",
-    "title": "Newspaper Boy (Original Soundtrack)",
-    "movie": "Newspaper Boy",
-    "year": 1955,
-    "decade": "1970s",
-    "composer": "Samuel Aby",
-    "singers": [
-      "Samuel Aby"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1958_lilly_389",
-    "title": "Lilly (Original Soundtrack)",
-    "movie": "Lilly",
-    "year": 1958,
-    "decade": "1970s",
-    "composer": "Viswanathan–Ramamoorthy",
-    "singers": [
-      "Viswanathan–Ramamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1960_dbrebrc_1074",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 1960,
-    "decade": "1970s",
-    "composer": "Vidyasagar",
-    "singers": [
-      "Vidyasagar"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_snehadeepam_865",
-    "title": "Snehadeepam (Original Soundtrack)",
-    "movie": "Snehadeepam",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_sbrebrp_1031",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Ouseppachan",
-    "singers": [
-      "Ouseppachan"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_nbrobrv_1032",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Tony Joseph Pallivathukal",
-    "singers": [
-      "Tony Joseph Pallivathukal"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_aadyakiranangal_361",
-    "title": "Aadya Kiranangal (Original Soundtrack)",
-    "movie": "Aadya Kiranangal",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_jbrabrn_1095",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Bijibal",
-    "singers": [
-      "Bijibal"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_shakuntala_855",
-    "title": "Shakuntala (Original Soundtrack)",
-    "movie": "Shakuntala",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_jbrabrn_1011",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "M. Jayachandran",
-    "singers": [
-      "M. Jayachandran"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_priyathama_676",
-    "title": "Priyathama (Original Soundtrack)",
-    "movie": "Priyathama",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "R. Sudarsanam",
-    "singers": [
-      "R. Sudarsanam"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_cochinexpress_080",
-    "title": "Cochin Express (Original Soundtrack)",
-    "movie": "Cochin Express",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_kudumbam_1053",
-    "title": "Kudumbam (Original Soundtrack)",
-    "movie": "Kudumbam",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Sharreth",
-    "singers": [
-      "Sharreth"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_manaswini_387",
-    "title": "Manaswini (Original Soundtrack)",
-    "movie": "Manaswini",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_ollathumathi_586",
-    "title": "Ollathu Mathi (Original Soundtrack)",
-    "movie": "Ollathu Mathi",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "L.P.R. Varma",
-    "singers": [
-      "L.P.R. Varma"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_ezhurathrikal_629",
-    "title": "Ezhu Rathrikal (Original Soundtrack)",
-    "movie": "Ezhu Rathrikal",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Salil Chowdhury",
-    "singers": [
-      "Salil Chowdhury"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_swapnabhoomi_907",
-    "title": "Swapna Bhoomi (Original Soundtrack)",
-    "movie": "Swapna Bhoomi",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_obrcbrt_1114",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Sejo John",
-    "singers": [
-      "Sejo John"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_dbrebrc_1116",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Anil Johnson",
-    "singers": [
-      "Anil Johnson"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_sandhya_846",
-    "title": "Sandhya (Original Soundtrack)",
-    "movie": "Sandhya",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_jbrubrl_1158",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -9871,8 +6721,8 @@
   },
   {
     "id": "mal_1971_nbrobrv_1221",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1971,
     "decade": "1970s",
     "composer": "K. J. Joy",
@@ -9931,8 +6781,8 @@
   },
   {
     "id": "mal_1973_nbrobrv_1179",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1973,
     "decade": "1970s",
     "composer": "Viswajith",
@@ -10261,8 +7111,8 @@
   },
   {
     "id": "mal_1977_jbrubrn_1284",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1977,
     "decade": "1970s",
     "composer": "J. Sasikumar",
@@ -10425,21 +7275,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1978_jbrubrn_1309",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1979_aadipaapam_354",
     "title": "Aadipaapam (Original Soundtrack)",
     "movie": "Aadipaapam",
@@ -10590,396 +7425,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1952_premalekha_270",
-    "title": "Premalekha (Original Soundtrack)",
-    "movie": "Premalekha",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "Chandran Veyattummal",
-    "singers": [
-      "Chandran Veyattummal"
-    ],
-    "mood": "Romantic",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1956_manthravadi_303",
-    "title": "Manthravadi (Original Soundtrack)",
-    "movie": "Manthravadi",
-    "year": 1956,
-    "decade": "1970s",
-    "composer": "Adithyan",
-    "singers": [
-      "Adithyan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1957_achanummakanum_369",
-    "title": "Achanum Makanum (Original Soundtrack)",
-    "movie": "Achanum Makanum",
-    "year": 1957,
-    "decade": "1970s",
-    "composer": "Vimal Kumar",
-    "singers": [
-      "Vimal Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1958_nairupidichapulivalu_599",
-    "title": "Nairu Pidicha Pulivalu (Original Soundtrack)",
-    "movie": "Nairu Pidicha Pulivalu",
-    "year": 1958,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1960_seeta_498",
-    "title": "Seeta (Original Soundtrack)",
-    "movie": "Seeta",
-    "year": 1960,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_kandambechakottu_138",
-    "title": "Kandam Becha Kottu (Original Soundtrack)",
-    "movie": "Kandam Becha Kottu",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_sathyabhama_315",
-    "title": "Sathyabhama (Original Soundtrack)",
-    "movie": "Sathyabhama",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_kalayumkaminiyum_507",
-    "title": "Kalayum Kaminiyum (Original Soundtrack)",
-    "movie": "Kalayum Kaminiyum",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_moodupadam_569",
-    "title": "Moodupadam (Original Soundtrack)",
-    "movie": "Moodupadam",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_karuthakai_147",
-    "title": "Karutha Kai (Original Soundtrack)",
-    "movie": "Karutha Kai",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_kuttikuppayam_476",
-    "title": "Kutti Kuppayam (Original Soundtrack)",
-    "movie": "Kutti Kuppayam",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_mbrabrr_1097",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Chandran Veyattummal",
-    "singers": [
-      "Chandran Veyattummal"
-    ],
-    "mood": "Romantic",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_sbrebrp_1101",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_ammu_065",
-    "title": "Ammu (Original Soundtrack)",
-    "movie": "Ammu",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_jbrubrl_1017",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "K. J. Joy",
-    "singers": [
-      "K. J. Joy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_sthanarthisaramma_872",
-    "title": "Sthanarthi Saramma (Original Soundtrack)",
-    "movie": "Sthanarthi Saramma",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "L.P.R. Varma",
-    "singers": [
-      "L.P.R. Varma"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_kadamattathachan_933",
-    "title": "Kadamattathachan (Original Soundtrack)",
-    "movie": "Kadamattathachan",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_jbrubrn_1080",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "J. Sasikumar",
-    "singers": [
-      "J. Sasikumar"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_kasavuthattam_188",
-    "title": "Kasavuthattam (Original Soundtrack)",
-    "movie": "Kasavuthattam",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_abrpbrr_1038",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "M. G. Radhakrishnan",
-    "singers": [
-      "M. G. Radhakrishnan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_naadanpennu_1059",
-    "title": "Naadan Pennu (Original Soundtrack)",
-    "movie": "Naadan Pennu",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "M. G. Sreekumar",
-    "singers": [
-      "M. G. Sreekumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_ashwamedham_011",
-    "title": "Ashwamedham (Original Soundtrack)",
-    "movie": "Ashwamedham",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_thulabharam_091",
-    "title": "Thulabharam (Original Soundtrack)",
-    "movie": "Thulabharam",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_madatharuvi_610",
-    "title": "Madatharuvi (Original Soundtrack)",
-    "movie": "Madatharuvi",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_velliyazhcha_176",
-    "title": "Velliyazhcha (Original Soundtrack)",
-    "movie": "Velliyazhcha",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_dbrebrc_1164",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "R. Sudarsanam",
-    "singers": [
-      "R. Sudarsanam"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_pearlview_652",
     "title": "Pearl View (Original Soundtrack)",
     "movie": "Pearl View",
@@ -11011,8 +7456,8 @@
   },
   {
     "id": "mal_1970_nbrobrv_1139",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1970,
     "decade": "1970s",
     "composer": "Pukazhenthi",
@@ -11020,21 +7465,6 @@
       "Pukazhenthi"
     ],
     "mood": "Romantic",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1970_nazhikakkallu1969_1143",
-    "title": "Nazhikakkallu (1969) (Original Soundtrack)",
-    "movie": "Nazhikakkallu (1969)",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 65,
     "language": "malayalam",
     "bannerUrl": null
@@ -11131,8 +7561,8 @@
   },
   {
     "id": "mal_1972_mbrabry_1248",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1972,
     "decade": "1970s",
     "composer": "Kannur Rajan",
@@ -11326,8 +7756,8 @@
   },
   {
     "id": "mal_1975_mbrabrr_1185",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1975,
     "decade": "1970s",
     "composer": "Adithyan",
@@ -11581,8 +8011,8 @@
   },
   {
     "id": "mal_1978_nbrobrv_1315",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1978,
     "decade": "1970s",
     "composer": "Sreekumaran Thampi",
@@ -11760,396 +8190,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1950_chechi_533",
-    "title": "Chechi (Original Soundtrack)",
-    "movie": "Chechi",
-    "year": 1950,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1957_padathapainkili_809",
-    "title": "Padatha Painkili (Original Soundtrack)",
-    "movie": "Padatha Painkili",
-    "year": 1957,
-    "decade": "1970s",
-    "composer": "Bennet–Veetraag",
-    "singers": [
-      "Bennet–Veetraag"
-    ],
-    "mood": "Romantic",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_dbrebrc_1094",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_kaattumynah_501",
-    "title": "Kaattu Mynah (Original Soundtrack)",
-    "movie": "Kaattu Mynah",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Perumbavoor G. Raveendranath",
-    "singers": [
-      "Perumbavoor G. Raveendranath"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_devaalayam_084",
-    "title": "Devaalayam (Original Soundtrack)",
-    "movie": "Devaalayam",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_bhargavinilayam_244",
-    "title": "Bhargavi Nilayam (Original Soundtrack)",
-    "movie": "Bhargavi Nilayam",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_mayavi_563",
-    "title": "Mayavi (Original Soundtrack)",
-    "movie": "Mayavi",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_sarppakkaadu_850",
-    "title": "Sarppakkaadu (Original Soundtrack)",
-    "movie": "Sarppakkaadu",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_shyamalachechi_861",
-    "title": "Shyamala Chechi (Original Soundtrack)",
-    "movie": "Shyamala Chechi",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_subaidha_874",
-    "title": "Subaidha (Original Soundtrack)",
-    "movie": "Subaidha",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_dbrebrc_1023",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Br Lakshmanan",
-    "singers": [
-      "Br Lakshmanan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_stationmaster_154",
-    "title": "Station Master (Original Soundtrack)",
-    "movie": "Station Master",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_manikyakottaram_716",
-    "title": "Manikya Kottaram (Original Soundtrack)",
-    "movie": "Manikya Kottaram",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_dbrebrc_1086",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Midhun Asokan",
-    "singers": [
-      "Midhun Asokan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_aval_071",
-    "title": "Aval (Original Soundtrack)",
-    "movie": "Aval",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_mainatharuvikolacase_712",
-    "title": "Mainatharuvi Kola Case (Original Soundtrack)",
-    "movie": "Mainatharuvi Kola Case",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_madatharuvi_1044",
-    "title": "Madatharuvi (Original Soundtrack)",
-    "movie": "Madatharuvi",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Sukumari",
-    "singers": [
-      "Sukumari"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_swapnabhoomi_1065",
-    "title": "Swapnabhoomi (Original Soundtrack)",
-    "movie": "Swapnabhoomi",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Dhibu Ninan Thomas",
-    "singers": [
-      "Dhibu Ninan Thomas"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_chekuthantekotta_251",
-    "title": "Chekuthante Kotta (Original Soundtrack)",
-    "movie": "Chekuthante Kotta",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_kodungallooramma_388",
-    "title": "Kodungallooramma (Original Soundtrack)",
-    "movie": "Kodungallooramma",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_naadanpennu_596",
-    "title": "Naadan Pennu (Original Soundtrack)",
-    "movie": "Naadan Pennu",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_karuthapournami_704",
-    "title": "Karutha Pournami (Original Soundtrack)",
-    "movie": "Karutha Pournami",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "M. K. Arjunan",
-    "singers": [
-      "M. K. Arjunan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_abrpbrr_1107",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Jecin George",
-    "singers": [
-      "Jecin George"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_kannoordeluxe_141",
-    "title": "Kannoor Deluxe (Original Soundtrack)",
-    "movie": "Kannoor Deluxe",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_kattukurangu_191",
-    "title": "Kattu Kurangu (Original Soundtrack)",
-    "movie": "Kattu Kurangu",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_poojapushpam_665",
-    "title": "Poojapushpam (Original Soundtrack)",
-    "movie": "Poojapushpam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_thriveni_127",
     "title": "Thriveni (Original Soundtrack)",
     "movie": "Thriveni",
@@ -12286,8 +8326,8 @@
   },
   {
     "id": "mal_1971_mbrabrr_1212",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1971,
     "decade": "1970s",
     "composer": "Ifthi",
@@ -12361,8 +8401,8 @@
   },
   {
     "id": "mal_1972_sbrebrp_1254",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1972,
     "decade": "1970s",
     "composer": "Perumbavoor G. Raveendranath",
@@ -12391,8 +8431,8 @@
   },
   {
     "id": "mal_1973_mbrabry_1170",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1973,
     "decade": "1970s",
     "composer": "Oduvil Unnikrishnan",
@@ -12406,8 +8446,8 @@
   },
   {
     "id": "mal_1973_jbrubrn_1171",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1973,
     "decade": "1970s",
     "composer": "Varavelpu",
@@ -12496,8 +8536,8 @@
   },
   {
     "id": "mal_1974_mbrabry_1233",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1974,
     "decade": "1970s",
     "composer": "Midhun Mukundan",
@@ -12556,8 +8596,8 @@
   },
   {
     "id": "mal_1975_jbrubrl_1191",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1975,
     "decade": "1970s",
     "composer": "J. Sasikumar",
@@ -12646,8 +8686,8 @@
   },
   {
     "id": "mal_1976_dbrebrc_1275",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1976,
     "decade": "1970s",
     "composer": "Ratheesh Vega",
@@ -12781,8 +8821,8 @@
   },
   {
     "id": "mal_1977_dbrebrc_1295",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1977,
     "decade": "1970s",
     "composer": "Bennet–Veetraag",
@@ -12946,8 +8986,8 @@
   },
   {
     "id": "mal_1979_fbrebrb_1319",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1979,
     "decade": "1970s",
     "composer": "Sukumaran",
@@ -12961,8 +9001,8 @@
   },
   {
     "id": "mal_1979_mbrabrr_1321",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1979,
     "decade": "1970s",
     "composer": "Sharreth",
@@ -12971,366 +9011,6 @@
     ],
     "mood": "Mass / Folk",
     "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1954_rechukka_762",
-    "title": "Rechukka (Original Soundtrack)",
-    "movie": "Rechukka",
-    "year": 1954,
-    "decade": "1970s",
-    "composer": "Tony Joseph Pallivathukal",
-    "singers": [
-      "Tony Joseph Pallivathukal"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1955_kidappadam_162",
-    "title": "Kidappadam (Original Soundtrack)",
-    "movie": "Kidappadam",
-    "year": 1955,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1959_naadodikal_266",
-    "title": "Naadodikal (Original Soundtrack)",
-    "movie": "Naadodikal",
-    "year": 1959,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_dbrebrc_1071",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "Ratheesh Vega",
-    "singers": [
-      "Ratheesh Vega"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_palattukoman_579",
-    "title": "Palattu Koman (Original Soundtrack)",
-    "movie": "Palattu Koman",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_obrcbrt_1092",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Thomas Berly",
-    "singers": [
-      "Thomas Berly"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_jbrubrn_1029",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Midhun Mukundan",
-    "singers": [
-      "Midhun Mukundan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_thommantemakkal_088",
-    "title": "Thommante Makkal (Original Soundtrack)",
-    "movie": "Thommante Makkal",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_puthri_749",
-    "title": "Puthri (Original Soundtrack)",
-    "movie": "Puthri",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_nbrobrv_1085",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "M. K. Arjunan",
-    "singers": [
-      "M. K. Arjunan"
-    ],
-    "mood": "Romantic",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_obrcbrt_1050",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Perumbavoor G. Raveendranath",
-    "singers": [
-      "Perumbavoor G. Raveendranath"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_udhyogastha_093",
-    "title": "Udhyogastha (Original Soundtrack)",
-    "movie": "Udhyogastha",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_bhagyamudra_243",
-    "title": "Bhagyamudra (Original Soundtrack)",
-    "movie": "Bhagyamudra",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Pukazhenthi",
-    "singers": [
-      "Pukazhenthi"
-    ],
-    "mood": "Romantic",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_inspector_550",
-    "title": "Inspector (Original Soundtrack)",
-    "movie": "Inspector",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_pareeksha_583",
-    "title": "Pareeksha (Original Soundtrack)",
-    "movie": "Pareeksha",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_pavappettaval_650",
-    "title": "Pavappettaval (Original Soundtrack)",
-    "movie": "Pavappettaval",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_vidyarthi_687",
-    "title": "Vidyarthi (Original Soundtrack)",
-    "movie": "Vidyarthi",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_sahadharmini_765",
-    "title": "Sahadharmini (Original Soundtrack)",
-    "movie": "Sahadharmini",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_padunnapuzha_812",
-    "title": "Padunna Puzha (Original Soundtrack)",
-    "movie": "Padunna Puzha",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_sbrebrp_1113",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "M. Jayachandran",
-    "singers": [
-      "M. Jayachandran"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_ardharathiri_008",
-    "title": "Ardha Rathiri (Original Soundtrack)",
-    "movie": "Ardha Rathiri",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Master Venu",
-    "singers": [
-      "Master Venu"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_kadalpalam_504",
-    "title": "Kadalpalam (Original Soundtrack)",
-    "movie": "Kadalpalam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_mbrabrr_1154",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Ahwan Sebastian",
-    "singers": [
-      "Ahwan Sebastian"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_abrpbrr_1155",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Sharreth",
-    "singers": [
-      "Sharreth"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -13426,8 +9106,8 @@
   },
   {
     "id": "mal_1971_jbrubrn_1216",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1971,
     "decade": "1970s",
     "composer": "Sejo John",
@@ -13441,8 +9121,8 @@
   },
   {
     "id": "mal_1971_abrubrg_1218",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1971,
     "decade": "1970s",
     "composer": "Anil Johnson",
@@ -13576,8 +9256,8 @@
   },
   {
     "id": "mal_1974_abrubrg_1237",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1974,
     "decade": "1970s",
     "composer": "Santhosh Pandit",
@@ -13591,8 +9271,8 @@
   },
   {
     "id": "mal_1974_obrcbrt_1239",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1974,
     "decade": "1970s",
     "composer": "Justin Prabhakaran",
@@ -13636,8 +9316,8 @@
   },
   {
     "id": "mal_1975_nbrobrv_1196",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1975,
     "decade": "1970s",
     "composer": "Vijaya Bhaskar",
@@ -13651,8 +9331,8 @@
   },
   {
     "id": "mal_1975_dbrebrc_1197",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1975,
     "decade": "1970s",
     "composer": "Bijibal",
@@ -13750,21 +9430,6 @@
       "A. T. Ummer"
     ],
     "mood": "Romantic",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1976_jbrabrn_1260",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
     "popularity": 63,
     "language": "malayalam",
     "bannerUrl": null
@@ -13876,8 +9541,8 @@
   },
   {
     "id": "mal_1977_mbrabrr_1281",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1977,
     "decade": "1970s",
     "composer": "Sukumaran",
@@ -14025,411 +9690,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1952_aathmasakhi_302",
-    "title": "Aathmasakhi (Original Soundtrack)",
-    "movie": "Aathmasakhi",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "Achu Rajamani",
-    "singers": [
-      "Achu Rajamani"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1953_genova_374",
-    "title": "Genova (Original Soundtrack)",
-    "movie": "Genova",
-    "year": 1953,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1953_sheriyothetto_858",
-    "title": "Sheriyo Thetto (Original Soundtrack)",
-    "movie": "Sheriyo Thetto",
-    "year": 1953,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1954_avakasi_530",
-    "title": "Avakasi (Original Soundtrack)",
-    "movie": "Avakasi",
-    "year": 1954,
-    "decade": "1970s",
-    "composer": "Kannur Rajan",
-    "singers": [
-      "Kannur Rajan"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1957_thaskaraveeran_118",
-    "title": "Thaskaraveeran (Original Soundtrack)",
-    "movie": "Thaskaraveeran",
-    "year": 1957,
-    "decade": "1970s",
-    "composer": "C. Ramchandra",
-    "singers": [
-      "C. Ramchandra"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_bhaktakuchela_926",
-    "title": "Bhakta Kuchela (Original Soundtrack)",
-    "movie": "Bhakta Kuchela",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_sabarimalaayyappan_937",
-    "title": "Sabarimala Ayyappan (Original Soundtrack)",
-    "movie": "Sabarimala Ayyappan",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "S. M. Subbaiah Naidu",
-    "singers": [
-      "S. M. Subbaiah Naidu"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_bhagyajathakom_242",
-    "title": "Bhagya Jathakom (Original Soundtrack)",
-    "movie": "Bhagya Jathakom",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_viyarppintevila_660",
-    "title": "Viyarppinte Vila (Original Soundtrack)",
-    "movie": "Viyarppinte Vila",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_abrpbrr_1027",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Govind Vasantha",
-    "singers": [
-      "Govind Vasantha"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_anna_239",
-    "title": "Anna (Original Soundtrack)",
-    "movie": "Anna",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_omanakuttan_588",
-    "title": "Omanakuttan (Original Soundtrack)",
-    "movie": "Omanakuttan",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_abrpbrr_1098",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Thikkurissy Sukumaran Nair",
-    "singers": [
-      "Thikkurissy Sukumaran Nair"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_murappennu_623",
-    "title": "Murappennu (Original Soundtrack)",
-    "movie": "Murappennu",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_abrpbrr_1014",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "J. Sasikumar",
-    "singers": [
-      "J. Sasikumar"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_karuna_145",
-    "title": "Karuna (Original Soundtrack)",
-    "movie": "Karuna",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_kusruthykuttan_474",
-    "title": "Kusruthy Kuttan (Original Soundtrack)",
-    "movie": "Kusruthy Kuttan",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_mbrabrr_1077",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Viswajith",
-    "singers": [
-      "Viswajith"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_ramanan_755",
-    "title": "Ramanan (Original Soundtrack)",
-    "movie": "Ramanan",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_jeevikkananuvadikku_1035",
-    "title": "Jeevikkan Anuvadikku (Original Soundtrack)",
-    "movie": "Jeevikkan Anuvadikku",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Justin Prabhakaran",
-    "singers": [
-      "Justin Prabhakaran"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_nbrobrv_1055",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Shyam",
-    "singers": [
-      "Shyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_pooja_1056",
-    "title": "Pooja (Original Soundtrack)",
-    "movie": "Pooja",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_collectormalathy_081",
-    "title": "Collector Malathy (Original Soundtrack)",
-    "movie": "Collector Malathy",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_kadal_164",
-    "title": "Kadal (Original Soundtrack)",
-    "movie": "Kadal",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_aaryankavukollasanga_019",
-    "title": "Aaryankavu Kollasangam (Original Soundtrack)",
-    "movie": "Aaryankavu Kollasangam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_vilakuranjamanushyan_877",
-    "title": "Vila Kuranja Manushyan (Original Soundtrack)",
-    "movie": "Vila Kuranja Manushyan",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Pukazhenthi",
-    "singers": [
-      "Pukazhenthi"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_sbrebrp_1161",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Thikkurissy Sukumaran Nair",
-    "singers": [
-      "Thikkurissy Sukumaran Nair"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_rakthapushpam_115",
     "title": "Rakthapushpam (Original Soundtrack)",
     "movie": "Rakthapushpam",
@@ -14566,8 +9826,8 @@
   },
   {
     "id": "mal_1971_dbrebrc_1224",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1971,
     "decade": "1970s",
     "composer": "Isaac Thomas Kottukapally",
@@ -14605,36 +9865,6 @@
       "M. B. Sreenivasan"
     ],
     "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1972_sathi_964",
-    "title": "Sathi (Original Soundtrack)",
-    "movie": "Sathi",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1972_mbrabrr_1245",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 62,
     "language": "malayalam",
     "bannerUrl": null
@@ -14716,8 +9946,8 @@
   },
   {
     "id": "mal_1973_dbrebrc_1182",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1973,
     "decade": "1970s",
     "composer": "Abhayadev",
@@ -14926,8 +10156,8 @@
   },
   {
     "id": "mal_1976_mbrabrr_1262",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1976,
     "decade": "1970s",
     "composer": "Mohan Sithara",
@@ -14941,8 +10171,8 @@
   },
   {
     "id": "mal_1976_mbrabry_1266",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1976,
     "decade": "1970s",
     "composer": "R. Sudarsanam",
@@ -15211,8 +10441,8 @@
   },
   {
     "id": "mal_1978_sbrebrp_1312",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1978,
     "decade": "1970s",
     "composer": "Kannur Rajan",
@@ -15330,381 +10560,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1950_chandrika_531",
-    "title": "Chandrika (Original Soundtrack)",
-    "movie": "Chandrika",
-    "year": 1950,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1950_sthree_873",
-    "title": "Sthree (Original Soundtrack)",
-    "movie": "Sthree",
-    "year": 1950,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1953_jenova_948",
-    "title": "Jenova (Original Soundtrack)",
-    "movie": "Jenova",
-    "year": 1953,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1954_manasakshi_272",
-    "title": "Manasakshi (Original Soundtrack)",
-    "movie": "Manasakshi",
-    "year": 1954,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1955_kalammarunnu_311",
-    "title": "Kalam Marunnu (Original Soundtrack)",
-    "movie": "Kalam Marunnu",
-    "year": 1955,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1956_avarunarunnu_160",
-    "title": "Avar Unarunnu (Original Soundtrack)",
-    "movie": "Avar Unarunnu",
-    "year": 1956,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1960_aanavalarthiyavanamp_305",
-    "title": "Aana Valarthiya Vanampadi (Original Soundtrack)",
-    "movie": "Aana Valarthiya Vanampadi",
-    "year": 1960,
-    "decade": "1970s",
-    "composer": "Br Lakshmanan",
-    "singers": [
-      "Br Lakshmanan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_shreekovil_860",
-    "title": "Shreekovil (Original Soundtrack)",
-    "movie": "Shreekovil",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_dbrebrc_1104",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_kathirunnanikah_189",
-    "title": "Kathirunna Nikah (Original Soundtrack)",
-    "movie": "Kathirunna Nikah",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_chettathy_255",
-    "title": "Chettathy (Original Soundtrack)",
-    "movie": "Chettathy",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_devatha_385",
-    "title": "Devatha (Original Soundtrack)",
-    "movie": "Devatha",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Vidyasagar",
-    "singers": [
-      "Vidyasagar"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_obrcbrt_1020",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Isaac Thomas Kottukapally",
-    "singers": [
-      "Isaac Thomas Kottukapally"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_kanmanikal_139",
-    "title": "Kanmanikal (Original Soundtrack)",
-    "movie": "Kanmanikal",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_poochakkanni_663",
-    "title": "Poochakkanni (Original Soundtrack)",
-    "movie": "Poochakkanni",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_thilothama_938",
-    "title": "Thilothama (Original Soundtrack)",
-    "movie": "Thilothama",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_sbrebrp_1083",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Adithyan",
-    "singers": [
-      "Adithyan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_kaanathaveshangal_500",
-    "title": "Kaanatha Veshangal (Original Soundtrack)",
-    "movie": "Kaanatha Veshangal",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_postman_1041",
-    "title": "Postman (Original Soundtrack)",
-    "movie": "Postman",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_ollathumathi_1062",
-    "title": "Ollathumathi (Original Soundtrack)",
-    "movie": "Ollathumathi",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "R. Sudarsanam",
-    "singers": [
-      "R. Sudarsanam"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_kudumbam_102",
-    "title": "Kudumbam (Original Soundtrack)",
-    "movie": "Kudumbam",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "R. Sudarsanam",
-    "singers": [
-      "R. Sudarsanam"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_ragini_151",
-    "title": "Ragini (Original Soundtrack)",
-    "movie": "Ragini",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Sajan K. Ram",
-    "singers": [
-      "Sajan K. Ram"
-    ],
-    "mood": "Romantic",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_anaachadanam_066",
-    "title": "Anaachadanam (Original Soundtrack)",
-    "movie": "Anaachadanam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_veettumrugam_153",
-    "title": "Veettu Mrugam (Original Soundtrack)",
-    "movie": "Veettu Mrugam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_virunnukari_880",
-    "title": "Virunnukari (Original Soundtrack)",
-    "movie": "Virunnukari",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_aadhyapaadam_514",
     "title": "Aadhya Paadam (Original Soundtrack)",
     "movie": "Aadhya Paadam",
@@ -15736,8 +10591,8 @@
   },
   {
     "id": "mal_1970_mbrabry_1125",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1970,
     "decade": "1970s",
     "composer": "Br Lakshmanan",
@@ -15751,8 +10606,8 @@
   },
   {
     "id": "mal_1970_obrcbrt_1135",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1970,
     "decade": "1970s",
     "composer": "Santhosh Pandit",
@@ -15796,8 +10651,8 @@
   },
   {
     "id": "mal_1971_jbrabrn_1209",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1971,
     "decade": "1970s",
     "composer": "Jecin George",
@@ -15901,8 +10756,8 @@
   },
   {
     "id": "mal_1973_mbrabrr_1167",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1973,
     "decade": "1970s",
     "composer": "Dhibu Ninan Thomas",
@@ -15961,8 +10816,8 @@
   },
   {
     "id": "mal_1974_mbrabrr_1230",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 1974,
     "decade": "1970s",
     "composer": "K. V. Mahadevan",
@@ -16006,8 +10861,8 @@
   },
   {
     "id": "mal_1975_mbrabry_1188",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1975,
     "decade": "1970s",
     "composer": "K. P. Kumaran",
@@ -16066,8 +10921,8 @@
   },
   {
     "id": "mal_1976_obrcbrt_1273",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1976,
     "decade": "1970s",
     "composer": "Varavelpu",
@@ -16201,8 +11056,8 @@
   },
   {
     "id": "mal_1977_nbrobrv_1293",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1977,
     "decade": "1970s",
     "composer": "Basil C J",
@@ -16486,8 +11341,8 @@
   },
   {
     "id": "mal_1979_jbrabrn_1318",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1979,
     "decade": "1970s",
     "composer": "Sukumaran",
@@ -16496,366 +11351,6 @@
     ],
     "mood": "Melody",
     "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1952_amma_166",
-    "title": "Amma (Original Soundtrack)",
-    "movie": "Amma",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1952_aathmasanthi_314",
-    "title": "Aathmasanthi (Original Soundtrack)",
-    "movie": "Aathmasanthi",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "Thiruthuraipoondi Radhakrishnan Pappa",
-    "singers": [
-      "Thiruthuraipoondi Radhakrishnan Pappa"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1952_kanchana_357",
-    "title": "Kanchana (Original Soundtrack)",
-    "movie": "Kanchana",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "S. M. Subbaiah Naidu",
-    "singers": [
-      "S. M. Subbaiah Naidu"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1952_suhruthu_396",
-    "title": "Suhruthu (Original Soundtrack)",
-    "movie": "Suhruthu",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1952_achan_434",
-    "title": "Achan (Original Soundtrack)",
-    "movie": "Achan",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "R. Sudarsanam",
-    "singers": [
-      "R. Sudarsanam"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1954_avanvarunnu_309",
-    "title": "Avan Varunnu (Original Soundtrack)",
-    "movie": "Avan Varunnu",
-    "year": 1954,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1957_minnaminugu_273",
-    "title": "Minnaminugu (Original Soundtrack)",
-    "movie": "Minnaminugu",
-    "year": 1957,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_arappavan_1068",
-    "title": "Arappavan (Original Soundtrack)",
-    "movie": "Arappavan",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "Oduvil Unnikrishnan",
-    "singers": [
-      "Oduvil Unnikrishnan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_puthiyaakasamputhiya_748",
-    "title": "Puthiya Akasam Puthiya Bhoomi (Original Soundtrack)",
-    "movie": "Puthiya Akasam Puthiya Bhoomi",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_abrpbrr_1089",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Basil C J",
-    "singers": [
-      "Basil C J"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_sbrebrp_1090",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_mbrabrr_1026",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_daaham_082",
-    "title": "Daaham (Original Soundtrack)",
-    "movie": "Daaham",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_kattuthulasi_193",
-    "title": "Kattu Thulasi (Original Soundtrack)",
-    "movie": "Kattu Thulasi",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_muthalali_624",
-    "title": "Muthalali (Original Soundtrack)",
-    "movie": "Muthalali",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Pukazhenthi",
-    "singers": [
-      "Pukazhenthi"
-    ],
-    "mood": "Romantic",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_mbrabry_1015",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Alphons Joseph",
-    "singers": [
-      "Alphons Joseph"
-    ],
-    "mood": "Romantic",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_kalyanarathriyil_097",
-    "title": "Kalyana Rathriyil (Original Soundtrack)",
-    "movie": "Kalyana Rathriyil",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_rowdy_942",
-    "title": "Rowdy (Original Soundtrack)",
-    "movie": "Rowdy",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_sbrebrp_1047",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Manu Ramesan",
-    "singers": [
-      "Manu Ramesan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_dial2244_549",
-    "title": "Dial 2244 (Original Soundtrack)",
-    "movie": "Dial 2244",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_jbrubrn_1110",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Ifthi",
-    "singers": [
-      "Ifthi"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_chattambikavala_249",
-    "title": "Chattambi Kavala (Original Soundtrack)",
-    "movie": "Chattambi Kavala",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_kumarasambhavam_470",
-    "title": "Kumara Sambhavam (Original Soundtrack)",
-    "movie": "Kumara Sambhavam",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_jbrabrn_1152",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Perumbavoor G. Raveendranath",
-    "singers": [
-      "Perumbavoor G. Raveendranath"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -17101,8 +11596,8 @@
   },
   {
     "id": "mal_1973_abrubrg_1173",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1973,
     "decade": "1970s",
     "composer": "Ratheesh Vega",
@@ -17131,8 +11626,8 @@
   },
   {
     "id": "mal_1974_jbrubrl_1236",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1974,
     "decade": "1970s",
     "composer": "Tony Joseph Pallivathukal",
@@ -17161,8 +11656,8 @@
   },
   {
     "id": "mal_1975_obrcbrt_1194",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 1975,
     "decade": "1970s",
     "composer": "A. Bhimsingh",
@@ -17371,8 +11866,8 @@
   },
   {
     "id": "mal_1977_jbrabrn_1278",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 1977,
     "decade": "1970s",
     "composer": "Vidyasagar",
@@ -17386,8 +11881,8 @@
   },
   {
     "id": "mal_1977_sbrebrp_1291",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1977,
     "decade": "1970s",
     "composer": "M. S. Baburaj",
@@ -17761,8 +12256,8 @@
   },
   {
     "id": "mal_1979_jbrubrn_1324",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 1979,
     "decade": "1970s",
     "composer": "J. Sasikumar",
@@ -17771,111 +12266,6 @@
     ],
     "mood": "Melody",
     "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_ninamaninjakalpaduka_773",
-    "title": "Ninamaninja Kalpadukal (Original Soundtrack)",
-    "movie": "Ninamaninja Kalpadukal",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_kaattumallika_502",
-    "title": "Kaattumallika (Original Soundtrack)",
-    "movie": "Kaattumallika",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_mayornair_564",
-    "title": "Mayor Nair (Original Soundtrack)",
-    "movie": "Mayor Nair",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "L.P.R. Varma",
-    "singers": [
-      "L.P.R. Varma"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_jbrubrl_1081",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Samuel Aby",
-    "singers": [
-      "Samuel Aby"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_nagaremenandi_598",
-    "title": "Nagareme Nandi (Original Soundtrack)",
-    "movie": "Nagareme Nandi",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_ballathapahayan_077",
-    "title": "Ballatha Pahayan (Original Soundtrack)",
-    "movie": "Ballatha Pahayan",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Jerry Amaldev",
-    "singers": [
-      "Jerry Amaldev"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_vilakkapettabendhang_878",
-    "title": "Vilakkapetta Bendhangal (Original Soundtrack)",
-    "movie": "Vilakkapetta Bendhangal",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "A. T. Ummer",
-    "singers": [
-      "A. T. Ummer"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -17933,21 +12323,6 @@
     "composer": "M. K. Arjunan",
     "singers": [
       "M. K. Arjunan"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1975_abrubrg_1192",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
     ],
     "mood": "Melody",
     "popularity": 59,
@@ -18026,96 +12401,6 @@
     ],
     "mood": "Melody",
     "popularity": 59,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1953_thiramala_085",
-    "title": "Thiramala (Original Soundtrack)",
-    "movie": "Thiramala",
-    "year": 1953,
-    "decade": "1970s",
-    "composer": "Vimal Kumar",
-    "singers": [
-      "Vimal Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 58,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_kalpadukal_180",
-    "title": "Kalpadukal (Original Soundtrack)",
-    "movie": "Kalpadukal",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Melody",
-    "popularity": 58,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_kanakachilanga_136",
-    "title": "Kanaka Chilanga (Original Soundtrack)",
-    "movie": "Kanaka Chilanga",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 58,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_kunjalimarakkar_1051",
-    "title": "Kunjali Marakkar (Original Soundtrack)",
-    "movie": "Kunjali Marakkar",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Ravi",
-    "singers": [
-      "Ravi"
-    ],
-    "mood": "Romantic",
-    "popularity": 58,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_bharyamarsookshikkuk_197",
-    "title": "Bharyamar Sookshikkuka (Original Soundtrack)",
-    "movie": "Bharyamar Sookshikkuka",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 58,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_mbrabrr_1106",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Raghu Dixit",
-    "singers": [
-      "Raghu Dixit"
-    ],
-    "mood": "Melody",
-    "popularity": 58,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -18221,36 +12506,6 @@
     ],
     "mood": "Romantic",
     "popularity": 58,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_pattuthoovaala_100",
-    "title": "Pattuthoovaala (Original Soundtrack)",
-    "movie": "Pattuthoovaala",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 57,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_kavyamela_195",
-    "title": "Kavyamela (Original Soundtrack)",
-    "movie": "Kavyamela",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 57,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -18390,81 +12645,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1955_aniyathi_161",
-    "title": "Aniyathi (Original Soundtrack)",
-    "movie": "Aniyathi",
-    "year": 1955,
-    "decade": "1970s",
-    "composer": "Afzal Yusuf",
-    "singers": [
-      "Afzal Yusuf"
-    ],
-    "mood": "Romantic",
-    "popularity": 56,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1960_mbrabrr_1072",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1960,
-    "decade": "1970s",
-    "composer": "Thikkurissy Sukumaran Nair",
-    "singers": [
-      "Thikkurissy Sukumaran Nair"
-    ],
-    "mood": "Melody",
-    "popularity": 56,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_abrubrg_1100",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "Aby Tom Cyriac",
-    "singers": [
-      "Aby Tom Cyriac"
-    ],
-    "mood": "Melody",
-    "popularity": 56,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_balyakalasakhi_078",
-    "title": "Balyakalasakhi (Original Soundtrack)",
-    "movie": "Balyakalasakhi",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 56,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_indulekha_947",
-    "title": "Indulekha (Original Soundtrack)",
-    "movie": "Indulekha",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 56,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_mindapennu1971_1142",
     "title": "Mindapennu (1971) (Original Soundtrack)",
     "movie": "Mindapennu (1971)",
@@ -18481,8 +12661,8 @@
   },
   {
     "id": "mal_1972_jbrubrl_1252",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1972,
     "decade": "1970s",
     "composer": "R. Rathnam",
@@ -18600,81 +12780,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1965_kalyanaphoto_135",
-    "title": "Kalyana Photo (Original Soundtrack)",
-    "movie": "Kalyana Photo",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Melody",
-    "popularity": 55,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_chettathi_1022",
-    "title": "Chettathi (Original Soundtrack)",
-    "movie": "Chettathi",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Sooraj S. Kurup",
-    "singers": [
-      "Sooraj S. Kurup"
-    ],
-    "mood": "Melody",
-    "popularity": 55,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_mbrabrr_1036",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "Prakash Alex",
-    "singers": [
-      "Prakash Alex"
-    ],
-    "mood": "Melody",
-    "popularity": 55,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_ngo_103",
-    "title": "N.G.O (Original Soundtrack)",
-    "movie": "N.G.O",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Romantic",
-    "popularity": 55,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_pengal_368",
-    "title": "Pengal (Original Soundtrack)",
-    "movie": "Pengal",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Govind Vasantha",
-    "singers": [
-      "Govind Vasantha"
-    ],
-    "mood": "Romantic",
-    "popularity": 55,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1971_kuttyedathi_524",
     "title": "Kuttyedathi (Original Soundtrack)",
     "movie": "Kuttyedathi",
@@ -18766,8 +12871,8 @@
   },
   {
     "id": "mal_1979_abrpbrr_1322",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1979,
     "decade": "1970s",
     "composer": "R. K. Shekhar",
@@ -18776,81 +12881,6 @@
     ],
     "mood": "Melody",
     "popularity": 55,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1952_visappintevili_881",
-    "title": "Visappinte Vili (Original Soundtrack)",
-    "movie": "Visappinte Vili",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "Prakash Alex",
-    "singers": [
-      "Prakash Alex"
-    ],
-    "mood": "Melody",
-    "popularity": 54,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1961_mudiyanayaputhran_573",
-    "title": "Mudiyanaya Puthran (Original Soundtrack)",
-    "movie": "Mudiyanaya Puthran",
-    "year": 1961,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Romantic",
-    "popularity": 54,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_schoolmaster_316",
-    "title": "School Master (Original Soundtrack)",
-    "movie": "School Master",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 54,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_kattupookkal_190",
-    "title": "Kattu Pookkal (Original Soundtrack)",
-    "movie": "Kattu Pookkal",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 54,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_jbrubrn_1157",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Shyam",
-    "singers": [
-      "Shyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 54,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -18886,8 +12916,8 @@
   },
   {
     "id": "mal_1971_sbrebrp_1219",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 1971,
     "decade": "1970s",
     "composer": "Alphons Joseph",
@@ -18916,8 +12946,8 @@
   },
   {
     "id": "mal_1974_nbrobrv_1240",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 1974,
     "decade": "1970s",
     "composer": "Prakash Alex",
@@ -18990,66 +13020,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1954_balyasakhi_271",
-    "title": "Balyasakhi (Original Soundtrack)",
-    "movie": "Balyasakhi",
-    "year": 1954,
-    "decade": "1970s",
-    "composer": "Salil Chowdhury",
-    "singers": [
-      "Salil Chowdhury"
-    ],
-    "mood": "Romantic",
-    "popularity": 53,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1960_neelisaali_935",
-    "title": "Neeli Saali (Original Soundtrack)",
-    "movie": "Neeli Saali",
-    "year": 1960,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 53,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_abrubrg_1030",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "J. Sasikumar",
-    "singers": [
-      "J. Sasikumar"
-    ],
-    "mood": "Melody",
-    "popularity": 53,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_kavalamchundan_1058",
-    "title": "Kavalam Chundan (Original Soundtrack)",
-    "movie": "Kavalam Chundan",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "J. Sasikumar",
-    "singers": [
-      "J. Sasikumar"
-    ],
-    "mood": "Melody",
-    "popularity": 53,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1970_nilakkathachalananga_393",
     "title": "Nilakkatha Chalanangal (Original Soundtrack)",
     "movie": "Nilakkatha Chalanangal",
@@ -19066,8 +13036,8 @@
   },
   {
     "id": "mal_1970_jbrubrl_1127",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 1970,
     "decade": "1970s",
     "composer": "J. Sasikumar",
@@ -19126,8 +13096,8 @@
   },
   {
     "id": "mal_1976_abrpbrr_1265",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 1976,
     "decade": "1970s",
     "composer": "Rahul Subrahmanian",
@@ -19196,96 +13166,6 @@
     ],
     "mood": "Melody",
     "popularity": 53,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_shreeramapattabhishe_658",
-    "title": "Shree Rama Pattabhishekam (Original Soundtrack)",
-    "movie": "Shree Rama Pattabhishekam",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Br Lakshmanan",
-    "singers": [
-      "Br Lakshmanan"
-    ],
-    "mood": "Melody",
-    "popularity": 52,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_susheela_108",
-    "title": "Susheela (Original Soundtrack)",
-    "movie": "Susheela",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 52,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1963_rebecca_761",
-    "title": "Rebecca (Original Soundtrack)",
-    "movie": "Rebecca",
-    "year": 1963,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 52,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_anarkali_068",
-    "title": "Anarkali (Original Soundtrack)",
-    "movie": "Anarkali",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 52,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_jail_930",
-    "title": "Jail (Original Soundtrack)",
-    "movie": "Jail",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 52,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_loveinkerala_941",
-    "title": "Love In Kerala (Original Soundtrack)",
-    "movie": "Love In Kerala",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "Baburaj",
-    "singers": [
-      "Baburaj"
-    ],
-    "mood": "Melody",
-    "popularity": 52,
     "language": "malayalam",
     "bannerUrl": null
   },
@@ -19396,8 +13276,8 @@
   },
   {
     "id": "mal_1977_mbrabry_1283",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 1977,
     "decade": "1970s",
     "composer": "Afzal Yusuf",
@@ -19455,96 +13335,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1956_koodappirappu_312",
-    "title": "Koodappirappu (Original Soundtrack)",
-    "movie": "Koodappirappu",
-    "year": 1956,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 51,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1958_schoolmaster_854",
-    "title": "School Master (Original Soundtrack)",
-    "movie": "School Master",
-    "year": 1958,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 51,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1962_nbrobrv_1093",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
-    "year": 1962,
-    "decade": "1970s",
-    "composer": "Berny–Ignatius",
-    "singers": [
-      "Berny–Ignatius"
-    ],
-    "mood": "Romantic",
-    "popularity": 51,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1965_abrubrg_1018",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
-    "year": 1965,
-    "decade": "1970s",
-    "composer": "Manikanth Kadri",
-    "singers": [
-      "Manikanth Kadri"
-    ],
-    "mood": "Melody",
-    "popularity": 51,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_kottayamkolacase_334",
-    "title": "Kottayam Kolacase (Original Soundtrack)",
-    "movie": "Kottayam Kolacase",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "B. A. Chidambaranath",
-    "singers": [
-      "B. A. Chidambaranath"
-    ],
-    "mood": "Romantic",
-    "popularity": 51,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1968_kaliyallakalyanam_841",
-    "title": "Kaliyalla Kalyanam (Original Soundtrack)",
-    "movie": "Kaliyalla Kalyanam",
-    "year": 1968,
-    "decade": "1970s",
-    "composer": "A. T. Ummer",
-    "singers": [
-      "A. T. Ummer"
-    ],
-    "mood": "Romantic",
-    "popularity": 51,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1971_karakanakadal_143",
     "title": "Karakanakadal (Original Soundtrack)",
     "movie": "Karakanakadal",
@@ -19576,8 +13366,8 @@
   },
   {
     "id": "mal_1972_dbrebrc_1259",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 1972,
     "decade": "1970s",
     "composer": "Shyam",
@@ -19651,8 +13441,8 @@
   },
   {
     "id": "mal_1975_fbrebrb_1184",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 1975,
     "decade": "1970s",
     "composer": "J. Sasikumar",
@@ -19695,24 +13485,9 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_1977_aadhyapaadam_1294",
-    "title": "Aadhya Paadam (Original Soundtrack)",
-    "movie": "Aadhya Paadam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 51,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_1978_abrubrg_1311",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 1978,
     "decade": "1970s",
     "composer": "M. R. Rajakrishnan",
@@ -19766,141 +13541,6 @@
     ],
     "mood": "Melody",
     "popularity": 51,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1951_rakthabandham_519",
-    "title": "Rakthabandham (Original Soundtrack)",
-    "movie": "Rakthabandham",
-    "year": 1951,
-    "decade": "1970s",
-    "composer": "S. M. Subbaiah Naidu",
-    "singers": [
-      "S. M. Subbaiah Naidu"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1952_alphonsa_529",
-    "title": "Alphonsa (Original Soundtrack)",
-    "movie": "Alphonsa",
-    "year": 1952,
-    "decade": "1970s",
-    "composer": "Thiruthuraipoondi Radhakrishnan Pappa",
-    "singers": [
-      "Thiruthuraipoondi Radhakrishnan Pappa"
-    ],
-    "mood": "Melody",
-    "popularity": 50,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1955_harishchandra_888",
-    "title": "Harishchandra (Original Soundtrack)",
-    "movie": "Harishchandra",
-    "year": 1955,
-    "decade": "1970s",
-    "composer": "Br Lakshmanan",
-    "singers": [
-      "Br Lakshmanan"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1964_kudumbini_469",
-    "title": "Kudumbini (Original Soundtrack)",
-    "movie": "Kudumbini",
-    "year": 1964,
-    "decade": "1970s",
-    "composer": "L.P.R. Varma",
-    "singers": [
-      "L.P.R. Varma"
-    ],
-    "mood": "Melody",
-    "popularity": 50,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1966_obrcbrt_1084",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
-    "year": 1966,
-    "decade": "1970s",
-    "composer": "Jerry Amaldev",
-    "singers": [
-      "Jerry Amaldev"
-    ],
-    "mood": "Melody",
-    "popularity": 50,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_sheelavathi_857",
-    "title": "Sheelavathi (Original Soundtrack)",
-    "movie": "Sheelavathi",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1967_karutharathrikal_1043",
-    "title": "Karutha Rathrikal (Original Soundtrack)",
-    "movie": "Karutha Rathrikal",
-    "year": 1967,
-    "decade": "1970s",
-    "composer": "M. R. Rajakrishnan",
-    "singers": [
-      "M. R. Rajakrishnan"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_kallichellamma_133",
-    "title": "Kallichellamma (Original Soundtrack)",
-    "movie": "Kallichellamma",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_1969_fbrebrb_1153",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
-    "year": 1969,
-    "decade": "1970s",
-    "composer": "Ravi",
-    "singers": [
-      "Ravi"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
     "language": "malayalam",
     "bannerUrl": null
   },

@@ -4590,21 +4590,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_2009_november_769",
-    "title": "November (Original Soundtrack)",
-    "movie": "November",
-    "year": 2009,
-    "decade": "2000s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_2001_praja_338",
     "title": "Praja (Original Soundtrack)",
     "movie": "Praja",
@@ -6420,21 +6405,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_2002_maanasa_633",
-    "title": "Maanasa (Original Soundtrack)",
-    "movie": "Maanasa",
-    "year": 2002,
-    "decade": "2000s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_2002_suvarnamohangal_654",
     "title": "Suvarna Mohangal (Original Soundtrack)",
     "movie": "Suvarna Mohangal",
@@ -7080,21 +7050,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_2002_aalolamkili_618",
-    "title": "Aalolam Kili (Original Soundtrack)",
-    "movie": "Aalolam Kili",
-    "year": 2002,
-    "decade": "2000s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_2002_mohaswapnam_639",
     "title": "Mohaswapnam (Original Soundtrack)",
     "movie": "Mohaswapnam",
@@ -7313,21 +7268,6 @@
     "composer": "Dhibu Ninan Thomas",
     "singers": [
       "Dhibu Ninan Thomas"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_2008_annanthambi_034",
-    "title": "Annan Thambi (Original Soundtrack)",
-    "movie": "Annan Thambi",
-    "year": 2008,
-    "decade": "2000s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
     ],
     "mood": "Mass / Folk",
     "popularity": 64,
@@ -7600,21 +7540,6 @@
       "Oduvil Unnikrishnan"
     ],
     "mood": "Melody",
-    "popularity": 63,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_2003_shingaribolona_534",
-    "title": "Shingari Bolona (Original Soundtrack)",
-    "movie": "Shingari Bolona",
-    "year": 2003,
-    "decade": "2000s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 63,
     "language": "malayalam",
     "bannerUrl": null
@@ -8145,21 +8070,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_2001_diaryofahousewife_163",
-    "title": "Diary of a Housewife (Original Soundtrack)",
-    "movie": "Diary of a Housewife",
-    "year": 2001,
-    "decade": "2000s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_2001_sravu_525",
     "title": "Sravu (Original Soundtrack)",
     "movie": "Sravu",
@@ -8440,21 +8350,6 @@
       "Vidyasagar"
     ],
     "mood": "Romantic",
-    "popularity": 62,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_2005_bhoomikkorucharamage_735",
-    "title": "Bhoomikkoru Charamageetham (Original Soundtrack)",
-    "movie": "Bhoomikkoru Charamageetham",
-    "year": 2005,
-    "decade": "2000s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
     "popularity": 62,
     "language": "malayalam",
     "bannerUrl": null
@@ -9015,21 +8910,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_2003_magicmagic3d_720",
-    "title": "Magic Magic 3D (Original Soundtrack)",
-    "movie": "Magic Magic 3D",
-    "year": 2003,
-    "decade": "2000s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_2004_vesham_033",
     "title": "Vesham (Original Soundtrack)",
     "movie": "Vesham",
@@ -9085,21 +8965,6 @@
       "Mohan Sithara"
     ],
     "mood": "Romantic",
-    "popularity": 61,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_2004_govindankuttythirakk_558",
-    "title": "Govindankutty Thirakkilanu (Original Soundtrack)",
-    "movie": "Govindankutty Thirakkilanu",
-    "year": 2004,
-    "decade": "2000s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
     "popularity": 61,
     "language": "malayalam",
     "bannerUrl": null
@@ -9780,21 +9645,6 @@
     "bannerUrl": null
   },
   {
-    "id": "mal_2004_cimahadevan5adi4inch_017",
-    "title": "C. I. Mahadevan 5 Adi 4 Inchu (Original Soundtrack)",
-    "movie": "C. I. Mahadevan 5 Adi 4 Inchu",
-    "year": 2004,
-    "decade": "2000s",
-    "composer": "Shaan Rahman",
-    "singers": [
-      "Shaan Rahman"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
     "id": "mal_2004_manjupolorupenkutti_087",
     "title": "Manjupoloru Penkutti (Original Soundtrack)",
     "movie": "Manjupoloru Penkutti",
@@ -9865,21 +9715,6 @@
       "M. Jayachandran"
     ],
     "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_2004_chayam_518",
-    "title": "Chayam (Original Soundtrack)",
-    "movie": "Chayam",
-    "year": 2004,
-    "decade": "2000s",
-    "composer": "Sushin Shyam",
-    "singers": [
-      "Sushin Shyam"
-    ],
-    "mood": "Melody",
     "popularity": 60,
     "language": "malayalam",
     "bannerUrl": null
@@ -11381,21 +11216,6 @@
     ],
     "mood": "Romantic",
     "popularity": 52,
-    "language": "malayalam",
-    "bannerUrl": null
-  },
-  {
-    "id": "mal_2001_swargavaathil_667",
-    "title": "Swargavaathil (Original Soundtrack)",
-    "movie": "Swargavaathil",
-    "year": 2001,
-    "decade": "2000s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 51,
     "language": "malayalam",
     "bannerUrl": null
   },

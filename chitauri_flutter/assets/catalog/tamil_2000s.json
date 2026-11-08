@@ -1,8 +1,8 @@
 [
   {
     "id": "tam_2003_fbrebrb_910",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2003,
     "decade": "2000s",
     "composer": "Vidyasagar",
@@ -16,8 +16,8 @@
   },
   {
     "id": "tam_2005_fbrebrb_1001",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2005,
     "decade": "2000s",
     "composer": "Shankar Mahadevan",
@@ -61,8 +61,8 @@
   },
   {
     "id": "tam_2000_mbrabry_883",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2000,
     "decade": "2000s",
     "composer": "Shankar–Ganesh",
@@ -241,8 +241,8 @@
   },
   {
     "id": "tam_2007_dbrebrc_1169",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2007,
     "decade": "2000s",
     "composer": "S. S. Kumaran",
@@ -330,24 +330,9 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_2000_magalirkkaga_610",
-    "title": "Magalirkkaga (Original Soundtrack)",
-    "movie": "Magalirkkaga",
-    "year": 2000,
-    "decade": "2000s",
-    "composer": "Harris Jayaraj",
-    "singers": [
-      "Harris Jayaraj"
-    ],
-    "mood": "Melody",
-    "popularity": 96,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_2001_jbrubrn_853",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2001,
     "decade": "2000s",
     "composer": "Ajith Kumar",
@@ -361,8 +346,8 @@
   },
   {
     "id": "tam_2002_mbrabrr_1052",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2002,
     "decade": "2000s",
     "composer": "Sean Roldan",
@@ -421,8 +406,8 @@
   },
   {
     "id": "tam_2004_mbrabry_970",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2004,
     "decade": "2000s",
     "composer": "Guru Kalyan",
@@ -451,8 +436,8 @@
   },
   {
     "id": "tam_2005_sbrebrp_1025",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2005,
     "decade": "2000s",
     "composer": "Raaghav",
@@ -526,8 +511,8 @@
   },
   {
     "id": "tam_2007_mbrabrr_1135",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2007,
     "decade": "2000s",
     "composer": "F. S. Faizal",
@@ -676,8 +661,8 @@
   },
   {
     "id": "tam_2002_jbrubrl_1063",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2002,
     "decade": "2000s",
     "composer": "Ajith Kumar",
@@ -1036,8 +1021,8 @@
   },
   {
     "id": "tam_2007_sbrebrp_1157",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2007,
     "decade": "2000s",
     "composer": "Kannan",
@@ -1155,24 +1140,9 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_2005_15_1010",
-    "title": "15 (Original Soundtrack)",
-    "movie": "15",
-    "year": 2005,
-    "decade": "2000s",
-    "composer": "Santhosh Narayanan",
-    "singers": [
-      "Santhosh Narayanan"
-    ],
-    "mood": "Melody",
-    "popularity": 93,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_2005_abrubrg_1022",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2005,
     "decade": "2000s",
     "composer": "Devi Sri Prasad",
@@ -1231,8 +1201,8 @@
   },
   {
     "id": "tam_2008_abrubrg_1204",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2008,
     "decade": "2000s",
     "composer": "J. V. Raghavulu",
@@ -1396,8 +1366,8 @@
   },
   {
     "id": "tam_2000_jbrubrl_890",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2000,
     "decade": "2000s",
     "composer": "Papanasam Sivan",
@@ -1531,8 +1501,8 @@
   },
   {
     "id": "tam_2002_fbrebrb_1048",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2002,
     "decade": "2000s",
     "composer": "R. Rathnam",
@@ -1725,21 +1695,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_2005_navarasa_154",
-    "title": "Navarasa (Original Soundtrack)",
-    "movie": "Navarasa",
-    "year": 2005,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_2005_thavamaithavamirundh_240",
     "title": "Thavamai Thavamirundhu (Original Soundtrack)",
     "movie": "Thavamai Thavamirundhu",
@@ -1763,21 +1718,6 @@
     "composer": "Devi Sri Prasad",
     "singers": [
       "Devi Sri Prasad"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_2005_29_1021",
-    "title": "29 (Original Soundtrack)",
-    "movie": "29",
-    "year": 2005,
-    "decade": "2000s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
     ],
     "mood": "Romantic",
     "popularity": 92,
@@ -1853,21 +1793,6 @@
     "composer": "Vijay Antony",
     "singers": [
       "Vijay Antony"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_2006_jbrubrn_1099",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
-    "year": 2006,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
     ],
     "mood": "Romantic",
     "popularity": 92,
@@ -2035,21 +1960,6 @@
       "Comagan"
     ],
     "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_2008_abrpbrr_1186",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
-    "year": 2008,
-    "decade": "2000s",
-    "composer": "Santhosh Narayanan",
-    "singers": [
-      "Santhosh Narayanan"
-    ],
-    "mood": "Melody",
     "popularity": 92,
     "language": "tamil",
     "bannerUrl": null
@@ -2250,21 +2160,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_2005_kadhalfm_465",
-    "title": "Kadhal FM (Original Soundtrack)",
-    "movie": "Kadhal FM",
-    "year": 2005,
-    "decade": "2000s",
-    "composer": "Anirudh Ravichander",
-    "singers": [
-      "Anirudh Ravichander"
-    ],
-    "mood": "Melody",
-    "popularity": 91,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_2005_mazhai_477",
     "title": "Mazhai (Original Soundtrack)",
     "movie": "Mazhai",
@@ -2386,8 +2281,8 @@
   },
   {
     "id": "tam_2009_abrubrg_1252",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2009,
     "decade": "2000s",
     "composer": "S. P. Rajkumar",
@@ -2461,8 +2356,8 @@
   },
   {
     "id": "tam_2001_dbrebrc_871",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2001,
     "decade": "2000s",
     "composer": "T. Chalapathi Rao",
@@ -2476,8 +2371,8 @@
   },
   {
     "id": "tam_2002_sbrebrp_1070",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2002,
     "decade": "2000s",
     "composer": "Srikanth Deva",
@@ -2536,8 +2431,8 @@
   },
   {
     "id": "tam_2004_nbrobrv_988",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2004,
     "decade": "2000s",
     "composer": "Koti",
@@ -2626,8 +2521,8 @@
   },
   {
     "id": "tam_2007_abrubrg_1153",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2007,
     "decade": "2000s",
     "composer": "Leon James",
@@ -2746,8 +2641,8 @@
   },
   {
     "id": "tam_2000_fbrebrb_875",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2000,
     "decade": "2000s",
     "composer": "A. R. Reihana",
@@ -2881,8 +2776,8 @@
   },
   {
     "id": "tam_2006_sbrebrp_1109",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2006,
     "decade": "2000s",
     "composer": "S. Balakrishnan",
@@ -2896,8 +2791,8 @@
   },
   {
     "id": "tam_2007_jbrubrn_1148",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2007,
     "decade": "2000s",
     "composer": "Hamsalekha",
@@ -2955,24 +2850,9 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_2009_fbrebrb_1226",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
-    "year": 2009,
-    "decade": "2000s",
-    "composer": "Anirudh Ravichander",
-    "singers": [
-      "Anirudh Ravichander"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_2000_jbrubrn_886",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2000,
     "decade": "2000s",
     "composer": "Bobo Shashi",
@@ -3001,8 +2881,8 @@
   },
   {
     "id": "tam_2001_mbrabrr_845",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2001,
     "decade": "2000s",
     "composer": "S. P. Rajkumar",
@@ -3076,8 +2956,8 @@
   },
   {
     "id": "tam_2004_mbrabrr_962",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2004,
     "decade": "2000s",
     "composer": "Babu Ganesh",
@@ -3211,8 +3091,8 @@
   },
   {
     "id": "tam_2001_abrpbrr_847",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2001,
     "decade": "2000s",
     "composer": "P. A. Arun Prasad",
@@ -3241,8 +3121,8 @@
   },
   {
     "id": "tam_2002_mbrabry_1055",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2002,
     "decade": "2000s",
     "composer": "C. Sathya",
@@ -3256,8 +3136,8 @@
   },
   {
     "id": "tam_2003_obrcbrt_938",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2003,
     "decade": "2000s",
     "composer": "Bharadwaj",
@@ -3391,8 +3271,8 @@
   },
   {
     "id": "tam_2007_abrpbrr_1138",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2007,
     "decade": "2000s",
     "composer": "Babu Ganesh",
@@ -3526,8 +3406,8 @@
   },
   {
     "id": "tam_2002_abrubrg_1066",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2002,
     "decade": "2000s",
     "composer": "S. P. Rajkumar",
@@ -3556,8 +3436,8 @@
   },
   {
     "id": "tam_2003_abrubrg_929",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2003,
     "decade": "2000s",
     "composer": "Aruldev",
@@ -3691,8 +3571,8 @@
   },
   {
     "id": "tam_2006_abrubrg_1106",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2006,
     "decade": "2000s",
     "composer": "Ashwath",
@@ -3781,8 +3661,8 @@
   },
   {
     "id": "tam_2009_sbrebrp_1259",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2009,
     "decade": "2000s",
     "composer": "G. N. R. Kumaravelan",
@@ -4156,8 +4036,8 @@
   },
   {
     "id": "tam_2003_dbrebrc_940",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2003,
     "decade": "2000s",
     "composer": "Bharani",
@@ -4681,8 +4561,8 @@
   },
   {
     "id": "tam_2001_jbrabrn_841",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2001,
     "decade": "2000s",
     "composer": "Ajith Kumar",
@@ -4906,8 +4786,8 @@
   },
   {
     "id": "tam_2000_sbrebrp_893",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2000,
     "decade": "2000s",
     "composer": "Joshua Sridhar",
@@ -5011,8 +4891,8 @@
   },
   {
     "id": "tam_2003_mbrabrr_914",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2003,
     "decade": "2000s",
     "composer": "Siddharth Vipin",
@@ -5206,8 +5086,8 @@
   },
   {
     "id": "tam_2001_sbrebrp_863",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2001,
     "decade": "2000s",
     "composer": "T. K. Ramamoorthy",
@@ -5266,8 +5146,8 @@
   },
   {
     "id": "tam_2003_jbrubrl_925",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2003,
     "decade": "2000s",
     "composer": "Gangai Amaran",
@@ -5476,8 +5356,8 @@
   },
   {
     "id": "tam_2002_obrcbrt_1073",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2002,
     "decade": "2000s",
     "composer": "Gopi Sundar",
@@ -5806,8 +5686,8 @@
   },
   {
     "id": "tam_2005_abrpbrr_1009",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2005,
     "decade": "2000s",
     "composer": "S. M. Subbaiah Naidu",
@@ -5835,21 +5715,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_2006_20_1112",
-    "title": "20 (Original Soundtrack)",
-    "movie": "20",
-    "year": 2006,
-    "decade": "2000s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 80,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_2008_pirivomsanthippom_753",
     "title": "Pirivom Santhippom (Original Soundtrack)",
     "movie": "Pirivom Santhippom",
@@ -5866,8 +5731,8 @@
   },
   {
     "id": "tam_2008_jbrabrn_1174",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2008,
     "decade": "2000s",
     "composer": "T. G. Lingappa",
@@ -5956,8 +5821,8 @@
   },
   {
     "id": "tam_2004_abrpbrr_965",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2004,
     "decade": "2000s",
     "composer": "Ghibran Vaibodha",
@@ -6076,8 +5941,8 @@
   },
   {
     "id": "tam_2009_jbrubrn_1240",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2009,
     "decade": "2000s",
     "composer": "Silambarasan",
@@ -6391,8 +6256,8 @@
   },
   {
     "id": "tam_2003_sbrebrp_932",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2003,
     "decade": "2000s",
     "composer": "Sundar C. Babu",
@@ -6541,8 +6406,8 @@
   },
   {
     "id": "tam_2009_obrcbrt_1262",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2009,
     "decade": "2000s",
     "composer": "Vidyasagar",
@@ -6551,21 +6416,6 @@
     ],
     "mood": "Melody",
     "popularity": 77,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_2000_jbrabrn_874",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
-    "year": 2000,
-    "decade": "2000s",
-    "composer": "Anirudh Ravichander",
-    "singers": [
-      "Anirudh Ravichander"
-    ],
-    "mood": "Melody",
-    "popularity": 76,
     "language": "tamil",
     "bannerUrl": null
   },
@@ -6676,8 +6526,8 @@
   },
   {
     "id": "tam_2007_obrcbrt_1163",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2007,
     "decade": "2000s",
     "composer": "Simon K. King",
@@ -6826,8 +6676,8 @@
   },
   {
     "id": "tam_2005_jbrubrn_1016",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2005,
     "decade": "2000s",
     "composer": "M. D. Parthasarathy",
@@ -7216,8 +7066,8 @@
   },
   {
     "id": "tam_2008_mbrabry_1192",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2008,
     "decade": "2000s",
     "composer": "M. D. Parthasarathy",
@@ -7456,8 +7306,8 @@
   },
   {
     "id": "tam_2006_abrpbrr_1093",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2006,
     "decade": "2000s",
     "composer": "Vivek–Mervin",
@@ -7561,8 +7411,8 @@
   },
   {
     "id": "tam_2002_dbrebrc_1076",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2002,
     "decade": "2000s",
     "composer": "Dhibu Ninan Thomas",
@@ -7860,21 +7710,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_2005_remo_728",
-    "title": "Remo (Original Soundtrack)",
-    "movie": "Remo",
-    "year": 2005,
-    "decade": "2000s",
-    "composer": "Anirudh Ravichander",
-    "singers": [
-      "Anirudh Ravichander"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_2005_raam_787",
     "title": "Raam (Original Soundtrack)",
     "movie": "Raam",
@@ -7951,8 +7786,8 @@
   },
   {
     "id": "tam_2006_dbrebrc_1115",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2006,
     "decade": "2000s",
     "composer": "Harish Kumar",
@@ -8071,8 +7906,8 @@
   },
   {
     "id": "tam_2000_abrubrg_892",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2000,
     "decade": "2000s",
     "composer": "M. B. Sreenivasan",
@@ -8356,8 +8191,8 @@
   },
   {
     "id": "tam_2004_abrubrg_979",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2004,
     "decade": "2000s",
     "composer": "Lalgudi Jayaraman",
@@ -8791,8 +8626,8 @@
   },
   {
     "id": "tam_2004_jbrabrn_953",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2004,
     "decade": "2000s",
     "composer": "G. Devarajan",
@@ -9106,8 +8941,8 @@
   },
   {
     "id": "tam_2001_obrcbrt_867",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2001,
     "decade": "2000s",
     "composer": "G. Ramanathan",
@@ -9391,8 +9226,8 @@
   },
   {
     "id": "tam_2004_jbrubrn_972",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2004,
     "decade": "2000s",
     "composer": "Hamsalekha",
@@ -9526,8 +9361,8 @@
   },
   {
     "id": "tam_2005_jbrubrl_1019",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2005,
     "decade": "2000s",
     "composer": "John Peter",
@@ -9541,8 +9376,8 @@
   },
   {
     "id": "tam_2005_dbrebrc_1035",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2005,
     "decade": "2000s",
     "composer": "Rajan–Nagendra",
@@ -9706,8 +9541,8 @@
   },
   {
     "id": "tam_2007_jbrabrn_1129",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2007,
     "decade": "2000s",
     "composer": "G. Devarajan",
@@ -9991,8 +9826,8 @@
   },
   {
     "id": "tam_2009_jbrubrl_1245",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2009,
     "decade": "2000s",
     "composer": "Joshua Sridhar",
@@ -10006,8 +9841,8 @@
   },
   {
     "id": "tam_2009_nbrobrv_1266",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2009,
     "decade": "2000s",
     "composer": "Siddharth Vipin",
@@ -10105,21 +9940,6 @@
       "Srikanth Deva"
     ],
     "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_2000_nbrobrv_899",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
-    "year": 2000,
-    "decade": "2000s",
-    "composer": "Thaman S",
-    "singers": [
-      "Thaman S"
-    ],
-    "mood": "Romantic",
     "popularity": 65,
     "language": "tamil",
     "bannerUrl": null
@@ -10500,21 +10320,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_2003_27_936",
-    "title": "27 (Original Soundtrack)",
-    "movie": "27",
-    "year": 2003,
-    "decade": "2000s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_2004_vishwathulasi_064",
     "title": "Vishwa Thulasi (Original Soundtrack)",
     "movie": "Vishwa Thulasi",
@@ -10636,8 +10441,8 @@
   },
   {
     "id": "tam_2004_fbrebrb_957",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2004,
     "decade": "2000s",
     "composer": "Dhina",
@@ -10816,8 +10621,8 @@
   },
   {
     "id": "tam_2005_obrcbrt_1030",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2005,
     "decade": "2000s",
     "composer": "A. R. Rahman",
@@ -11071,8 +10876,8 @@
   },
   {
     "id": "tam_2007_nbrobrv_1167",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2007,
     "decade": "2000s",
     "composer": "Siddhu Kumar",
@@ -11176,8 +10981,8 @@
   },
   {
     "id": "tam_2008_obrcbrt_1209",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2008,
     "decade": "2000s",
     "composer": "Yuvan Shankar Raja",
@@ -11326,8 +11131,8 @@
   },
   {
     "id": "tam_2009_dbrebrc_1272",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2009,
     "decade": "2000s",
     "composer": "Karthik Kumar",
@@ -11401,8 +11206,8 @@
   },
   {
     "id": "tam_2000_mbrabrr_879",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2000,
     "decade": "2000s",
     "composer": "C. Sathya",
@@ -11476,8 +11281,8 @@
   },
   {
     "id": "tam_2001_abrubrg_858",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2001,
     "decade": "2000s",
     "composer": "M. R. Rajakrishnan",
@@ -11491,8 +11296,8 @@
   },
   {
     "id": "tam_2001_nbrobrv_869",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2001,
     "decade": "2000s",
     "composer": "S. Hanumantha Rao",
@@ -11566,8 +11371,8 @@
   },
   {
     "id": "tam_2002_jbrabrn_1047",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2002,
     "decade": "2000s",
     "composer": "T. Chalapathi Rao",
@@ -11761,8 +11566,8 @@
   },
   {
     "id": "tam_2004_sbrebrp_984",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2004,
     "decade": "2000s",
     "composer": "M. M. Keeravani",
@@ -11806,8 +11611,8 @@
   },
   {
     "id": "tam_2005_mbrabrr_1005",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2005,
     "decade": "2000s",
     "composer": "Govind Vasantha",
@@ -11926,8 +11731,8 @@
   },
   {
     "id": "tam_2006_obrcbrt_1110",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2006,
     "decade": "2000s",
     "composer": "S. P. Balasubrahmanyam",
@@ -12016,8 +11821,8 @@
   },
   {
     "id": "tam_2007_jbrubrl_1151",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2007,
     "decade": "2000s",
     "composer": "Ilaiyaraaja",
@@ -12736,8 +12541,8 @@
   },
   {
     "id": "tam_2002_abrpbrr_1053",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2002,
     "decade": "2000s",
     "composer": "Sabesh–Murali",
@@ -12751,8 +12556,8 @@
   },
   {
     "id": "tam_2002_nbrobrv_1074",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2002,
     "decade": "2000s",
     "composer": "Bjorn Surrao",
@@ -12811,8 +12616,8 @@
   },
   {
     "id": "tam_2003_jbrabrn_906",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2003,
     "decade": "2000s",
     "composer": "Vedha",
@@ -13081,8 +12886,8 @@
   },
   {
     "id": "tam_2005_mbrabry_1011",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2005,
     "decade": "2000s",
     "composer": "Navin",
@@ -13096,8 +12901,8 @@
   },
   {
     "id": "tam_2005_nbrobrv_1032",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2005,
     "decade": "2000s",
     "composer": "Karthik Raja",
@@ -13186,8 +12991,8 @@
   },
   {
     "id": "tam_2006_mbrabry_1095",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2006,
     "decade": "2000s",
     "composer": "Yugendran",
@@ -13606,8 +13411,8 @@
   },
   {
     "id": "tam_2009_jbrabrn_1221",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2009,
     "decade": "2000s",
     "composer": "S. Hanumantha Rao",
@@ -14085,21 +13890,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_2005_sorryenakukalyanamay_211",
-    "title": "Sorry Enaku Kalyanamayidichu (Original Soundtrack)",
-    "movie": "Sorry Enaku Kalyanamayidichu",
-    "year": 2005,
-    "decade": "2000s",
-    "composer": "Thaman S",
-    "singers": [
-      "Thaman S"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_2005_karkakasadara_452",
     "title": "Karka Kasadara (Original Soundtrack)",
     "movie": "Karka Kasadara",
@@ -14131,8 +13921,8 @@
   },
   {
     "id": "tam_2005_jbrabrn_996",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2005,
     "decade": "2000s",
     "composer": "Raghava Lawrence",
@@ -14326,8 +14116,8 @@
   },
   {
     "id": "tam_2007_mbrabry_1143",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2007,
     "decade": "2000s",
     "composer": "Girishh Gopalakrishnan",
@@ -14476,8 +14266,8 @@
   },
   {
     "id": "tam_2008_mbrabrr_1180",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2008,
     "decade": "2000s",
     "composer": "Manoj–Gyan",
@@ -14806,8 +14596,8 @@
   },
   {
     "id": "tam_2001_jbrubrl_855",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2001,
     "decade": "2000s",
     "composer": "Rahul Raj",
@@ -14971,8 +14761,8 @@
   },
   {
     "id": "tam_2003_abrpbrr_916",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2003,
     "decade": "2000s",
     "composer": "S. P. Balasubrahmanyam",
@@ -15001,8 +14791,8 @@
   },
   {
     "id": "tam_2003_nbrobrv_939",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2003,
     "decade": "2000s",
     "composer": "Vedanth Bharadwaj",
@@ -15316,8 +15106,8 @@
   },
   {
     "id": "tam_2006_fbrebrb_1086",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2006,
     "decade": "2000s",
     "composer": "Vidyasagar",
@@ -15676,8 +15466,8 @@
   },
   {
     "id": "tam_2009_abrpbrr_1233",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2009,
     "decade": "2000s",
     "composer": "V. Selvaganesh",
@@ -15751,8 +15541,8 @@
   },
   {
     "id": "tam_2000_dbrebrc_903",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2000,
     "decade": "2000s",
     "composer": "L. Vaidyanathan",
@@ -15895,21 +15685,6 @@
       "Vidyasagar"
     ],
     "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_2002_15_1050",
-    "title": "15 (Original Soundtrack)",
-    "movie": "15",
-    "year": 2002,
-    "decade": "2000s",
-    "composer": "Anirudh Ravichander",
-    "singers": [
-      "Anirudh Ravichander"
-    ],
-    "mood": "Melody",
     "popularity": 60,
     "language": "tamil",
     "bannerUrl": null
@@ -16351,8 +16126,8 @@
   },
   {
     "id": "tam_2006_mbrabrr_1092",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2006,
     "decade": "2000s",
     "composer": "Viswanathan–Ramamoorthy",
@@ -16366,8 +16141,8 @@
   },
   {
     "id": "tam_2006_nbrobrv_1113",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2006,
     "decade": "2000s",
     "composer": "Honnappa Bhagavathar",
@@ -16465,21 +16240,6 @@
       "D. Imman"
     ],
     "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_2007_yaarukuyaaro_645",
-    "title": "Yaaruku Yaaro (Original Soundtrack)",
-    "movie": "Yaaruku Yaaro",
-    "year": 2007,
-    "decade": "2000s",
-    "composer": "Jakes Bejoy",
-    "singers": [
-      "Jakes Bejoy"
-    ],
-    "mood": "Melody",
     "popularity": 60,
     "language": "tamil",
     "bannerUrl": null
@@ -16621,8 +16381,8 @@
   },
   {
     "id": "tam_2008_fbrebrb_1176",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2008,
     "decade": "2000s",
     "composer": "Mahesh Mahadevan",
@@ -16636,8 +16396,8 @@
   },
   {
     "id": "tam_2008_jbrubrn_1197",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2008,
     "decade": "2000s",
     "composer": "K. S. Ravikumar",
@@ -16651,8 +16411,8 @@
   },
   {
     "id": "tam_2008_jbrubrl_1202",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2008,
     "decade": "2000s",
     "composer": "Ganesh Raghavendra",
@@ -16815,21 +16575,6 @@
     "bannerUrl": null
   },
   {
-    "id": "tam_2002_ramanaa_1075",
-    "title": "Ramanaa (Original Soundtrack)",
-    "movie": "Ramanaa",
-    "year": 2002,
-    "decade": "2000s",
-    "composer": "Thaman S",
-    "singers": [
-      "Thaman S"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
     "id": "tam_2005_28_1000",
     "title": "28 (Original Soundtrack)",
     "movie": "28",
@@ -16846,8 +16591,8 @@
   },
   {
     "id": "tam_2006_jbrubrl_1103",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2006,
     "decade": "2000s",
     "composer": "Vijay Anand",
@@ -16876,8 +16621,8 @@
   },
   {
     "id": "tam_2008_nbrobrv_1213",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2008,
     "decade": "2000s",
     "composer": "S. A. Rajkumar",
@@ -16951,8 +16696,8 @@
   },
   {
     "id": "tam_2000_abrpbrr_880",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2000,
     "decade": "2000s",
     "composer": "Kalaipuli G. Sekaran",
@@ -17146,8 +16891,8 @@
   },
   {
     "id": "tam_2009_mbrabrr_1231",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2009,
     "decade": "2000s",
     "composer": "Sarath Kumar",
@@ -17221,8 +16966,8 @@
   },
   {
     "id": "tam_2001_mbrabry_850",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2001,
     "decade": "2000s",
     "composer": "Ganesh Raghavendra",
@@ -17311,8 +17056,8 @@
   },
   {
     "id": "tam_2007_fbrebrb_1132",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2007,
     "decade": "2000s",
     "composer": "Santhosh Dhayanidhi",
@@ -17521,8 +17266,8 @@
   },
   {
     "id": "tam_2002_jbrubrn_1060",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2002,
     "decade": "2000s",
     "composer": "Ved Shankar",
@@ -17573,21 +17318,6 @@
     "composer": "Adithyan",
     "singers": [
       "Adithyan"
-    ],
-    "mood": "Romantic",
-    "popularity": 56,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_2003_jbrubrn_923",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
-    "year": 2003,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
     ],
     "mood": "Romantic",
     "popularity": 56,
@@ -17911,8 +17641,8 @@
   },
   {
     "id": "tam_2004_dbrebrc_989",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2004,
     "decade": "2000s",
     "composer": "Dharan Kumar",
@@ -18421,8 +18151,8 @@
   },
   {
     "id": "tam_2009_mbrabry_1238",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2009,
     "decade": "2000s",
     "composer": "Bobo Shashi",
@@ -18436,8 +18166,8 @@
   },
   {
     "id": "tam_2000_obrcbrt_898",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2000,
     "decade": "2000s",
     "composer": "Bjorn Surrao",
@@ -18511,8 +18241,8 @@
   },
   {
     "id": "tam_2003_mbrabry_919",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2003,
     "decade": "2000s",
     "composer": "Yugendran",
@@ -18571,8 +18301,8 @@
   },
   {
     "id": "tam_2004_jbrubrl_974",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2004,
     "decade": "2000s",
     "composer": "Hiphop Tamizha",
@@ -18601,8 +18331,8 @@
   },
   {
     "id": "tam_2006_jbrabrn_1084",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2006,
     "decade": "2000s",
     "composer": "Ajith Kumar",
@@ -18736,8 +18466,8 @@
   },
   {
     "id": "tam_2004_obrcbrt_985",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2004,
     "decade": "2000s",
     "composer": "Ken Karunas",
@@ -18841,8 +18571,8 @@
   },
   {
     "id": "tam_2008_sbrebrp_1205",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2008,
     "decade": "2000s",
     "composer": "N. R. Raghunanthan",
@@ -19036,8 +18766,8 @@
   },
   {
     "id": "tam_2008_dbrebrc_1216",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2008,
     "decade": "2000s",
     "composer": "A. V. Ramanan",
@@ -19058,21 +18788,6 @@
     "composer": "Ilaiyaraaja",
     "singers": [
       "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_2009_malaysiangods_564",
-    "title": "Malaysian Gods (Original Soundtrack)",
-    "movie": "Malaysian Gods",
-    "year": 2009,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
     ],
     "mood": "Romantic",
     "popularity": 50,

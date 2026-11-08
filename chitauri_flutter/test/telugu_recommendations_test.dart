@@ -25,12 +25,12 @@ void main() {
       expect(song.outputFileName, 'Jaanavule Nerajaanavule - Aditya 369');
     });
 
-    test('Fallback seed contains at least 30 iconic Telugu songs across all 6 decades', () {
-      const seed = TeluguCatalogService.fallbackSeedJson;
-      expect(seed.length, greaterThanOrEqualTo(30));
+    test('Catalog service configures all 6 decades and 5 regional languages', () {
+      const decades = TeluguCatalogService.decades;
+      expect(decades, containsAll(['1970s', '1980s', '1990s', '2000s', '2010s', '2020s']));
 
-      final decadesPresent = seed.map((e) => e['decade'] as String).toSet();
-      expect(decadesPresent, containsAll(['1970s', '1980s', '1990s', '2000s', '2010s', '2020s']));
+      const langs = TeluguCatalogService.regionalLanguages;
+      expect(langs, containsAll(['telugu', 'tamil', 'malayalam', 'kannada', 'hindi']));
     });
   });
 
@@ -59,9 +59,21 @@ void main() {
 
     test('Cold-start logic balances songs across decades without crashes', () {
       final profiler = TasteProfiler.instance;
-      final seedSongs = TeluguCatalogService.fallbackSeedJson
-          .map((e) => TeluguSong.fromJson(e))
-          .toList();
+      final seedSongs = List.generate(
+        30,
+        (i) => TeluguSong(
+          id: 'test_seed_$i',
+          title: 'Song $i',
+          movie: 'Film $i',
+          year: 1970 + (i * 2),
+          decade: '${1970 + (i ~/ 5) * 10}s',
+          composer: 'Composer ${i % 5}',
+          singers: ['Singer ${i % 3}'],
+          mood: 'Melody',
+          popularity: 60 + (i % 30),
+          language: 'telugu',
+        ),
+      );
 
       final ranked = profiler.rankSongs(seedSongs, excludeDownloaded: false);
       expect(ranked.isNotEmpty, isTrue);

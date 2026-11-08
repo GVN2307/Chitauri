@@ -330,21 +330,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2003_lovvailladovva_614",
-    "title": "Lovva Illa Dovva (Original Soundtrack)",
-    "movie": "Lovva Illa Dovva",
-    "year": 2003,
-    "decade": "2000s",
-    "composer": "Anirudh",
-    "singers": [
-      "Anirudh"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2004_apthamitra_082",
     "title": "Apthamitra (Original Soundtrack)",
     "movie": "Apthamitra",
@@ -353,21 +338,6 @@
     "composer": "Gurukiran",
     "singers": [
       "Gurukiran"
-    ],
-    "mood": "Melody",
-    "popularity": 96,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2004_hasina_261",
-    "title": "Hasina (Original Soundtrack)",
-    "movie": "Hasina",
-    "year": 2004,
-    "decade": "2000s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
     ],
     "mood": "Melody",
     "popularity": 96,
@@ -406,8 +376,8 @@
   },
   {
     "id": "kan_2005_fbrebrb_680",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2005,
     "decade": "2000s",
     "composer": "Mani Sharma",
@@ -571,8 +541,8 @@
   },
   {
     "id": "kan_2006_nbrobrv_890",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2006,
     "decade": "2000s",
     "composer": "Sridhar V. Sambhram",
@@ -736,8 +706,8 @@
   },
   {
     "id": "kan_2006_jbrabrn_853",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2006,
     "decade": "2000s",
     "composer": "Mano Murthy",
@@ -1216,8 +1186,8 @@
   },
   {
     "id": "kan_2004_abrpbrr_740",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2004,
     "decade": "2000s",
     "composer": "B. V. Karanth",
@@ -1636,8 +1606,8 @@
   },
   {
     "id": "kan_2004_dbrebrc_776",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2004,
     "decade": "2000s",
     "composer": "P. Kalinga Rao",
@@ -1651,8 +1621,8 @@
   },
   {
     "id": "kan_2006_obrcbrt_886",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2006,
     "decade": "2000s",
     "composer": "Mani Sharma",
@@ -2340,21 +2310,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2001_mussanje_110",
-    "title": "Mussanje (Original Soundtrack)",
-    "movie": "Mussanje",
-    "year": 2001,
-    "decade": "2000s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2001_ammanagamma_402",
     "title": "Amma Nagamma (Original Soundtrack)",
     "movie": "Amma Nagamma",
@@ -2476,8 +2431,8 @@
   },
   {
     "id": "kan_2006_abrpbrr_866",
-    "title": "A<br />P<br />R (Original Soundtrack)",
-    "movie": "A<br />P<br />R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2006,
     "decade": "2000s",
     "composer": "Charan Raj",
@@ -2731,8 +2686,8 @@
   },
   {
     "id": "kan_2004_nbrobrv_772",
-    "title": "N<br />O<br />V (Original Soundtrack)",
-    "movie": "N<br />O<br />V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2004,
     "decade": "2000s",
     "composer": "V. Nagendra Prasad",
@@ -2746,8 +2701,8 @@
   },
   {
     "id": "kan_2005_mbrabrr_683",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2005,
     "decade": "2000s",
     "composer": "Suchendra Prasad",
@@ -2906,21 +2861,6 @@
     ],
     "mood": "Melody",
     "popularity": 87,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2000_polibhava_515",
-    "title": "Poli Bhava (Original Soundtrack)",
-    "movie": "Poli Bhava",
-    "year": 2000,
-    "decade": "2000s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
     "language": "kannada",
     "bannerUrl": null
   },
@@ -3676,8 +3616,8 @@
   },
   {
     "id": "kan_2004_jbrubrl_757",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2004,
     "decade": "2000s",
     "composer": "S. Narayan",
@@ -3976,8 +3916,8 @@
   },
   {
     "id": "kan_2006_jbrubrl_878",
-    "title": "J<br />U<br />L (Original Soundtrack)",
-    "movie": "J<br />U<br />L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2006,
     "decade": "2000s",
     "composer": "Ravichandran",
@@ -4321,8 +4261,8 @@
   },
   {
     "id": "kan_2005_jbrubrl_701",
-    "title": "J<br/>U<br/>L (Original Soundtrack)",
-    "movie": "J<br/>U<br/>L",
+    "title": "J U L (Original Soundtrack)",
+    "movie": "J U L",
     "year": 2005,
     "decade": "2000s",
     "composer": "G. K. Venkatesh",
@@ -4358,21 +4298,6 @@
     "composer": "Satyam",
     "singers": [
       "Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 81,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2007_epreethionthara_907",
-    "title": "E Preethi Onthara (Original Soundtrack)",
-    "movie": "E Preethi Onthara",
-    "year": 2007,
-    "decade": "2000s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
     ],
     "mood": "Melody",
     "popularity": 81,
@@ -4620,21 +4545,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2003_pakkachukka_613",
-    "title": "Pakka Chukka (Original Soundtrack)",
-    "movie": "Pakka Chukka",
-    "year": 2003,
-    "decade": "2000s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Melody",
-    "popularity": 79,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2003_october_661",
     "title": "October (Original Soundtrack)",
     "movie": "October",
@@ -4651,8 +4561,8 @@
   },
   {
     "id": "kan_2004_sbrebrp_764",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2004,
     "decade": "2000s",
     "composer": "Devi Sri Prasad",
@@ -4750,21 +4660,6 @@
       "Pravin Godkhindi"
     ],
     "mood": "Romantic",
-    "popularity": 78,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2004_nalla_206",
-    "title": "Nalla (Original Soundtrack)",
-    "movie": "Nalla",
-    "year": 2004,
-    "decade": "2000s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Melody",
     "popularity": 78,
     "language": "kannada",
     "bannerUrl": null
@@ -5130,21 +5025,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2007_nijasukhi_389",
-    "title": "Nija Sukhi (Original Soundtrack)",
-    "movie": "Nija Sukhi",
-    "year": 2007,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2007_amruthavaani_475",
     "title": "Amrutha Vaani (Original Soundtrack)",
     "movie": "Amrutha Vaani",
@@ -5281,8 +5161,8 @@
   },
   {
     "id": "kan_2004_abrubrg_760",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2004,
     "decade": "2000s",
     "composer": "R. P. Patnaik",
@@ -5626,8 +5506,8 @@
   },
   {
     "id": "kan_2006_dbrebrc_892",
-    "title": "D<br />E<br />C (Original Soundtrack)",
-    "movie": "D<br />E<br />C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2006,
     "decade": "2000s",
     "composer": "Mahati Swara Sagar",
@@ -5806,8 +5686,8 @@
   },
   {
     "id": "kan_2004_mbrabry_745",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2004,
     "decade": "2000s",
     "composer": "Koti",
@@ -5978,21 +5858,6 @@
     "composer": "V. Manohar",
     "singers": [
       "V. Manohar"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2005_mrbakra_353",
-    "title": "Mr Bakra (Original Soundtrack)",
-    "movie": "Mr Bakra",
-    "year": 2005,
-    "decade": "2000s",
-    "composer": "Arjun Janya",
-    "singers": [
-      "Arjun Janya"
     ],
     "mood": "Melody",
     "popularity": 71,
@@ -6705,21 +6570,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2004_samudra_752",
-    "title": "Samudra (Original Soundtrack)",
-    "movie": "Samudra",
-    "year": 2004,
-    "decade": "2000s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Romantic",
-    "popularity": 67,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2005_yaake_357",
     "title": "Yaake (Original Soundtrack)",
     "movie": "Yaake",
@@ -7246,8 +7096,8 @@
   },
   {
     "id": "kan_2004_mbrabrr_732",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2004,
     "decade": "2000s",
     "composer": "Hamsalekha",
@@ -7261,8 +7111,8 @@
   },
   {
     "id": "kan_2004_jbrubrn_753",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2004,
     "decade": "2000s",
     "composer": "Emil Mohammed",
@@ -7336,8 +7186,8 @@
   },
   {
     "id": "kan_2005_jbrabrn_674",
-    "title": "J<br/>A<br/>N (Original Soundtrack)",
-    "movie": "J<br/>A<br/>N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2005,
     "decade": "2000s",
     "composer": "S. A. Rajkumar",
@@ -7360,21 +7210,6 @@
       "S. A. Rajkumar"
     ],
     "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2005_9th_711",
-    "title": "9th (Original Soundtrack)",
-    "movie": "9th",
-    "year": 2005,
-    "decade": "2000s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Melody",
     "popularity": 66,
     "language": "kannada",
     "bannerUrl": null
@@ -7441,8 +7276,8 @@
   },
   {
     "id": "kan_2006_fbrebrb_858",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2006,
     "decade": "2000s",
     "composer": "R. P. Patnaik",
@@ -7456,8 +7291,8 @@
   },
   {
     "id": "kan_2006_abrubrg_879",
-    "title": "A<br />U<br />G (Original Soundtrack)",
-    "movie": "A<br />U<br />G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2006,
     "decade": "2000s",
     "composer": "Shiva Rajkumar",
@@ -7525,21 +7360,6 @@
       "Jassie Gift"
     ],
     "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2007_preethiyahucchu_394",
-    "title": "Preethiya Hucchu (Original Soundtrack)",
-    "movie": "Preethiya Hucchu",
-    "year": 2007,
-    "decade": "2000s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Melody",
     "popularity": 66,
     "language": "kannada",
     "bannerUrl": null
@@ -7875,21 +7695,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2009_kallarasanthe_1005",
-    "title": "Kallara Santhe (Original Soundtrack)",
-    "movie": "Kallara Santhe",
-    "year": 2009,
-    "decade": "2000s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2000_ekangi_088",
     "title": "Ekangi (Original Soundtrack)",
     "movie": "Ekangi",
@@ -8190,21 +7995,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2003_hunter_654",
-    "title": "Hunter (Original Soundtrack)",
-    "movie": "Hunter",
-    "year": 2003,
-    "decade": "2000s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2003_vijayasimha_671",
     "title": "Vijaya Simha (Original Soundtrack)",
     "movie": "Vijaya Simha",
@@ -8371,8 +8161,8 @@
   },
   {
     "id": "kan_2005_jbrubrn_696",
-    "title": "J<br/>U<br/>N (Original Soundtrack)",
-    "movie": "J<br/>U<br/>N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2005,
     "decade": "2000s",
     "composer": "S. A. Rajkumar",
@@ -8386,8 +8176,8 @@
   },
   {
     "id": "kan_2005_obrcbrt_717",
-    "title": "O<br/>C<br/>T (Original Soundtrack)",
-    "movie": "O<br/>C<br/>T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2005,
     "decade": "2000s",
     "composer": "Chakri",
@@ -8506,8 +8296,8 @@
   },
   {
     "id": "kan_2006_mbrabrr_864",
-    "title": "M<br />A<br />R (Original Soundtrack)",
-    "movie": "M<br />A<br />R",
+    "title": "M A R (Original Soundtrack)",
+    "movie": "M A R",
     "year": 2006,
     "decade": "2000s",
     "composer": "Mani Sharma",
@@ -8805,21 +8595,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2009_shishira_274",
-    "title": "Shishira (Original Soundtrack)",
-    "movie": "Shishira",
-    "year": 2009,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2009_rambalaram_948",
     "title": "Ram Balaram (Original Soundtrack)",
     "movie": "Ram Balaram",
@@ -9015,21 +8790,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2001_kannadi_368",
-    "title": "Kannadi (Original Soundtrack)",
-    "movie": "Kannadi",
-    "year": 2001,
-    "decade": "2000s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
-    ],
-    "mood": "Romantic",
-    "popularity": 64,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2001_rustum2001_401",
     "title": "Rustum 2001 (Original Soundtrack)",
     "movie": "Rustum 2001",
@@ -9160,21 +8920,6 @@
       "Hamsalekha"
     ],
     "mood": "Romantic",
-    "popularity": 64,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2003_tadakhaidi_639",
-    "title": "Tada Khaidi (Original Soundtrack)",
-    "movie": "Tada Khaidi",
-    "year": 2003,
-    "decade": "2000s",
-    "composer": "Arjun Janya",
-    "singers": [
-      "Arjun Janya"
-    ],
-    "mood": "Melody",
     "popularity": 64,
     "language": "kannada",
     "bannerUrl": null
@@ -9518,21 +9263,6 @@
     "composer": "K. Chakravarthy",
     "singers": [
       "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 64,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2007_march_902",
-    "title": "March (Original Soundtrack)",
-    "movie": "March",
-    "year": 2007,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
     ],
     "mood": "Romantic",
     "popularity": 64,
@@ -10080,21 +9810,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2003_panchali_645",
-    "title": "Panchali (Original Soundtrack)",
-    "movie": "Panchali",
-    "year": 2003,
-    "decade": "2000s",
-    "composer": "Anirudh",
-    "singers": [
-      "Anirudh"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2003_gadibidibrothers_666",
     "title": "Gadibidi Brothers (Original Soundtrack)",
     "movie": "Gadibidi Brothers",
@@ -10133,21 +9848,6 @@
     "composer": "Chakri",
     "singers": [
       "Chakri"
-    ],
-    "mood": "Romantic",
-    "popularity": 63,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2004_bisibisi_322",
-    "title": "Bisi Bisi (Original Soundtrack)",
-    "movie": "Bisi Bisi",
-    "year": 2004,
-    "decade": "2000s",
-    "composer": "Mickey J. Meyer",
-    "singers": [
-      "Mickey J. Meyer"
     ],
     "mood": "Romantic",
     "popularity": 63,
@@ -10306,8 +10006,8 @@
   },
   {
     "id": "kan_2005_abrpbrr_687",
-    "title": "A<br/>P<br/>R (Original Soundtrack)",
-    "movie": "A<br/>P<br/>R",
+    "title": "A P R (Original Soundtrack)",
+    "movie": "A P R",
     "year": 2005,
     "decade": "2000s",
     "composer": "Satyam",
@@ -11101,8 +10801,8 @@
   },
   {
     "id": "kan_2005_nbrobrv_718",
-    "title": "N<br/>O<br/>V (Original Soundtrack)",
-    "movie": "N<br/>O<br/>V",
+    "title": "N O V (Original Soundtrack)",
+    "movie": "N O V",
     "year": 2005,
     "decade": "2000s",
     "composer": "Shiva Rajkumar",
@@ -11191,8 +10891,8 @@
   },
   {
     "id": "kan_2006_sbrebrp_882",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2006,
     "decade": "2000s",
     "composer": "K. R. Seetharama Sastry",
@@ -11505,21 +11205,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2000_minchu_510",
-    "title": "Minchu (Original Soundtrack)",
-    "movie": "Minchu",
-    "year": 2000,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2001_premakkesai_235",
     "title": "Premakke Sai (Original Soundtrack)",
     "movie": "Premakke Sai",
@@ -11776,8 +11461,8 @@
   },
   {
     "id": "kan_2004_jbrabrn_722",
-    "title": "J<br />A<br />N (Original Soundtrack)",
-    "movie": "J<br />A<br />N",
+    "title": "J A N (Original Soundtrack)",
+    "movie": "J A N",
     "year": 2004,
     "decade": "2000s",
     "composer": "Puneeth Rajkumar",
@@ -11800,21 +11485,6 @@
       "M. M. Keeravani"
     ],
     "mood": "Melody",
-    "popularity": 61,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2004_realrowdy_762",
-    "title": "Real Rowdy (Original Soundtrack)",
-    "movie": "Real Rowdy",
-    "year": 2004,
-    "decade": "2000s",
-    "composer": "G. V. Prakash Kumar",
-    "singers": [
-      "G. V. Prakash Kumar"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 61,
     "language": "kannada",
     "bannerUrl": null
@@ -12075,21 +11745,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2007_govindagopala_477",
-    "title": "Govinda Gopala (Original Soundtrack)",
-    "movie": "Govinda Gopala",
-    "year": 2007,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2007_masanadamakkalu_478",
     "title": "Masanada Makkalu (Original Soundtrack)",
     "movie": "Masanada Makkalu",
@@ -12175,21 +11830,6 @@
       "L. V. Gangadhara Sastry"
     ],
     "mood": "Melody",
-    "popularity": 61,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2008_mussanjemaathu_804",
-    "title": "Mussanje Maathu (Original Soundtrack)",
-    "movie": "Mussanje Maathu",
-    "year": 2008,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
-    ],
-    "mood": "Mass / Folk",
     "popularity": 61,
     "language": "kannada",
     "bannerUrl": null
@@ -12675,21 +12315,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2004_agodellaolledakke_412",
-    "title": "Agodella Olledakke (Original Soundtrack)",
-    "movie": "Agodella Olledakke",
-    "year": 2004,
-    "decade": "2000s",
-    "composer": "Arjun Janya",
-    "singers": [
-      "Arjun Janya"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2004_bidalaare_422",
     "title": "Bidalaare (Original Soundtrack)",
     "movie": "Bidalaare",
@@ -12706,8 +12331,8 @@
   },
   {
     "id": "kan_2004_fbrebrb_726",
-    "title": "F<br />E<br />B (Original Soundtrack)",
-    "movie": "F<br />E<br />B",
+    "title": "F E B (Original Soundtrack)",
+    "movie": "F E B",
     "year": 2004,
     "decade": "2000s",
     "composer": "Ghantasala",
@@ -12736,8 +12361,8 @@
   },
   {
     "id": "kan_2004_obrcbrt_768",
-    "title": "O<br />C<br />T (Original Soundtrack)",
-    "movie": "O<br />C<br />T",
+    "title": "O C T (Original Soundtrack)",
+    "movie": "O C T",
     "year": 2004,
     "decade": "2000s",
     "composer": "Charan Raj",
@@ -12796,8 +12421,8 @@
   },
   {
     "id": "kan_2005_mbrabry_692",
-    "title": "M<br/>A<br/>Y (Original Soundtrack)",
-    "movie": "M<br/>A<br/>Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2005,
     "decade": "2000s",
     "composer": "Chandan Shetty",
@@ -12886,8 +12511,8 @@
   },
   {
     "id": "kan_2006_jbrubrn_873",
-    "title": "J<br />U<br />N (Original Soundtrack)",
-    "movie": "J<br />U<br />N",
+    "title": "J U N (Original Soundtrack)",
+    "movie": "J U N",
     "year": 2006,
     "decade": "2000s",
     "composer": "M. Ranga Rao",
@@ -13336,8 +12961,8 @@
   },
   {
     "id": "kan_2005_abrubrg_703",
-    "title": "A<br/>U<br/>G (Original Soundtrack)",
-    "movie": "A<br/>U<br/>G",
+    "title": "A U G (Original Soundtrack)",
+    "movie": "A U G",
     "year": 2005,
     "decade": "2000s",
     "composer": "Vishnu Vijay",
@@ -13830,21 +13455,6 @@
     "bannerUrl": null
   },
   {
-    "id": "kan_2007_cheluvinachiththara_482",
-    "title": "Cheluvina Chiththara (Original Soundtrack)",
-    "movie": "Cheluvina Chiththara",
-    "year": 2007,
-    "decade": "2000s",
-    "composer": "Ravi Basrur",
-    "singers": [
-      "Ravi Basrur"
-    ],
-    "mood": "Melody",
-    "popularity": 57,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
     "id": "kan_2008_happynewyear0045pm_794",
     "title": "Happy New Year 00:45PM (Original Soundtrack)",
     "movie": "Happy New Year 00:45PM",
@@ -14266,8 +13876,8 @@
   },
   {
     "id": "kan_2005_sbrebrp_710",
-    "title": "S<br />E<br />P (Original Soundtrack)",
-    "movie": "S<br />E<br />P",
+    "title": "S E P (Original Soundtrack)",
+    "movie": "S E P",
     "year": 2005,
     "decade": "2000s",
     "composer": "S. P. Balasubrahmanyam",
@@ -14536,8 +14146,8 @@
   },
   {
     "id": "kan_2005_dbrebrc_721",
-    "title": "D<br/>E<br/>C (Original Soundtrack)",
-    "movie": "D<br/>E<br/>C",
+    "title": "D E C (Original Soundtrack)",
+    "movie": "D E C",
     "year": 2005,
     "decade": "2000s",
     "composer": "Prem Kumar",
@@ -14566,8 +14176,8 @@
   },
   {
     "id": "kan_2006_mbrabry_872",
-    "title": "M<br />A<br />Y (Original Soundtrack)",
-    "movie": "M<br />A<br />Y",
+    "title": "M A Y (Original Soundtrack)",
+    "movie": "M A Y",
     "year": 2006,
     "decade": "2000s",
     "composer": "Puneeth Rajkumar",
@@ -14828,21 +14438,6 @@
     "composer": "Vijaya Naarasimha",
     "singers": [
       "Vijaya Naarasimha"
-    ],
-    "mood": "Romantic",
-    "popularity": 52,
-    "language": "kannada",
-    "bannerUrl": null
-  },
-  {
-    "id": "kan_2009_ipcsection300_1000",
-    "title": "[[IPC Section 300]] (Original Soundtrack)",
-    "movie": "[[IPC Section 300]]",
-    "year": 2009,
-    "decade": "2000s",
-    "composer": "B. Ajaneesh Loknath",
-    "singers": [
-      "B. Ajaneesh Loknath"
     ],
     "mood": "Romantic",
     "popularity": 52,
