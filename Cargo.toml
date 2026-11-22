@@ -5,7 +5,7 @@ edition = "2021"
 description = "Pure Rust mobile YouTube mini-search, offline audio downloader with .nomedia isolation, and music player"
 
 [lib]
-crate-type = ["cdylib", "rlib"]
+crate-type = ["rlib"]
 
 [package.metadata.android]
 package = "com.chitauri.audio"

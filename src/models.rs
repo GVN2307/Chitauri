@@ -78,6 +78,7 @@ pub enum AppEvent {
     DownloadCompleted {
         track: Track,
     },
+    #[allow(dead_code)]
     DownloadFailed {
         video_id: String,
         error: String,

@@ -128,7 +128,15 @@ class ChitauriDesktopServer(SimpleHTTPRequestHandler):
         # Stream audio from MUSIC_DIR
         if path.startswith("/stream/"):
             rel_name = urllib.parse.unquote(path[len("/stream/"):])
-            file_path = MUSIC_DIR / rel_name
+            try:
+                file_path = (MUSIC_DIR / rel_name).resolve()
+                if not file_path.is_relative_to(MUSIC_DIR.resolve()):
+                    self.send_error(403, "Access denied: Path traversal detected")
+                    return
+            except Exception:
+                self.send_error(400, "Bad Request")
+                return
+
             if not file_path.exists() or not file_path.is_file():
                 self.send_error(404, "Audio file not found")
                 return
