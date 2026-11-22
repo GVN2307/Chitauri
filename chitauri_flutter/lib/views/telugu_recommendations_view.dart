@@ -221,7 +221,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
 
     // 6. Generate Spotlight Shelf for Rhythm-DNA (Popularity 50–78, high rarity)
     final candidatesForSpotlight = rawPool
-        .where((s) => s.popularity >= 50 && s.popularity <= 78 && s.bannerUrl != null && s.bannerUrl!.isNotEmpty)
+        .where((s) => s.popularity >= 50 && s.popularity <= 78)
         .toList();
     candidatesForSpotlight.shuffle(Random(_refreshCounter * 31 + DateTime.now().hour));
     _spotlightSongs = candidatesForSpotlight.take(12).toList();
@@ -488,6 +488,9 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                                 borderRadius: BorderRadius.circular(8),
                                 child: CachedBannerImage(
                                   imageUrl: song.bannerUrl,
+                                  movie: song.movie,
+                                  language: song.language,
+                                  videoId: song.id,
                                   width: 48,
                                   height: 48,
                                 ),
@@ -871,6 +874,9 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                     borderRadius: const BorderRadius.horizontal(left: Radius.circular(8)),
                     child: CachedBannerImage(
                       imageUrl: firstBanner,
+                      movie: mix.tracks.isNotEmpty ? mix.tracks.first.movie : null,
+                      language: mix.tracks.isNotEmpty ? mix.tracks.first.language : null,
+                      videoId: mix.tracks.isNotEmpty ? mix.tracks.first.id : null,
                       width: 54,
                       height: 54,
                       fit: BoxFit.cover,
@@ -951,6 +957,9 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                       children: [
                         CachedBannerImage(
                           imageUrl: song.bannerUrl,
+                          movie: song.movie,
+                          language: song.language,
+                          videoId: song.id,
                           width: 136,
                           height: 125,
                           fit: BoxFit.cover,
@@ -1158,6 +1167,9 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                   children: [
                     CachedBannerImage(
                       imageUrl: song.bannerUrl,
+                      movie: song.movie,
+                      language: song.language,
+                      videoId: song.id,
                       width: double.infinity,
                       height: double.infinity,
                     ),
@@ -1244,6 +1256,9 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
           borderRadius: BorderRadius.circular(8),
           child: CachedBannerImage(
             imageUrl: song.bannerUrl,
+            movie: song.movie,
+            language: song.language,
+            videoId: song.id,
             width: 48,
             height: 48,
           ),

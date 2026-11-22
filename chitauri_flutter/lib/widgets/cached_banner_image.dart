@@ -3,11 +3,15 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
+import '../services/film_banner_resolver.dart';
 import '../theme/pulse_theme.dart';
 import 'shimmer_placeholder.dart';
 
 class CachedBannerImage extends StatefulWidget {
   final String? imageUrl;
+  final String? movie;
+  final String? language;
+  final String? videoId;
   final double width;
   final double height;
   final BorderRadius? borderRadius;
@@ -17,6 +21,9 @@ class CachedBannerImage extends StatefulWidget {
   const CachedBannerImage({
     super.key,
     required this.imageUrl,
+    this.movie,
+    this.language,
+    this.videoId,
     required this.width,
     required this.height,
     this.borderRadius,
@@ -44,7 +51,7 @@ class _CachedBannerImageState extends State<CachedBannerImage> {
   @override
   void didUpdateWidget(covariant CachedBannerImage oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (oldWidget.imageUrl != widget.imageUrl) {
+    if (oldWidget.imageUrl != widget.imageUrl || oldWidget.movie != widget.movie) {
       _loadImage();
     }
   }
@@ -54,7 +61,19 @@ class _CachedBannerImageState extends State<CachedBannerImage> {
   }
 
   Future<void> _loadImage() async {
-    final url = widget.imageUrl;
+    var url = widget.imageUrl;
+
+    // If banner URL is missing, resolve on-demand from Wikipedia + iTunes + YouTube
+    if ((url == null || url.isEmpty) && widget.movie != null && widget.movie!.isNotEmpty) {
+      try {
+        url = await FilmBannerResolver.instance.resolveBanner(
+          movie: widget.movie!,
+          language: widget.language ?? 'telugu',
+          fallbackVideoId: widget.videoId,
+        );
+      } catch (_) {}
+    }
+
     if (url == null || url.isEmpty) {
       if (mounted) {
         setState(() {
