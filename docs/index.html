@@ -1,593 +1,558 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="dark" lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chitauri Audio Suite — Download for Android & Windows</title>
-  <meta name="description" content="Client-side, zero-backend offline music player and audio suite for Android and Windows with Rhythm-DNA discovery, turntable UI, and .nomedia vault isolation." />
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Chitauri Audio Suite — Offline Audio for Android &amp; Windows</title>
+  <meta name="description" content="Client-side audio extraction, .nomedia vault isolation, and turntable playback for Android and Windows." />
   <link rel="icon" type="image/png" href="logo.png" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface": "#09090B",
+            "surface-container-lowest": "#070709",
+            "surface-container-low": "#111114",
+            "surface-container": "#16161A",
+            "surface-container-high": "#1F1F24",
+            "surface-container-highest": "#28282F",
+            "primary": "#6BFB9A",
+            "primary-container": "#4ADE80",
+            "on-primary": "#003919",
+            "on-surface": "#FAFAFA",
+            "on-surface-variant": "#A1A1AA",
+            "secondary": "#D4D4D8",
+            "outline": "#71717A",
+            "outline-variant": "#222227"
+          },
+          fontFamily: {
+            sans: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
+            mono: ["JetBrains Mono", "ui-monospace", "monospace"]
+          }
+        }
+      }
+    };
+  </script>
   <style>
-    :root {
-      --bg: #0B0B0E;
-      --surface: #16161A;
-      --surface-high: #1F1F24;
-      --surface-bright: #28282F;
-      --mint: #4ADE80;
-      --mint-bright: #6BFB9A;
-      --mint-dim: rgba(74, 222, 128, 0.12);
-      --text: #FFFFFF;
-      --muted: #A1A1AA;
-      --zinc: #71717A;
-      --border: rgba(255, 255, 255, 0.1);
-      --radius: 16px;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: radial-gradient(circle at 50% -10%, rgba(74, 222, 128, 0.14), transparent 45%), var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    .container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Header */
-    header {
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(12px);
-      background: rgba(11, 11, 14, 0.8);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 68px;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-weight: 700;
-      font-size: 1.15rem;
-      letter-spacing: -0.02em;
-    }
-
-    .brand img {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      object-fit: cover;
-      border: 1px solid var(--border);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .nav-links a:hover { color: var(--mint); }
-
-    /* Hero */
-    .hero {
-      padding: 64px 0 40px;
-      text-align: center;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: var(--mint-dim);
-      border: 1px solid rgba(74, 222, 128, 0.3);
-      color: var(--mint);
-      font-size: 0.84rem;
-      font-weight: 600;
-      margin-bottom: 22px;
-    }
-
-    .badge-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--mint);
-      box-shadow: 0 0 10px var(--mint);
-    }
-
-    h1 {
-      font-size: clamp(2.1rem, 5vw, 3.5rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.12;
-      margin-bottom: 18px;
-    }
-
-    h1 span {
-      background: linear-gradient(135deg, #FFFFFF 20%, var(--mint) 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .subtitle {
-      max-width: 680px;
-      margin: 0 auto 32px;
-      color: var(--muted);
-      font-size: 1.06rem;
-    }
-
-    /* Download Grid */
-    .download-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-      margin-bottom: 24px;
-      text-align: left;
-    }
-
-    .dl-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 18px;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-
-    .dl-card:hover {
-      border-color: rgba(74, 222, 128, 0.45);
-      transform: translateY(-2px);
-    }
-
-    .dl-card.featured {
-      background: linear-gradient(180deg, rgba(74, 222, 128, 0.08), var(--surface) 60%);
-      border-color: rgba(74, 222, 128, 0.35);
-    }
-
-    .platform-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--mint);
-      margin-bottom: 6px;
-    }
-
-    .dl-card h2 {
-      font-size: 1.4rem;
-      margin-bottom: 6px;
-    }
-
-    .dl-meta {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 13px 20px;
-      border-radius: 12px;
-      font-weight: 700;
-      font-size: 0.96rem;
-      cursor: pointer;
-      border: none;
-      transition: transform 0.15s, background 0.15s, box-shadow 0.15s;
-      width: 100%;
-    }
-
-    .btn-primary {
-      background: var(--mint);
-      color: #000000;
-      box-shadow: 0 8px 24px rgba(74, 222, 128, 0.22);
-    }
-
-    .btn-primary:hover {
-      background: var(--mint-bright);
-      transform: translateY(-1px);
-    }
-
-    .btn-secondary {
-      background: var(--surface-high);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    .btn-secondary:hover {
-      background: var(--surface-bright);
-      border-color: rgba(255, 255, 255, 0.22);
-    }
-
-    .arch-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 4px;
-    }
-
-    .arch-pill {
-      font-size: 0.78rem;
-      padding: 5px 10px;
-      border-radius: 8px;
-      background: var(--surface-high);
-      border: 1px solid var(--border);
-      color: var(--muted);
-    }
-
-    .arch-pill:hover {
-      color: var(--mint);
-      border-color: rgba(74, 222, 128, 0.4);
-    }
-
-    /* Release bar & Obtainium */
-    .info-banner {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px 24px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 56px;
-    }
-
-    .info-banner-text h3 {
-      font-size: 1.02rem;
-      margin-bottom: 4px;
-    }
-
-    .info-banner-text p {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .info-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .info-actions .btn {
-      width: auto;
-      padding: 10px 16px;
-      font-size: 0.88rem;
-    }
-
-    /* Section headings */
-    section {
-      padding: 36px 0;
-    }
-
-    .section-title {
-      font-size: 1.65rem;
-      font-weight: 750;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-    }
-
-    .section-sub {
-      color: var(--muted);
-      margin-bottom: 28px;
-      font-size: 0.96rem;
-    }
-
-    /* Feature Cards */
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-    }
-
-    .feature-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-
-    .feature-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: var(--mint-dim);
-      color: var(--mint);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.15rem;
-      margin-bottom: 14px;
-    }
-
-    .feature-card h3 {
-      font-size: 1.05rem;
-      margin-bottom: 6px;
-    }
-
-    .feature-card p {
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-
-    /* Screenshots */
-    .shots-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-    }
-
-    .shots-desktop {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 16px;
-      margin-bottom: 20px;
-    }
-
-    .shot-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-
-    .shot-card img {
-      width: 100%;
-      display: block;
-      object-fit: cover;
-      background: #070709;
-    }
-
-    .shot-caption {
-      padding: 12px 14px;
-      font-size: 0.85rem;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-    }
-
-    /* Release notes */
-    .release-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px 24px;
-    }
-
-    .release-header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    .release-notes {
-      color: var(--muted);
-      font-size: 0.9rem;
-      white-space: pre-wrap;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      background: var(--surface-high);
-      padding: 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      max-height: 240px;
-      overflow-y: auto;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0 40px;
-      margin-top: 36px;
-      color: var(--zinc);
-      font-size: 0.88rem;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    footer a:hover { color: var(--mint); }
-
-    @media (max-width: 640px) {
-      .nav-links { display: none; }
-      .hero { padding-top: 40px; }
-    }
+    html, body { margin: 0; padding: 0; scroll-behavior: smooth; }
+    body { overscroll-behavior: none; background: #09090B; color: #FAFAFA; }
   </style>
 </head>
-<body>
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand">
-        <img src="logo.png" alt="Chitauri Audio Suite logo" />
-        <span>Chitauri Audio Suite</span>
+<body class="bg-surface text-on-surface font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- Top Navigation -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+    <div class="h-14 max-w-[960px] mx-auto px-4 md:px-8 flex items-center justify-between">
+      <a class="flex items-center gap-2.5 focus:outline-none" href="#">
+        <img src="logo.png" alt="Chitauri logo" class="w-7 h-7 rounded border border-outline-variant object-cover" />
+        <span class="text-[17px] tracking-tight font-semibold text-on-surface">Chitauri</span>
       </a>
-      <nav class="nav-links">
-        <a href="#downloads">Download</a>
-        <a href="#features">Features</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#release-info">Release Notes</a>
-        <a href="https://github.com/GVN2307/Chitauri" target="_blank" rel="noopener">GitHub</a>
+      <nav class="flex items-center gap-6 font-mono text-[12px]">
+        <a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#release-assets">Download</a>
+        <a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#screenshots">Preview</a>
+        <a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#changelog">Changelog</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors" href="https://github.com/GVN2307/Chitauri" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero" id="downloads">
-      <div class="badge">
-        <span class="badge-dot"></span>
-        <span id="version-badge">Latest Release · Open Source (GPL-3.0)</span>
-      </div>
-      <h1>Pure Offline Audio.<br /><span>Zero Backends. Instant Updates.</span></h1>
-      <p class="subtitle">
-        Search, extract, and play high-fidelity audio directly on your Android phone or Windows PC—complete with a turntable studio, Rhythm-DNA recommendations, and <code>.nomedia</code> vault isolation.
-      </p>
+  <main class="w-full flex-1 pt-14 bg-surface">
+    <div class="max-w-[960px] mx-auto px-4 md:px-8 py-10 md:py-12 flex flex-col w-full">
 
-      <div class="download-grid">
-        <!-- Android Card -->
-        <div class="dl-card featured">
-          <div>
-            <div class="platform-label">Android 7.0+ (APK)</div>
-            <h2>Chitauri for Android</h2>
-            <p class="dl-meta" id="apk-meta">Recommended build (arm64-v8a) · Direct install without Google Play</p>
-          </div>
-          <div>
-            <a id="apk-download-btn" class="btn btn-primary" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio.apk">
-              Download Android APK
-            </a>
-            <div class="arch-links">
-              <a class="arch-pill" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio-arm64-v8a.apk">arm64-v8a (Modern Phones)</a>
-              <a class="arch-pill" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio-armeabi-v7a.apk">armeabi-v7a (32-bit)</a>
-              <a class="arch-pill" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio-x86_64.apk">x86_64</a>
-            </div>
-          </div>
+      <!-- 1. Focused Hero -->
+      <section class="flex flex-col items-start pt-4 pb-10">
+        <div class="inline-flex items-center gap-2 px-2.5 py-1 bg-surface-container-low border border-outline-variant rounded mb-6">
+          <span class="w-1.5 h-1.5 bg-primary inline-block"></span>
+          <span id="version-pill" class="font-mono text-[11px] text-secondary">v1.0.0 &middot; Android &amp; Windows &middot; GPL-3.0</span>
         </div>
 
-        <!-- Windows Card -->
-        <div class="dl-card">
-          <div>
-            <div class="platform-label">Windows 10 / 11 (64-bit)</div>
-            <h2>Chitauri Desktop Suite</h2>
-            <p class="dl-meta" id="exe-meta">Standalone executable (<code>chitauri.exe</code>) · No Python setup required</p>
-          </div>
-          <div>
-            <a id="exe-download-btn" class="btn btn-secondary" href="https://github.com/GVN2307/Chitauri/releases/latest/download/chitauri.exe">
-              Download Windows EXE
-            </a>
-            <div class="arch-links">
-              <a class="arch-pill" href="https://github.com/GVN2307/Chitauri/releases" target="_blank" rel="noopener">All Releases &amp; Checksums</a>
-              <a class="arch-pill" href="https://github.com/GVN2307/Chitauri#installation" target="_blank" rel="noopener">Source &amp; Rust Core</a>
-            </div>
-          </div>
-        </div>
-      </div>
+        <h1 class="text-[30px] md:text-[38px] leading-[1.15] text-on-surface font-semibold tracking-tight max-w-2xl">
+          Offline audio, without the cloud.
+        </h1>
 
-      <!-- Obtainium Auto-Update Banner -->
-      <div class="info-banner">
-        <div class="info-banner-text">
-          <h3>Want automatic app updates on Android without Play Store?</h3>
-          <p>Use <a href="https://obtainium.imranr.dev/" target="_blank" rel="noopener" style="color: var(--mint); text-decoration: underline;">Obtainium</a> and add this GitHub repository URL. Every time a new release drops, Obtainium notifies and updates Chitauri in one tap.</p>
-        </div>
-        <div class="info-actions">
-          <a class="btn btn-secondary" href="obtainium://add/https://github.com/GVN2307/Chitauri">Open in Obtainium</a>
-          <button class="btn btn-secondary" id="copy-repo-btn" type="button">Copy Repo URL</button>
-        </div>
-      </div>
-    </section>
+        <p class="text-[15px] leading-[1.6] text-on-surface-variant max-w-xl mt-3 mb-7">
+          Client-side stream extraction, <code class="font-mono text-[12px] text-secondary bg-surface-container-high px-1.5 py-0.5 rounded">.nomedia</code> vault isolation, and turntable playback for Android and Windows.
+        </p>
 
-    <section id="features">
-      <h2 class="section-title">Built for Privacy &amp; Audio Fidelity</h2>
-      <p class="section-sub">No accounts, no telemetry, no intermediate servers—everything runs locally on your device.</p>
+        <div class="flex flex-wrap items-center gap-3 w-full sm:w-auto">
+          <a id="hero-apk-btn"
+             href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio.apk"
+             class="h-[42px] px-5 bg-primary-container hover:bg-primary active:translate-y-px text-black text-[13px] font-semibold flex items-center justify-center gap-2 rounded transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 12a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V11.5a.5.5 0 0 0 .5.5z" transform="rotate(180 8 8)" />
+            </svg>
+            <span>Download Android APK <span id="hero-apk-size" class="font-mono text-[11px] opacity-80 font-normal">(65.3 MB)</span></span>
+          </a>
 
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">&#9835;</div>
-          <h3>Client-Side Extraction</h3>
-          <p>Resolves and downloads high-bitrate audio streams directly on your device with concurrent fragments and hardware metadata tagging.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">&#128274;</div>
-          <h3>.nomedia Vault Isolation</h3>
-          <p>Stores tracks cleanly in <code>Music/ChitauriMusic/</code> with a <code>.nomedia</code> sentinel so gallery and system media scanners stay clutter-free.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">&#127911;</div>
-          <h3>Turntable Studio</h3>
-          <p>Animated 33 RPM vinyl deck, mechanical tonearm, dual-queue lossless shuffle, 3-state repeat, and real-time spectrum visualizer.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">&#129504;</div>
-          <h3>Rhythm-DNA Discovery</h3>
-          <p>On-device KNN &amp; Random Forest mood recommendations across multi-regional catalogs without cloud tracking.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="screenshots">
-      <h2 class="section-title">Inside Chitauri</h2>
-      <p class="section-sub">Desktop widescreen suite and Android Material 3 mobile experience.</p>
-
-      <div class="shots-desktop">
-        <div class="shot-card">
-          <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_desktop_player.png" alt="Desktop Vinyl Turntable Player" loading="lazy" />
-          <div class="shot-caption">Windows Desktop — Vinyl Turntable &amp; 36-Band Spectrum Visualizer</div>
-        </div>
-        <div class="shot-card">
-          <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_desktop_search.png" alt="Desktop Search Grid" loading="lazy" />
-          <div class="shot-caption">Windows Desktop — Responsive Explore &amp; Instant Download Feed</div>
-        </div>
-      </div>
-
-      <div class="shots-grid">
-        <div class="shot-card">
-          <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_1_search.png" alt="Android Explore Feed" loading="lazy" />
-          <div class="shot-caption">Android — Explore Feed</div>
-        </div>
-        <div class="shot-card">
-          <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_2_library.png" alt="Android Offline Library" loading="lazy" />
-          <div class="shot-caption">Android — Offline MP3 Library</div>
-        </div>
-        <div class="shot-card">
-          <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_3_player.png" alt="Android Turntable Player" loading="lazy" />
-          <div class="shot-caption">Android — Turntable Player</div>
-        </div>
-        <div class="shot-card">
-          <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_4_profile.png" alt="Android Storage Vault" loading="lazy" />
-          <div class="shot-caption">Android — Vault &amp; Stats</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="release-info">
-      <div class="release-box">
-        <div class="release-header">
-          <div>
-            <h2 class="section-title" style="margin-bottom: 2px;">Latest Release Details</h2>
-            <p class="dl-meta" id="release-status">Fetching latest release from GitHub...</p>
-          </div>
-          <a class="btn btn-secondary" style="width: auto; padding: 9px 16px; font-size: 0.88rem;" href="https://github.com/GVN2307/Chitauri/releases" target="_blank" rel="noopener">
-            View All Releases
+          <a id="hero-exe-btn"
+             href="https://github.com/GVN2307/Chitauri/releases/latest/download/chitauri.exe"
+             class="h-[42px] px-5 bg-surface-container hover:bg-surface-container-high border border-outline-variant text-on-surface text-[13px] font-medium flex items-center justify-center gap-2 rounded transition-colors">
+            <svg class="w-3.5 h-3.5 text-on-surface-variant" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M0 2.5A.5.5 0 0 1 .5 2h6.25a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5H.5a.5.5 0 0 1-.5-.5v-5zm8 0a.5.5 0 0 1 .5-.5h6.25a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5H8.5a.5.5 0 0 1-.5-.5v-5zM0 9.5a.5.5 0 0 1 .5-.5h6.25a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5H.5a.5.5 0 0 1-.5-.5v-5zm8 0a.5.5 0 0 1 .5-.5h6.25a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5H8.5a.5.5 0 0 1-.5-.5v-5z" />
+            </svg>
+            <span>Download Windows EXE <span id="hero-exe-size" class="font-mono text-[11px] text-on-surface-variant font-normal">(18.9 MB)</span></span>
           </a>
         </div>
-        <pre class="release-notes" id="release-notes">Loading release changelog...</pre>
-      </div>
-    </section>
 
-    <footer>
-      <span>Chitauri Audio Suite · Licensed under GPL-3.0</span>
-      <span>
-        <a href="https://github.com/GVN2307/Chitauri" target="_blank" rel="noopener">Repository</a> ·
-        <a href="https://github.com/GVN2307/Chitauri/releases" target="_blank" rel="noopener">Releases</a> ·
-        <a href="https://github.com/GVN2307/Chitauri/issues" target="_blank" rel="noopener">Report Issue</a>
-      </span>
-    </footer>
+        <div class="mt-4 font-mono text-[11px] text-on-surface-variant flex flex-wrap items-center gap-x-2 gap-y-1">
+          <span class="text-secondary">Android ABIs:</span>
+          <a class="hover:text-primary" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio-arm64-v8a.apk">arm64-v8a</a>
+          <span class="text-outline">&middot;</span>
+          <a class="hover:text-primary" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio-armeabi-v7a.apk">armeabi-v7a</a>
+          <span class="text-outline">&middot;</span>
+          <a class="hover:text-primary" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio-x86_64.apk">x86_64</a>
+          <span class="text-outline-variant mx-1">|</span>
+          <span>Auto-updates via <a href="#obtainium" class="text-secondary underline underline-offset-2 decoration-outline-variant hover:text-primary">Obtainium</a></span>
+        </div>
+      </section>
+
+      <!-- 2. Clean Hardware & Architecture Rack -->
+      <section class="w-full flex flex-col mb-12">
+        <div class="w-full bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col">
+          <!-- Window Bar -->
+          <div class="h-9 px-4 bg-surface-container-low border-b border-outline-variant flex items-center justify-between select-none">
+            <div class="flex items-center gap-1.5">
+              <div class="w-2.5 h-2.5 bg-surface-container-highest border border-outline-variant"></div>
+              <div class="w-2.5 h-2.5 bg-surface-container-highest border border-outline-variant"></div>
+              <div class="w-2.5 h-2.5 bg-surface-container-highest border border-outline-variant"></div>
+              <span class="ml-2 font-mono text-[11px] text-on-surface-variant tracking-wider uppercase">CHITAURI DECK // CLIENT-SIDE ENGINE</span>
+            </div>
+            <div class="hidden sm:flex items-center gap-3 font-mono text-[10px] text-outline">
+              <span>AUDIO: 320 KBPS MP3 / AAC</span>
+              <span class="text-outline-variant">|</span>
+              <span class="text-primary font-medium">ZERO BACKEND</span>
+            </div>
+          </div>
+
+          <!-- Main Grid -->
+          <div class="p-4 md:p-5 grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch bg-surface-container-lowest">
+            <!-- Left: Turntable & 36-Band Spectrum -->
+            <div class="lg:col-span-7 flex flex-col justify-between bg-surface-container-low border border-outline-variant p-4">
+              <div class="flex items-start justify-between pb-3 border-b border-outline-variant">
+                <div>
+                  <span class="font-mono text-[10px] uppercase text-primary tracking-widest block">TURNTABLE STUDIO</span>
+                  <h2 class="text-[14px] text-on-surface font-semibold mt-0.5">Direct Stream &amp; Offline Vault Playback</h2>
+                  <span class="font-mono text-[11px] text-on-surface-variant">Dual-queue lossless shuffle &middot; 3-state repeat</span>
+                </div>
+                <div class="text-right shrink-0">
+                  <span class="font-mono text-[11px] text-primary border border-primary/30 px-1.5 py-0.5 bg-primary/5 uppercase font-medium">33.3 RPM</span>
+                  <span class="block font-mono text-[10px] text-outline mt-1">HTTP 206 RANGE</span>
+                </div>
+              </div>
+
+              <!-- Turntable SVG -->
+              <div class="my-4 flex items-center justify-center py-1">
+                <svg class="w-52 h-52 sm:w-60 sm:h-60" fill="none" viewBox="0 0 240 240" aria-label="Chitauri Turntable">
+                  <circle cx="120" cy="120" fill="#131315" r="116" stroke="#222227" stroke-width="2" />
+                  <circle cx="120" cy="120" r="110" stroke="#2a2a2c" stroke-dasharray="2 4" stroke-width="1.5" />
+                  <circle cx="120" cy="120" fill="#0e0e10" r="100" stroke="#222227" stroke-width="1" />
+                  <circle cx="120" cy="120" r="90" stroke="#201f22" stroke-width="0.75" />
+                  <circle cx="120" cy="120" r="78" stroke="#2a2a2c" stroke-width="0.75" />
+                  <circle cx="120" cy="120" r="66" stroke="#201f22" stroke-width="0.75" />
+                  <circle cx="120" cy="120" r="54" stroke="#2a2a2c" stroke-width="0.75" />
+                  <circle cx="120" cy="120" fill="#1c1b1d" r="32" stroke="#3d4a3e" stroke-width="1" />
+                  <text fill="#6bfb9a" font-family="JetBrains Mono, monospace" font-size="7" font-weight="600" letter-spacing="1" text-anchor="middle" x="120" y="118">CHITAURI</text>
+                  <text fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="5" text-anchor="middle" x="120" y="128">OFFLINE VAULT</text>
+                  <circle cx="120" cy="120" fill="#0e0e10" r="4" stroke="#71717a" stroke-width="1" />
+                  <g transform="translate(195, 30)">
+                    <circle cx="0" cy="0" fill="#201f22" r="14" stroke="#3d4a3e" stroke-width="1" />
+                    <circle cx="0" cy="0" fill="#131315" r="8" stroke="#71717a" stroke-width="1" />
+                    <rect fill="#2a2a2c" height="12" rx="1" stroke="#3d4a3e" width="8" x="-4" y="-18" />
+                    <path d="M 0,0 L -24,80 L -72,118" fill="none" stroke="#e5e1e4" stroke-linecap="round" stroke-width="2.5" />
+                    <g transform="translate(-72, 118) rotate(32)">
+                      <rect fill="#4ade80" height="15" width="7" x="-3" y="0" />
+                      <line stroke="#ffffff" stroke-width="1" x1="0.5" x2="0.5" y1="15" y2="18" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+
+              <!-- 36-Band Equalizer -->
+              <div class="pt-3 border-t border-outline-variant">
+                <div class="flex items-center justify-between mb-1.5 font-mono text-[10px] text-outline">
+                  <span>36-BAND WEB AUDIO SPECTRUM</span>
+                  <span class="text-secondary">AAUDIO / WASAPI</span>
+                </div>
+                <div class="h-9 w-full flex items-end gap-[3px] bg-surface-container-lowest px-2 py-1 border border-outline-variant">
+                  <div class="flex-1 bg-primary/70 h-[30%]"></div>
+                  <div class="flex-1 bg-primary/80 h-[45%]"></div>
+                  <div class="flex-1 bg-primary h-[65%]"></div>
+                  <div class="flex-1 bg-primary h-[85%]"></div>
+                  <div class="flex-1 bg-primary h-[70%]"></div>
+                  <div class="flex-1 bg-primary/90 h-[50%]"></div>
+                  <div class="flex-1 bg-primary/70 h-[40%]"></div>
+                  <div class="flex-1 bg-primary/80 h-[60%]"></div>
+                  <div class="flex-1 bg-primary h-[90%]"></div>
+                  <div class="flex-1 bg-primary h-[95%]"></div>
+                  <div class="flex-1 bg-primary h-[80%]"></div>
+                  <div class="flex-1 bg-primary/90 h-[75%]"></div>
+                  <div class="flex-1 bg-primary h-[60%]"></div>
+                  <div class="flex-1 bg-primary/80 h-[55%]"></div>
+                  <div class="flex-1 bg-primary/70 h-[45%]"></div>
+                  <div class="flex-1 bg-primary/80 h-[50%]"></div>
+                  <div class="flex-1 bg-primary h-[70%]"></div>
+                  <div class="flex-1 bg-primary h-[88%]"></div>
+                  <div class="flex-1 bg-primary h-[64%]"></div>
+                  <div class="flex-1 bg-primary/90 h-[58%]"></div>
+                  <div class="flex-1 bg-primary/80 h-[48%]"></div>
+                  <div class="flex-1 bg-primary/70 h-[42%]"></div>
+                  <div class="flex-1 bg-primary/80 h-[56%]"></div>
+                  <div class="flex-1 bg-primary h-[74%]"></div>
+                  <div class="flex-1 bg-primary h-[62%]"></div>
+                  <div class="flex-1 bg-primary/80 h-[45%]"></div>
+                  <div class="flex-1 bg-primary/70 h-[35%]"></div>
+                  <div class="flex-1 bg-primary/60 h-[28%]"></div>
+                  <div class="flex-1 bg-primary/50 h-[32%]"></div>
+                  <div class="flex-1 bg-primary/60 h-[40%]"></div>
+                  <div class="flex-1 bg-primary/50 h-[26%]"></div>
+                  <div class="flex-1 bg-primary/40 h-[20%]"></div>
+                  <div class="flex-1 bg-primary/40 h-[18%]"></div>
+                  <div class="flex-1 bg-primary/30 h-[12%]"></div>
+                  <div class="flex-1 bg-primary/30 h-[10%]"></div>
+                  <div class="flex-1 bg-primary/20 h-[6%]"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: 3 Modular Cards -->
+            <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <!-- Card 1: Mobile Playback -->
+              <div class="bg-surface-container-low border border-outline-variant flex flex-col justify-between p-3 min-h-[280px]">
+                <div>
+                  <div class="flex items-center justify-between pb-1.5 mb-2 border-b border-outline-variant font-mono text-[9px] text-outline">
+                    <span>01 // MOBILE</span>
+                    <span class="text-primary">SERVICE</span>
+                  </div>
+                  <p class="text-[12px] text-on-surface font-semibold">Foreground Play</p>
+                  <p class="font-mono text-[10px] text-on-surface-variant">PARTIAL_WAKE_LOCK</p>
+                  <div class="my-5 flex items-center justify-center">
+                    <div class="w-20 h-20 rounded-full bg-surface-container-lowest border border-outline-variant flex items-center justify-center">
+                      <div class="w-14 h-14 rounded-full border border-outline-variant flex items-center justify-center">
+                        <div class="w-7 h-7 rounded-full bg-surface-container border border-primary/40 flex items-center justify-center">
+                          <div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="space-y-1.5 pt-2 border-t border-outline-variant font-mono text-[9px] text-secondary">
+                  <div class="w-full bg-surface-container-lowest h-1"><div class="bg-primary h-1 w-3/5"></div></div>
+                  <div class="flex items-center justify-between">
+                    <span>MediaSession</span>
+                    <span class="text-primary">LOCKSCREEN</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2: .nomedia Vault -->
+              <div class="bg-surface-container-low border border-outline-variant flex flex-col justify-between p-3 min-h-[280px]">
+                <div>
+                  <div class="flex items-center justify-between pb-1.5 mb-2 border-b border-outline-variant font-mono text-[9px] text-outline">
+                    <span>02 // VAULT</span>
+                    <span class="text-secondary">ISOLATED</span>
+                  </div>
+                  <p class="text-[12px] text-on-surface font-semibold">Local Storage</p>
+                  <p class="font-mono text-[10px] text-on-surface-variant">.nomedia shielded</p>
+                  <div class="mt-3 space-y-1.5 font-mono text-[9px]">
+                    <div class="p-1.5 bg-surface-container-lowest border border-outline-variant flex items-center justify-between text-secondary">
+                      <span class="truncate">ChitauriMusic/</span>
+                      <span class="text-primary text-[8px]">DIR</span>
+                    </div>
+                    <div class="p-1.5 bg-surface-container-lowest border border-outline-variant flex items-center justify-between text-outline">
+                      <span>.nomedia</span>
+                      <span class="text-[8px] text-on-surface-variant">0 B</span>
+                    </div>
+                    <div class="p-1.5 bg-surface-container border border-outline-variant flex items-center justify-between text-on-surface">
+                      <span class="truncate">.covers/</span>
+                      <span class="text-primary text-[8px]">ART</span>
+                    </div>
+                    <div class="p-1.5 bg-surface-container-lowest border border-outline-variant flex items-center justify-between text-secondary">
+                      <span class="truncate">metadata.json</span>
+                      <span class="text-primary text-[8px]">ID3</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="pt-2 border-t border-outline-variant flex items-center gap-1.5 font-mono text-[9px] text-secondary">
+                  <span class="w-1.5 h-1.5 bg-primary inline-block"></span>
+                  <span>SCANNER HIDDEN</span>
+                </div>
+              </div>
+
+              <!-- Card 3: Rhythm-DNA -->
+              <div class="bg-surface-container-low border border-outline-variant flex flex-col justify-between p-3 min-h-[280px]">
+                <div>
+                  <div class="flex items-center justify-between pb-1.5 mb-2 border-b border-outline-variant font-mono text-[9px] text-outline">
+                    <span>03 // MATRIX</span>
+                    <span class="text-primary">KNN + RF</span>
+                  </div>
+                  <p class="text-[12px] text-on-surface font-semibold">Rhythm-DNA</p>
+                  <p class="font-mono text-[10px] text-on-surface-variant">On-Device ML</p>
+                  <div class="my-4 flex items-center justify-center">
+                    <svg class="w-20 h-20" fill="none" viewBox="0 0 80 80" aria-hidden="true">
+                      <polygon fill="#131315" points="40,10 70,30 60,70 20,70 10,30" stroke="#2a2a2c" stroke-width="1" />
+                      <polygon points="40,20 60,35 52,60 28,60 20,35" stroke="#353437" stroke-width="0.75" />
+                      <polygon fill="#4ade80" fill-opacity="0.15" points="40,15 62,32 48,58 24,52 18,36" stroke="#4ade80" stroke-width="1.2" />
+                      <circle cx="40" cy="15" fill="#4ade80" r="1.5" />
+                      <circle cx="62" cy="32" fill="#4ade80" r="1.5" />
+                      <circle cx="48" cy="58" fill="#4ade80" r="1.5" />
+                      <circle cx="24" cy="52" fill="#4ade80" r="1.5" />
+                      <circle cx="18" cy="36" fill="#4ade80" r="1.5" />
+                    </svg>
+                  </div>
+                </div>
+                <div class="pt-2 border-t border-outline-variant font-mono text-[9px] text-secondary">
+                  <div class="flex justify-between">
+                    <span>REGIONAL</span>
+                    <span class="text-primary">6 MIXES</span>
+                  </div>
+                  <div class="text-[8px] text-outline truncate mt-0.5">ZERO CLOUD TRACKING</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Telemetry Strip -->
+          <div class="h-8 px-4 bg-surface-container-low border-t border-outline-variant flex items-center justify-between font-mono text-[10px] text-secondary">
+            <div class="flex items-center gap-2">
+              <span class="text-primary">&gt;</span>
+              <span class="tracking-wider uppercase">CLIENT_SIDE_EXTRACTOR // NO_ANALYTICS // LOCAL_FIRST</span>
+            </div>
+            <div class="hidden sm:flex items-center gap-3 text-outline">
+              <span>RUST CORE + FLUTTER + PYTHON</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. 2x2 Architecture Grid -->
+      <section class="w-full flex flex-col mb-12">
+        <div class="mb-4">
+          <span class="font-mono text-[10px] uppercase tracking-widest text-outline">SYSTEM ARCHITECTURE</span>
+          <h2 class="text-[22px] text-on-surface font-semibold tracking-tight mt-1">Built for local-first audio.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-outline-variant border border-outline-variant rounded-sm overflow-hidden">
+          <div class="bg-surface-container-low p-5">
+            <div class="font-mono text-[10px] text-on-surface-variant mb-1.5">01 // NETWORKING</div>
+            <h3 class="text-[16px] text-on-surface font-semibold mb-1.5">Zero Backend</h3>
+            <p class="text-[13px] text-on-surface-variant leading-relaxed">
+              Search, stream resolution, and downloading run directly on your device with no proxy servers, user accounts, or telemetry.
+            </p>
+          </div>
+
+          <div class="bg-surface-container-low p-5">
+            <div class="font-mono text-[10px] text-on-surface-variant mb-1.5">02 // FILESYSTEM</div>
+            <h3 class="text-[16px] text-on-surface font-semibold mb-1.5">.nomedia Vault</h3>
+            <p class="text-[13px] text-on-surface-variant leading-relaxed">
+              Tracks live in <code class="font-mono text-[11px] text-secondary bg-surface-container px-1 py-0.5 rounded">Music/ChitauriMusic/</code> with a <code class="font-mono text-[11px] text-secondary bg-surface-container px-1 py-0.5 rounded">.nomedia</code> sentinel so system media scanners skip them.
+            </p>
+          </div>
+
+          <div class="bg-surface-container-low p-5">
+            <div class="font-mono text-[10px] text-on-surface-variant mb-1.5">03 // AUDIO ENGINE</div>
+            <h3 class="text-[16px] text-on-surface font-semibold mb-1.5">Turntable &amp; Visualizer</h3>
+            <p class="text-[13px] text-on-surface-variant leading-relaxed">
+              33 RPM turntable deck, Fisher-Yates dual-queue shuffle that keeps the current song pinned, and a 36-band Web Audio analyzer on desktop.
+            </p>
+          </div>
+
+          <div class="bg-surface-container-low p-5">
+            <div class="font-mono text-[10px] text-on-surface-variant mb-1.5">04 // RECOMMENDATIONS</div>
+            <h3 class="text-[16px] text-on-surface font-semibold mb-1.5">On-Device Rhythm-DNA</h3>
+            <p class="text-[13px] text-on-surface-variant leading-relaxed">
+              KNN acoustic clustering and Random Forest mood shuffler run locally across Telugu, Tamil, Malayalam, Kannada, Hindi, and English catalogs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Real App Screenshots -->
+      <section class="w-full flex flex-col mb-12 scroll-mt-20" id="screenshots">
+        <div class="mb-4">
+          <span class="font-mono text-[10px] uppercase tracking-widest text-outline">ACTUAL APPLICATION VIEWS</span>
+          <h2 class="text-[22px] text-on-surface font-semibold tracking-tight mt-1">Desktop &amp; Android screenshots.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-3">
+          <figure class="bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden">
+            <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_desktop_player.png" alt="Desktop turntable and 36-band visualizer" loading="lazy" class="w-full block bg-surface-container-lowest" />
+            <figcaption class="px-3 py-2 font-mono text-[11px] text-on-surface-variant border-t border-outline-variant">Windows Desktop &mdash; Turntable &amp; Spectrum</figcaption>
+          </figure>
+          <figure class="bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden">
+            <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_desktop_search.png" alt="Desktop explore and download grid" loading="lazy" class="w-full block bg-surface-container-lowest" />
+            <figcaption class="px-3 py-2 font-mono text-[11px] text-on-surface-variant border-t border-outline-variant">Windows Desktop &mdash; Search &amp; Queue</figcaption>
+          </figure>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+          <figure class="bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden">
+            <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_1_search.png" alt="Android explore feed" loading="lazy" class="w-full block bg-surface-container-lowest" />
+            <figcaption class="px-2.5 py-1.5 font-mono text-[10px] text-on-surface-variant border-t border-outline-variant">Explore Feed</figcaption>
+          </figure>
+          <figure class="bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden">
+            <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_2_library.png" alt="Android offline library" loading="lazy" class="w-full block bg-surface-container-lowest" />
+            <figcaption class="px-2.5 py-1.5 font-mono text-[10px] text-on-surface-variant border-t border-outline-variant">Offline Library</figcaption>
+          </figure>
+          <figure class="bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden">
+            <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_3_player.png" alt="Android turntable player" loading="lazy" class="w-full block bg-surface-container-lowest" />
+            <figcaption class="px-2.5 py-1.5 font-mono text-[10px] text-on-surface-variant border-t border-outline-variant">Turntable Player</figcaption>
+          </figure>
+          <figure class="bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden">
+            <img src="https://raw.githubusercontent.com/GVN2307/Chitauri/main/screenshot_4_profile.png" alt="Android storage vault" loading="lazy" class="w-full block bg-surface-container-lowest" />
+            <figcaption class="px-2.5 py-1.5 font-mono text-[10px] text-on-surface-variant border-t border-outline-variant">Storage Vault</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 5. Distribution Builds Table -->
+      <section class="w-full flex flex-col mb-12 scroll-mt-20" id="release-assets">
+        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between mb-4 gap-1">
+          <div>
+            <span class="font-mono text-[10px] uppercase tracking-widest text-outline">DISTRIBUTION BUILDS</span>
+            <h2 id="release-heading" class="text-[22px] text-on-surface font-semibold tracking-tight mt-1">
+              Release v1.0.0
+            </h2>
+          </div>
+          <span class="font-mono text-[11px] text-on-surface-variant">Android API 24+ &middot; Windows 10/11</span>
+        </div>
+
+        <div class="w-full border border-outline-variant bg-surface-container-low rounded-sm overflow-x-auto">
+          <table class="w-full text-left border-collapse font-mono text-[12px] min-w-[560px]">
+            <thead>
+              <tr class="border-b border-outline-variant bg-surface-container text-on-surface-variant">
+                <th class="py-2.5 px-4 font-medium">Artifact</th>
+                <th class="py-2.5 px-4 font-medium">Target</th>
+                <th class="py-2.5 px-4 font-medium">Size</th>
+                <th class="py-2.5 px-4 text-right font-medium">Download</th>
+              </tr>
+            </thead>
+            <tbody id="assets-tbody" class="divide-y divide-outline-variant text-secondary">
+              <tr class="hover:bg-surface-container transition-colors">
+                <td class="py-3 px-4 text-on-surface font-medium">ChitauriAudio.apk</td>
+                <td class="py-3 px-4 text-on-surface-variant">Android (Recommended arm64-v8a)</td>
+                <td class="py-3 px-4 text-on-surface-variant">65.3 MB</td>
+                <td class="py-3 px-4 text-right">
+                  <a class="text-primary hover:underline font-medium" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio.apk">Download &darr;</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-surface-container transition-colors">
+                <td class="py-3 px-4 text-on-surface font-medium">ChitauriAudio-arm64-v8a.apk</td>
+                <td class="py-3 px-4 text-on-surface-variant">Android 64-bit ARM</td>
+                <td class="py-3 px-4 text-on-surface-variant">65.3 MB</td>
+                <td class="py-3 px-4 text-right">
+                  <a class="text-primary hover:underline font-medium" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio-arm64-v8a.apk">Download &darr;</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-surface-container transition-colors">
+                <td class="py-3 px-4 text-on-surface font-medium">ChitauriAudio-armeabi-v7a.apk</td>
+                <td class="py-3 px-4 text-on-surface-variant">Android 32-bit ARM</td>
+                <td class="py-3 px-4 text-on-surface-variant">58.6 MB</td>
+                <td class="py-3 px-4 text-right">
+                  <a class="text-primary hover:underline font-medium" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio-armeabi-v7a.apk">Download &darr;</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-surface-container transition-colors">
+                <td class="py-3 px-4 text-on-surface font-medium">ChitauriAudio-x86_64.apk</td>
+                <td class="py-3 px-4 text-on-surface-variant">Android x86_64 / Emulators</td>
+                <td class="py-3 px-4 text-on-surface-variant">68.3 MB</td>
+                <td class="py-3 px-4 text-right">
+                  <a class="text-primary hover:underline font-medium" href="https://github.com/GVN2307/Chitauri/releases/latest/download/ChitauriAudio-x86_64.apk">Download &darr;</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-surface-container transition-colors">
+                <td class="py-3 px-4 text-on-surface font-medium">chitauri.exe</td>
+                <td class="py-3 px-4 text-on-surface-variant">Windows Standalone (x64)</td>
+                <td class="py-3 px-4 text-on-surface-variant">18.9 MB</td>
+                <td class="py-3 px-4 text-right">
+                  <a class="text-primary hover:underline font-medium" href="https://github.com/GVN2307/Chitauri/releases/latest/download/chitauri.exe">Download &darr;</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Release Notes -->
+        <div id="changelog" class="mt-4 p-4 bg-surface-container-low border border-outline-variant rounded-sm scroll-mt-20">
+          <div class="flex items-center justify-between mb-2">
+            <span id="changelog-title" class="font-mono text-[10px] uppercase tracking-wider text-secondary font-semibold">
+              RELEASE NOTES // V1.0.0
+            </span>
+            <a class="font-mono text-[11px] text-primary hover:underline" href="https://github.com/GVN2307/Chitauri/releases" target="_blank" rel="noopener">All Releases &rarr;</a>
+          </div>
+          <div id="changelog-body" class="text-[13px] text-on-surface-variant leading-relaxed whitespace-pre-wrap">
+            &bull; Client-side audio search, extraction &amp; offline playback (no proxy backend)<br />
+            &bull; Isolated storage in Music/ChitauriMusic/ with automatic .nomedia sentinel<br />
+            &bull; On-device KNN &amp; Random Forest Rhythm-DNA recommendations across 5 regional + English catalogs<br />
+            &bull; Windows turntable studio with 36-band Web Audio visualizer &amp; Android Foreground Service playback
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Obtainium & Source Verification -->
+      <section class="w-full flex flex-col mb-8 scroll-mt-20" id="obtainium">
+        <div class="mb-3">
+          <span class="font-mono text-[10px] uppercase tracking-widest text-outline">DIRECT UPDATES &amp; SOURCE</span>
+          <h2 class="text-[18px] text-on-surface font-semibold tracking-tight mt-0.5">Package Updates without Play Store</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-surface-container-lowest border border-outline-variant p-4 flex flex-col justify-between rounded-sm">
+            <div>
+              <div class="flex items-center justify-between pb-2 mb-3 border-b border-outline-variant font-mono text-[11px]">
+                <span class="text-on-surface-variant">AUTO-UPDATES (ANDROID)</span>
+                <span class="text-primary text-[10px]">OBTAINIUM</span>
+              </div>
+              <p class="text-[13px] text-on-surface-variant mb-3">
+                Paste this repository URL into <a href="https://obtainium.imranr.dev/" target="_blank" rel="noopener" class="text-on-surface underline underline-offset-2 hover:text-primary">Obtainium</a> to receive new APK updates directly from GitHub Releases:
+              </p>
+              <div class="bg-surface-container-low border border-outline-variant px-3 py-2 font-mono text-[12px] text-secondary flex items-center justify-between gap-2">
+                <code class="truncate">https://github.com/GVN2307/Chitauri</code>
+                <button id="copy-repo-btn" type="button" class="text-[11px] text-primary hover:underline shrink-0 cursor-pointer">Copy</button>
+              </div>
+            </div>
+            <div class="mt-4">
+              <a class="font-mono text-[11px] text-primary hover:underline font-medium" href="obtainium://add/https://github.com/GVN2307/Chitauri">
+                Open in Obtainium &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-lowest border border-outline-variant p-4 flex flex-col justify-between rounded-sm">
+            <div>
+              <div class="flex items-center justify-between pb-2 mb-3 border-b border-outline-variant font-mono text-[11px]">
+                <span class="text-on-surface-variant">CLONE &amp; BUILD FROM SOURCE</span>
+                <span class="text-outline text-[10px]">GPL-3.0</span>
+              </div>
+              <p class="text-[13px] text-on-surface-variant mb-3">
+                Verify or compile the Android APKs, Windows suite, or Rust reference core locally:
+              </p>
+              <div class="bg-surface-container-low border border-outline-variant px-3 py-2 font-mono text-[12px] text-secondary overflow-x-auto">
+                <code>git clone https://github.com/GVN2307/Chitauri.git</code>
+              </div>
+            </div>
+            <div class="mt-4 flex items-center gap-4 font-mono text-[11px]">
+              <a class="text-on-surface-variant hover:text-primary" href="https://github.com/GVN2307/Chitauri" target="_blank" rel="noopener">Repository &rarr;</a>
+              <a class="text-on-surface-variant hover:text-primary" href="https://github.com/GVN2307/Chitauri/issues" target="_blank" rel="noopener">Issues &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
   </main>
+
+  <footer class="w-full border-t border-outline-variant bg-surface">
+    <div class="max-w-[960px] mx-auto px-4 md:px-8 h-12 flex items-center justify-between font-mono text-[11px] text-on-surface-variant">
+      <span>Chitauri Audio Suite &mdash; GPL-3.0</span>
+      <span id="footer-tag">GVN2307/Chitauri</span>
+    </div>
+  </footer>
 
   <script>
     const REPO = "GVN2307/Chitauri";
@@ -596,54 +561,81 @@
       const btn = document.getElementById("copy-repo-btn");
       try {
         await navigator.clipboard.writeText(`https://github.com/${REPO}`);
-        btn.textContent = "Copied!";
-        setTimeout(() => { btn.textContent = "Copy Repo URL"; }, 2000);
+        btn.textContent = "Copied";
+        setTimeout(() => { btn.textContent = "Copy"; }, 1800);
       } catch {
-        btn.textContent = `https://github.com/${REPO}`;
+        btn.textContent = "Copy failed";
       }
     });
 
-    function formatBytes(bytes) {
-      if (!bytes) return "";
-      return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+    function fmtMB(bytes) {
+      return bytes ? `${(bytes / (1024 * 1024)).toFixed(1)} MB` : "";
     }
 
-    async function loadLatestRelease() {
-      const badge = document.getElementById("version-badge");
-      const status = document.getElementById("release-status");
-      const notes = document.getElementById("release-notes");
-      const apkMeta = document.getElementById("apk-meta");
-      const exeMeta = document.getElementById("exe-meta");
+    function targetFor(name) {
+      if (name === "ChitauriAudio.apk") return "Android (Recommended arm64-v8a)";
+      if (name.includes("arm64-v8a")) return "Android 64-bit ARM";
+      if (name.includes("armeabi-v7a")) return "Android 32-bit ARM";
+      if (name.includes("x86_64")) return "Android x86_64 / Emulators";
+      if (name.endsWith(".exe")) return "Windows Standalone (x64)";
+      return "Release Binary";
+    }
 
+    async function hydrateLatestRelease() {
       try {
         const res = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        if (!res.ok) return;
         const rel = await res.json();
-        const date = rel.published_at ? new Date(rel.published_at).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "";
+        const tag = rel.tag_name || "v1.0.0";
+        const date = rel.published_at
+          ? new Date(rel.published_at).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" })
+          : "";
 
-        badge.textContent = `${rel.tag_name} · ${date || "Latest Release"} · GPL-3.0`;
-        status.textContent = `${rel.name || rel.tag_name} — published ${date}`;
-        notes.textContent = (rel.body && rel.body.trim()) ? rel.body.trim() : "No changelog notes provided for this release.";
+        document.getElementById("version-pill").textContent = `${tag} · Android & Windows · GPL-3.0`;
+        document.getElementById("release-heading").textContent = `Release ${tag}${date ? " (" + date + ")" : ""}`;
+        document.getElementById("changelog-title").textContent = `RELEASE NOTES // ${tag.toUpperCase()}`;
+        document.getElementById("footer-tag").textContent = `${tag} · GVN2307/Chitauri`;
 
-        if (Array.isArray(rel.assets)) {
+        if (rel.body && rel.body.trim()) {
+          document.getElementById("changelog-body").textContent = rel.body.trim();
+        }
+
+        if (Array.isArray(rel.assets) && rel.assets.length > 0) {
           const apk = rel.assets.find(a => a.name === "ChitauriAudio.apk") || rel.assets.find(a => a.name.endsWith(".apk"));
           const exe = rel.assets.find(a => a.name === "chitauri.exe") || rel.assets.find(a => a.name.endsWith(".exe"));
           if (apk) {
-            document.getElementById("apk-download-btn").href = apk.browser_download_url;
-            apkMeta.textContent = `${apk.name} · ${formatBytes(apk.size)} · ${apk.download_count} downloads`;
+            document.getElementById("hero-apk-btn").href = apk.browser_download_url;
+            document.getElementById("hero-apk-size").textContent = `(${fmtMB(apk.size)})`;
           }
           if (exe) {
-            document.getElementById("exe-download-btn").href = exe.browser_download_url;
-            exeMeta.textContent = `${exe.name} · ${formatBytes(exe.size)} · ${exe.download_count} downloads`;
+            document.getElementById("hero-exe-btn").href = exe.browser_download_url;
+            document.getElementById("hero-exe-size").textContent = `(${fmtMB(exe.size)})`;
+          }
+
+          const tbody = document.getElementById("assets-tbody");
+          tbody.innerHTML = "";
+          for (const a of rel.assets) {
+            const tr = document.createElement("tr");
+            tr.className = "hover:bg-surface-container transition-colors";
+            tr.innerHTML = `
+              <td class="py-3 px-4 text-on-surface font-medium"></td>
+              <td class="py-3 px-4 text-on-surface-variant"></td>
+              <td class="py-3 px-4 text-on-surface-variant"></td>
+              <td class="py-3 px-4 text-right"><a class="text-primary hover:underline font-medium" href="#">Download &darr;</a></td>
+            `;
+            tr.children[0].textContent = a.name;
+            tr.children[1].textContent = targetFor(a.name);
+            tr.children[2].textContent = `${fmtMB(a.size)} (${a.download_count} dl)`;
+            tr.children[3].querySelector("a").href = a.browser_download_url;
+            tbody.appendChild(tr);
           }
         }
-      } catch (err) {
-        status.textContent = "No published GitHub Release detected yet — check the Releases page once the first tag is published.";
-        notes.textContent = "Once a release (e.g. v1.0.0) is published, changelog notes, file sizes, and download counters appear here automatically.";
+      } catch (_) {
+        // Keep static fallback links pointing to releases/latest/download/*
       }
     }
 
-    loadLatestRelease();
+    hydrateLatestRelease();
   </script>
 </body>
 </html>
