@@ -261,7 +261,8 @@ class YouTubeService {
           final args = call.arguments as Map?;
           if (args != null) {
             final vId = args['videoId'] as String?;
-            if (vId == _activeNativeVideoId && _activeNativeProgressCallback != null) {
+            if ((vId == _activeNativeVideoId || _activeNativeVideoId == null || _activeNativeVideoId!.isEmpty || vId == null) &&
+                _activeNativeProgressCallback != null) {
               final p = (args['progress'] as num?)?.toDouble() ?? 0.0;
               final txt = args['statusText'] as String? ?? '${(p * 100).toInt()}%';
               _activeNativeProgressCallback!(p, txt);
@@ -884,8 +885,44 @@ class YouTubeService {
       }
 
       // =========================================================================
-      // METHOD 1 (FIRST): Authenticated Direct Stream Engine (~3.2MB AAC / itag 140)
-      // High-speed direct client stream: downloads in 3-4 seconds!
+      // METHOD 1 (FIRST): Native yt-dlp Audio Engine (Ultra-Fast 4–7s Native Stream)
+      // Executes immediately on Android with 4 concurrent fragments & zero re-encoding
+      // =========================================================================
+      if (Platform.isAndroid) {
+        try {
+          _activeNativeVideoId = videoId;
+          _activeNativeProgressCallback = reportProgress;
+          reportProgress(0.08, '8%');
+          final res1 = await _nativeYtDlp.invokeMapMethod<String, dynamic>('downloadMp3', {
+            'processId': procId,
+            'videoId': rawVideoId,
+            'title': fileBaseName,
+            'url': 'https://www.youtube.com/watch?v=$rawVideoId',
+            'outputDir': musicDir.path,
+            'convertToMp3': !isFastMode,
+            'fastMode': isFastMode,
+          }).timeout(const Duration(seconds: 120));
+
+          if (res1 != null && res1['success'] == true) {
+            final filePath = res1['filePath'] as String;
+            final nativeDur = (res1['durationSecs'] as num?)?.toInt() ?? 0;
+            if (nativeDur > 0) {
+              durationSecs = nativeDur;
+            }
+            final track = await verifyAndRegister(filePath, isFastMode ? 'Fast Native M4A' : 'FFmpeg MP3');
+            if (track != null) return track;
+          }
+        } catch (e1) {
+          debugPrint('Method 1 (Native yt-dlp) error: $e1 -> Trying Method 2 (Direct Stream Fallback)');
+        } finally {
+          _activeNativeVideoId = null;
+          _activeNativeProgressCallback = null;
+        }
+      }
+
+      // =========================================================================
+      // METHOD 2 (SECOND): Authenticated Direct Stream Engine (~3.2MB AAC / itag 140)
+      // High-speed direct client stream fallback
       // =========================================================================
       final tempDownloading1 = File('${musicDir.path}/.dl1_${rawVideoId}_${DateTime.now().microsecondsSinceEpoch}.tmp');
       YoutubeExplode? localYt;
@@ -1063,40 +1100,7 @@ class YouTubeService {
         clientYt?.close();
       }
 
-      // =========================================================================
-      // METHOD 3 (THIRD): Native yt-dlp Audio Engine
-      // =========================================================================
-      if (Platform.isAndroid) {
-        try {
-          _activeNativeVideoId = videoId;
-          _activeNativeProgressCallback = reportProgress;
-          reportProgress(0.08, '8%');
-          final res3 = await _nativeYtDlp.invokeMapMethod<String, dynamic>('downloadMp3', {
-            'processId': procId,
-            'videoId': rawVideoId,
-            'title': fileBaseName,
-            'url': 'https://www.youtube.com/watch?v=$rawVideoId',
-            'outputDir': musicDir.path,
-            'convertToMp3': !isFastMode,
-            'fastMode': isFastMode,
-          }).timeout(const Duration(seconds: 180));
 
-          if (res3 != null && res3['success'] == true) {
-            final filePath = res3['filePath'] as String;
-            final nativeDur = (res3['durationSecs'] as num?)?.toInt() ?? 0;
-            if (nativeDur > 0) {
-              durationSecs = nativeDur;
-            }
-            final track = await verifyAndRegister(filePath, 'FFmpeg MP3');
-            if (track != null) return track;
-          }
-        } catch (e3) {
-          debugPrint('Method 3 (Native yt-dlp) error: $e3');
-        } finally {
-          _activeNativeVideoId = null;
-          _activeNativeProgressCallback = null;
-        }
-      }
 
       throw Exception('Download failed across all methods for "$title". Please check network connection.');
     } finally {
@@ -1148,14 +1152,14 @@ class YouTubeService {
     try {
       if (Platform.isAndroid) {
         try {
-          _activeNativeVideoId = song.id;
-          _activeNativeProgressCallback = reportProgress;
-
           reportProgress(0.08, 'Pre-resolving YouTube stream...');
           final resolved = await preResolveYouTubeVideo(song.searchQuery);
-          final targetUrl = resolved?.watchUrl ?? (song.id.length == 11 ? 'https://www.youtube.com/watch?v=${song.id}' : song.searchQuery);
           final targetVideoId = resolved?.videoId ?? song.id;
+          final targetUrl = resolved?.watchUrl ?? (song.id.length == 11 ? 'https://www.youtube.com/watch?v=${song.id}' : song.searchQuery);
           final resolvedThumb = resolved?.thumbnailUrl ?? song.bannerUrl ?? 'https://i.ytimg.com/vi/$targetVideoId/hqdefault.jpg';
+
+          _activeNativeVideoId = targetVideoId;
+          _activeNativeProgressCallback = reportProgress;
 
           reportProgress(0.15, 'Starting native audio stream...');
 
@@ -1228,7 +1232,8 @@ class YouTubeService {
 
       // Cross-platform fallback: search query via YoutubeExplode and download audio
       reportProgress(0.15, 'Searching track...');
-      final searchResults = await search('${song.title} ${song.movie} ${song.composer} Telugu official audio song');
+      final langHint = (song.language.isNotEmpty && song.language.toLowerCase() != 'all') ? song.language : '';
+      final searchResults = await search('${song.title} ${song.movie} ${song.composer} $langHint official audio song'.trim());
       if (searchResults.isNotEmpty) {
         // Apply duration filter guardrail: between 120s (2m) and 480s (8m)
         YouTubeVideoItem? selectedVid;

@@ -374,8 +374,26 @@ class _QueueViewState extends State<QueueView> {
         trailing: ElevatedButton(
           onPressed: () async {
             final tracks = await StorageService.instance.loadTracks();
-            final tr = tracks.firstWhere((t) => t.id == task.videoId, orElse: () => tracks.first);
-            AudioPlayerService.instance.playTrack(tr, tracks);
+            Track? tr;
+            try {
+              tr = tracks.firstWhere(
+                (t) =>
+                    (task.videoId.isNotEmpty && t.id == task.videoId) ||
+                    (task.localPath != null && t.filePath == task.localPath) ||
+                    t.title.toLowerCase().trim() == task.title.toLowerCase().trim() ||
+                    t.title.toLowerCase().contains(task.title.toLowerCase().trim()) ||
+                    task.title.toLowerCase().contains(t.title.toLowerCase().trim()),
+              );
+            } catch (_) {}
+
+            if (tr == null && task.localPath != null && tracks.isNotEmpty) {
+              final fn = task.localPath!.split(RegExp(r'[\\/]')).last.toLowerCase();
+              tr = tracks.where((t) => fn.isNotEmpty && t.filePath.toLowerCase().contains(fn)).firstOrNull;
+            }
+
+            if (tr != null) {
+              AudioPlayerService.instance.playTrack(tr, tracks);
+            }
           },
           style: ElevatedButton.styleFrom(
             backgroundColor: PulseColors.primaryMint,

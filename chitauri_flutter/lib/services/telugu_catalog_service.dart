@@ -7,6 +7,7 @@ import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 import '../models/telugu_song.dart';
 import 'open_catalog_service.dart';
+import 'taste_profiler.dart';
 
 class TeluguCatalogService {
   static final TeluguCatalogService instance = TeluguCatalogService._internal();
@@ -34,6 +35,7 @@ class TeluguCatalogService {
 
   final Map<String, List<TeluguSong>> _decadeShards = {};
   bool _isInitialized = false;
+  Completer<List<TeluguSong>>? _initCompleter;
 
   /// In-memory all songs cached across all decades
   List<TeluguSong> _allSongs = [];
@@ -55,210 +57,364 @@ class TeluguCatalogService {
     return catalogDir;
   }
 
-  /// Initial load: reads authentic catalog shards from disk cache and bundled asset shards
+  /// Initial load: reads authentic catalog shards from disk cache and bundled asset shards in parallel
   Future<List<TeluguSong>> initializeCatalog() async {
     if (_isInitialized && _allSongs.isNotEmpty) {
       return _allSongs;
     }
+    if (_initCompleter != null) {
+      return _initCompleter!.future;
+    }
+    final completer = Completer<List<TeluguSong>>();
+    _initCompleter = completer;
 
-    final cacheDir = await _getCacheDirectory();
-    final combined = <TeluguSong>[];
-    final seenIds = <String>{};
+    try {
+      final cacheDir = await _getCacheDirectory();
+      final combined = <TeluguSong>[];
+      final seenIds = <String>{};
 
-    // 1. Try reading sharded catalogs across all regional languages and decades
-    for (final lang in regionalLanguages) {
-      for (final decade in decades) {
-        final shardFileName = '${lang}_$decade.json';
-        final cachedFile = File('${cacheDir.path}/$shardFileName');
-        bool shardLoaded = false;
+      // 1. Read sharded catalogs in parallel across all regional languages and decades
+      final shardTasks = <Future<List<TeluguSong>>>[];
+      final shardKeys = <String>[];
 
-        // Try local disk cache
-        if (await cachedFile.exists()) {
-          try {
-            final content = await cachedFile.readAsString();
-            final list = jsonDecode(content) as List<dynamic>;
-            final songs = list
-                .map((e) => TeluguSong.fromJson(e as Map<String, dynamic>))
-                .where((s) => s.isValidSong)
-                .toList();
-            if (songs.isNotEmpty) {
-              _decadeShards.putIfAbsent('${lang}_$decade', () => []).addAll(songs);
-              _decadeShards.putIfAbsent(decade, () => []).addAll(songs);
-              for (final s in songs) {
-                if (!seenIds.contains(s.id)) {
-                  seenIds.add(s.id);
-                  combined.add(s);
-                }
-              }
-              shardLoaded = true;
-            }
-          } catch (e) {
-            debugPrint('Error reading cached shard $shardFileName: $e');
-          }
+      for (final lang in regionalLanguages) {
+        for (final decade in decades) {
+          shardKeys.add('${lang}_$decade');
+          shardTasks.add(_loadSingleShard(cacheDir, '${lang}_$decade.json'));
         }
+      }
 
-        // Try bundled flutter asset
-        if (!shardLoaded) {
-          try {
-            final assetPath = 'assets/catalog/$shardFileName';
-            final content = await rootBundle.loadString(assetPath);
-            final list = jsonDecode(content) as List<dynamic>;
-            final songs = list
-                .map((e) => TeluguSong.fromJson(e as Map<String, dynamic>))
-                .where((s) => s.isValidSong)
-                .toList();
-            if (songs.isNotEmpty) {
-              _decadeShards.putIfAbsent('${lang}_$decade', () => []).addAll(songs);
-              _decadeShards.putIfAbsent(decade, () => []).addAll(songs);
-              for (final s in songs) {
-                if (!seenIds.contains(s.id)) {
-                  seenIds.add(s.id);
-                  combined.add(s);
-                }
-              }
-              shardLoaded = true;
+      final results = await Future.wait(shardTasks);
+      for (int i = 0; i < results.length; i++) {
+        final songs = results[i];
+        if (songs.isNotEmpty) {
+          final shardKey = shardKeys[i];
+          final decade = shardKey.split('_').last;
+          _decadeShards.putIfAbsent(shardKey, () => []).addAll(songs);
+          _decadeShards.putIfAbsent(decade, () => []).addAll(songs);
+          for (final s in songs) {
+            if (!seenIds.contains(s.id)) {
+              seenIds.add(s.id);
+              combined.add(s);
             }
-          } catch (_) {
-            // Asset might not exist or test environment without rootBundle
           }
         }
       }
-    }
 
-    // 2. Load cached songs from OpenCatalogService (Telugu, Tamil, Hindi, Malayalam, Kannada, English)
-    final openCached = await OpenCatalogService.instance.loadCatalog();
-    if (openCached.isNotEmpty) {
-      for (final s in openCached) {
-        if (s.isValidSong && !seenIds.contains(s.id)) {
-          seenIds.add(s.id);
-          combined.add(s);
-          _decadeShards.putIfAbsent('${s.language.toLowerCase()}_${s.decade}', () => []).add(s);
-          _decadeShards.putIfAbsent(s.decade, () => []).add(s);
+      // 2. Load cached songs from OpenCatalogService (Telugu, Tamil, Hindi, Malayalam, Kannada, English)
+      final openCached = await OpenCatalogService.instance.loadCatalog();
+      if (openCached.isNotEmpty) {
+        for (final s in openCached) {
+          if (s.isValidSong && !seenIds.contains(s.id)) {
+            seenIds.add(s.id);
+            combined.add(s);
+            _decadeShards.putIfAbsent('${s.language.toLowerCase()}_${s.decade}', () => []).add(s);
+            _decadeShards.putIfAbsent(s.decade, () => []).add(s);
+          }
         }
       }
+
+      _allSongs = combined;
+      _isInitialized = true;
+
+      // 3. Trigger asynchronous background refresh from remote catalog & live API
+      unawaited(refreshFromCloud());
+
+      completer.complete(_allSongs);
+      return _allSongs;
+    } catch (e) {
+      debugPrint('Error in initializeCatalog: $e');
+      completer.complete(_allSongs);
+      return _allSongs;
+    } finally {
+      _initCompleter = null;
     }
-
-    _allSongs = combined;
-    _isInitialized = true;
-
-    // 3. Trigger asynchronous background refresh from remote catalog & live API
-    unawaited(refreshFromCloud());
-
-    return _allSongs;
   }
 
-  /// Asynchronously fetches sharded JSON files over HTTPS from GitHub with ETag & Last-Modified caching
-  Future<void> refreshFromCloud({String language = 'all'}) async {
-    final cacheDir = await _getCacheDirectory();
-    bool updatedAny = false;
+  Future<List<TeluguSong>> _loadSingleShard(Directory cacheDir, String shardFileName) async {
+    final cachedFile = File('${cacheDir.path}/$shardFileName');
+    if (await cachedFile.exists()) {
+      try {
+        final content = await cachedFile.readAsString();
+        final list = jsonDecode(content) as List<dynamic>;
+        return list
+            .map((e) => TeluguSong.fromJson(e as Map<String, dynamic>))
+            .where((s) => s.isValidSong)
+            .toList();
+      } catch (_) {}
+    }
 
-    final targetLangs = (language == 'all' || language.isEmpty)
-        ? regionalLanguages
-        : (regionalLanguages.contains(language.toLowerCase()) ? [language.toLowerCase()] : regionalLanguages);
-
-    final client = http.Client();
     try {
-      for (final lang in targetLangs) {
-        for (final decade in decades) {
-          final filename = '${lang}_$decade.json';
-          final urlStr = '$catalogBaseUrl$filename';
-          final shardFile = File('${cacheDir.path}/$filename');
-          final metaFile = File('${cacheDir.path}/meta_${lang}_$decade.json');
+      final assetPath = 'assets/catalog/$shardFileName';
+      final content = await rootBundle.loadString(assetPath);
+      final list = jsonDecode(content) as List<dynamic>;
+      return list
+          .map((e) => TeluguSong.fromJson(e as Map<String, dynamic>))
+          .where((s) => s.isValidSong)
+          .toList();
+    } catch (_) {
+      return [];
+    }
+  }
 
-          String? cachedEtag;
-          String? cachedLastModified;
+  /// Lightning DNA-Tuned Remote Shard Fetcher:
+  /// Instead of downloading all shards, queries remote manifest.json with ETag caching,
+  /// resolves shards matching the user's primary/secondary vibe & top composers,
+  /// downloads only those ~2-4 targeted shards (~3k-5k songs), and keeps active RAM strictly capped.
+  Future<int> fetchDnaTunedSlice({
+    TasteProfiler? profiler,
+    String language = 'all',
+    int maxMemoryCap = 5000,
+  }) async {
+    final activeProfiler = profiler ?? TasteProfiler.instance;
+    final cacheDir = await _getCacheDirectory();
+    final client = http.Client();
+    int newlyAddedCount = 0;
 
-          if (await metaFile.exists()) {
-            try {
-              final meta = jsonDecode(await metaFile.readAsString()) as Map<String, dynamic>;
-              cachedEtag = meta['etag'] as String?;
-              cachedLastModified = meta['last_modified'] as String?;
-            } catch (_) {}
-          }
+    try {
+      // 1. Fetch or read manifest.json with ETag caching
+      Map<String, dynamic>? manifestData;
+      final manifestFile = File('${cacheDir.path}/manifest.json');
+      final manifestMetaFile = File('${cacheDir.path}/meta_manifest.json');
+      String? manifestEtag;
 
-          final headers = <String, String>{
-            'User-Agent': 'Chitauri/4.0 OpenCatalog',
-          };
-          if (cachedEtag != null && cachedEtag.isNotEmpty) {
-            headers['If-None-Match'] = cachedEtag;
-          }
-          if (cachedLastModified != null && cachedLastModified.isNotEmpty) {
-            headers['If-Modified-Since'] = cachedLastModified;
-          }
+      if (await manifestMetaFile.exists()) {
+        try {
+          final meta = jsonDecode(await manifestMetaFile.readAsString()) as Map<String, dynamic>;
+          manifestEtag = meta['etag'] as String?;
+        } catch (_) {}
+      }
 
-          try {
-            final response = await client.get(Uri.parse(urlStr), headers: headers).timeout(
-              const Duration(seconds: 8),
+      final normalizedBase = catalogBaseUrl.endsWith('/') ? catalogBaseUrl : '$catalogBaseUrl/';
+      final manifestUrl = '${normalizedBase}manifest.json';
+      final manifestHeaders = <String, String>{
+        'User-Agent': 'Chitauri/4.2 DNA-Fetcher',
+      };
+      if (manifestEtag != null && manifestEtag.isNotEmpty) {
+        manifestHeaders['If-None-Match'] = manifestEtag;
+      }
+
+      try {
+        final resp = await client.get(Uri.parse(manifestUrl), headers: manifestHeaders).timeout(
+          const Duration(seconds: 8),
+        );
+        if (resp.statusCode == 200 && resp.body.isNotEmpty) {
+          final remote = jsonDecode(resp.body) as Map<String, dynamic>;
+          final remoteVer = remote['version'] as String? ?? '1.0.0';
+          if (remoteVer.compareTo('4.2.0') >= 0 && remote.containsKey('clusters')) {
+            manifestData = remote;
+            await manifestFile.writeAsString(resp.body, flush: true);
+            await manifestMetaFile.writeAsString(
+              jsonEncode({
+                'etag': resp.headers['etag'] ?? '',
+                'updated_at': DateTime.now().toIso8601String(),
+              }),
+              flush: true,
             );
-
-            if (response.statusCode == 200 && response.body.isNotEmpty) {
-              final list = jsonDecode(response.body) as List<dynamic>;
-              final songs = list
-                  .map((e) => TeluguSong.fromJson(e as Map<String, dynamic>))
-                  .where((s) => s.isValidSong)
-                  .toList();
-
-              if (songs.isNotEmpty) {
-                await shardFile.writeAsString(response.body, flush: true);
-                final newMeta = {
-                  'etag': response.headers['etag'] ?? '',
-                  'last_modified': response.headers['last-modified'] ?? '',
-                  'updated_at': DateTime.now().toIso8601String(),
-                };
-                await metaFile.writeAsString(jsonEncode(newMeta), flush: true);
-
-                _decadeShards['${lang}_$decade'] = songs;
-                updatedAny = true;
-              }
-            } else if (response.statusCode == 304) {
-              // Unchanged; cached version is still fresh
-              continue;
-            }
-          } catch (_) {
-            // Offline, timeout, or unreachable CDN; keep local cache without crashing
           }
+        } else if (resp.statusCode == 304 && await manifestFile.exists()) {
+          manifestData = jsonDecode(await manifestFile.readAsString()) as Map<String, dynamic>;
+        }
+      } catch (_) {
+        // Fallback to cached manifest or bundled manifest
+      }
+
+      if (manifestData == null && await manifestFile.exists()) {
+        try {
+          manifestData = jsonDecode(await manifestFile.readAsString()) as Map<String, dynamic>;
+        } catch (_) {}
+      }
+
+      if (manifestData == null) {
+        try {
+          final bundledManifest = await rootBundle.loadString('assets/catalog/manifest.json');
+          manifestData = jsonDecode(bundledManifest) as Map<String, dynamic>;
+        } catch (_) {}
+      }
+
+      // 2. Resolve target shards based on User Listening DNA
+      final targetShardFiles = <String>{};
+      final langFilter = language.toLowerCase().trim();
+
+      if (manifestData != null) {
+        final clusters = manifestData['clusters'] as Map<String, dynamic>? ?? {};
+        final shards = manifestData['shards'] as Map<String, dynamic>? ?? {};
+
+        final primaryVibe = activeProfiler.getPrimaryVibe();
+        final topComposers = activeProfiler.getTopComposers(limit: 5).map((c) => c.toLowerCase()).toSet();
+
+        // 2a. Match primary and secondary DNA vibe clusters
+        for (final entry in clusters.entries) {
+          final clusterVibe = entry.key;
+          final clusterMeta = entry.value as Map<String, dynamic>;
+          final shardList = (clusterMeta['shards'] as List<dynamic>?)?.map((e) => e.toString()).toList() ?? [];
+
+          if (clusterVibe.toLowerCase() == primaryVibe.toLowerCase() ||
+              activeProfiler.vibeWeights.containsKey(clusterVibe)) {
+            targetShardFiles.addAll(shardList);
+          }
+        }
+
+        // 2b. Match shards with user's favorite composers and preferred language
+        for (final shardMeta in shards.values) {
+          if (shardMeta is Map<String, dynamic>) {
+            final shardFile = shardMeta['file'] as String?;
+            final shardLang = (shardMeta['language'] as String? ?? '').toLowerCase();
+            final shardComposers = (shardMeta['top_composers'] as List<dynamic>?)
+                    ?.map((c) => c.toString().toLowerCase())
+                    .toList() ??
+                [];
+
+            if (shardFile == null) continue;
+
+            final matchesLang = langFilter == 'all' || langFilter.isEmpty || shardLang == langFilter || shardLang == 'all';
+            final hasComposerOverlap = shardComposers.any((c) => topComposers.contains(c));
+
+            if (matchesLang && hasComposerOverlap) {
+              targetShardFiles.add(shardFile);
+            }
+          }
+        }
+
+        // 2c. If cold-start or few matches, pick latest 2020s & 2010s shards for the language
+        if (targetShardFiles.length < 2) {
+          for (final shardMeta in shards.values) {
+            if (shardMeta is Map<String, dynamic>) {
+              final shardFile = shardMeta['file'] as String?;
+              final shardLang = (shardMeta['language'] as String? ?? '').toLowerCase();
+              final shardDecade = shardMeta['decade'] as String? ?? '';
+              if (shardFile == null) continue;
+
+              final matchesLang = langFilter == 'all' || langFilter.isEmpty || shardLang == langFilter;
+              if (matchesLang && (shardDecade == '2020s' || shardDecade == '2010s')) {
+                targetShardFiles.add(shardFile);
+                if (targetShardFiles.length >= 4) break;
+              }
+            }
+          }
+        }
+      }
+
+      // Limit concurrent shards to top 4 to keep network and memory strictly bounded
+      final selectedShards = targetShardFiles.take(4).toList();
+
+      // 3. Parallel fetch of targeted shards with ETag caching
+      final fetchedSongs = <TeluguSong>[];
+      await Future.wait(selectedShards.map((filename) async {
+        final shardFile = File('${cacheDir.path}/$filename');
+        final metaFile = File('${cacheDir.path}/meta_$filename');
+        String? cachedEtag;
+
+        if (await metaFile.exists()) {
+          try {
+            final meta = jsonDecode(await metaFile.readAsString()) as Map<String, dynamic>;
+            cachedEtag = meta['etag'] as String?;
+          } catch (_) {}
+        }
+
+        final headers = <String, String>{
+          'User-Agent': 'Chitauri/4.2 DNA-Fetcher',
+        };
+        if (cachedEtag != null && cachedEtag.isNotEmpty) {
+          headers['If-None-Match'] = cachedEtag;
+        }
+
+        try {
+          final urlStr = '$normalizedBase$filename';
+          final resp = await client.get(Uri.parse(urlStr), headers: headers).timeout(
+            const Duration(seconds: 8),
+          );
+
+          if (resp.statusCode == 200 && resp.body.isNotEmpty) {
+            final list = jsonDecode(resp.body) as List<dynamic>;
+            final parsed = list
+                .map((e) => TeluguSong.fromJson(e as Map<String, dynamic>))
+                .where((s) => s.isValidSong)
+                .toList();
+
+            if (parsed.isNotEmpty) {
+              await shardFile.writeAsString(resp.body, flush: true);
+              await metaFile.writeAsString(
+                jsonEncode({
+                  'etag': resp.headers['etag'] ?? '',
+                  'updated_at': DateTime.now().toIso8601String(),
+                }),
+                flush: true,
+              );
+              fetchedSongs.addAll(parsed);
+            }
+          } else if (resp.statusCode == 304 && await shardFile.exists()) {
+            final content = await shardFile.readAsString();
+            final list = jsonDecode(content) as List<dynamic>;
+            final parsed = list
+                .map((e) => TeluguSong.fromJson(e as Map<String, dynamic>))
+                .where((s) => s.isValidSong)
+                .toList();
+            fetchedSongs.addAll(parsed);
+          }
+        } catch (_) {}
+      }));
+
+      // 4. Merge fresh DNA songs into active catalog
+      final existingFingerprints = <String>{};
+      for (final s in _allSongs) {
+        existingFingerprints.add(s.canonicalFingerprint);
+      }
+
+      for (final s in fetchedSongs) {
+        if (!existingFingerprints.contains(s.canonicalFingerprint)) {
+          existingFingerprints.add(s.canonicalFingerprint);
+          _allSongs.add(s);
+          _decadeShards.putIfAbsent('${s.language.toLowerCase()}_${s.decade}', () => []).add(s);
+          _decadeShards.putIfAbsent(s.decade, () => []).add(s);
+          newlyAddedCount++;
+        }
+      }
+
+      // Also merge live slice from iTunes public open catalog
+      try {
+        final live = await OpenCatalogService.instance.fetchLiveCatalogSlice(language: language);
+        for (final s in live) {
+          if (!existingFingerprints.contains(s.canonicalFingerprint)) {
+            existingFingerprints.add(s.canonicalFingerprint);
+            _allSongs.add(s);
+            _decadeShards.putIfAbsent('${s.language.toLowerCase()}_${s.decade}', () => []).add(s);
+            _decadeShards.putIfAbsent(s.decade, () => []).add(s);
+            newlyAddedCount++;
+          }
+        }
+      } catch (_) {}
+
+      // 5. Memory Safety Cap: If active songs exceed maxMemoryCap (e.g. 5,000),
+      // prune the lowest scoring songs to keep RAM strictly under 8–10 MB.
+      if (_allSongs.length > maxMemoryCap) {
+        _allSongs.sort((a, b) {
+          final scoreA = activeProfiler.computeSongScore(a) + (a.popularity / 200.0);
+          final scoreB = activeProfiler.computeSongScore(b) + (b.popularity / 200.0);
+          return scoreB.compareTo(scoreA);
+        });
+        _allSongs = _allSongs.take(maxMemoryCap).toList();
+
+        // Rebuild decade shards with pruned set
+        _decadeShards.clear();
+        for (final s in _allSongs) {
+          _decadeShards.putIfAbsent('${s.language.toLowerCase()}_${s.decade}', () => []).add(s);
+          _decadeShards.putIfAbsent(s.decade, () => []).add(s);
         }
       }
     } finally {
       client.close();
     }
 
-    // Also fetch live slice from OpenCatalogService
-    try {
-      final liveSongs = await OpenCatalogService.instance.fetchLiveCatalogSlice(language: language);
-      if (liveSongs.isNotEmpty) {
-        final existingIds = _allSongs.map((s) => s.id).toSet();
-        for (final s in liveSongs) {
-          if (s.isValidSong && !existingIds.contains(s.id)) {
-            _allSongs.add(s);
-            existingIds.add(s.id);
-            _decadeShards.putIfAbsent('${s.language.toLowerCase()}_${s.decade}', () => []).add(s);
-            _decadeShards.putIfAbsent(s.decade, () => []).add(s);
-            updatedAny = true;
-          }
-        }
-      }
-    } catch (_) {}
+    return newlyAddedCount;
+  }
 
-    if (updatedAny) {
-      final seen = <String>{};
-      final combined = <TeluguSong>[];
-      for (final list in _decadeShards.values) {
-        for (final s in list) {
-          if (!seen.contains(s.id)) {
-            seen.add(s.id);
-            combined.add(s);
-          }
-        }
-      }
-      for (final s in _allSongs) {
-        if (!seen.contains(s.id)) {
-          seen.add(s.id);
-          combined.add(s);
-        }
-      }
-      _allSongs = combined;
-    }
+  /// Asynchronously fetches sharded JSON files over HTTPS from GitHub with ETag & Last-Modified caching
+  Future<void> refreshFromCloud({String language = 'all'}) async {
+    await fetchDnaTunedSlice(
+      profiler: TasteProfiler.instance,
+      language: language,
+    );
   }
 
   /// Load next page of live songs as the user scrolls

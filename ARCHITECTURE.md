@@ -484,6 +484,26 @@ Mobile applications require tight integration with the Android OS lifecycle (For
 
 ---
 
-## 9. License
+## 9. Zero-Placeholder Policy & Deep Music Tagger (CRNN) Architecture
+
+### 9.1 Absolute Prohibition of Placeholders, Fallbacks & Seeded Names
+1. **Zero Placeholder Invariant**: No synthetic tokens (`"Cinema Track"`, `"Cinema Composer"`, `"Unknown Song"`), citation fragments (`"10 years of..."`, `"21 Years of..."`), dates (`"Feb"`, `"May"`, `"SEP"`), numbers (`"10"`, `"21"`), or seeded mock strings are tolerated in any layer of the application.
+2. **Raw Data Invariant**: All catalog songs and streaming requests must be populated with 100% authentic title, movie, composer, singer, year, and language attributes derived directly from verified discographies.
+3. **Strict Validation Pipeline**: Any track record that fails strict real-title validation or contains news/citation patterns is automatically rejected and purged at the sharding and ingest boundaries.
+
+### 9.2 CRNN Deep-Music-Tagger Integration (`kristijanbartol/Deep-Music-Tagger`)
+Following the proven neural architecture of **`kristijanbartol/Deep-Music-Tagger`**, musical classification in Chitauri processes audio signals through a multi-stage deep learning pipeline:
+* **Audio Preprocessing & Mel-Spectrogram Extraction**:
+  * Audio is resampled and converted to mono.
+  * Short-Time Fourier Transform (STFT) with Hann windowing is computed.
+  * Transformed to log-amplitude Mel-filterbanks (96/128 Mel bands across 0–8000 Hz) to represent psychoacoustic frequency distribution.
+* **Convolutional Recurrent Neural Network (CRNN) Pipeline**:
+  * **2D CNN Feature Extractors**: 4 sequential `Conv2D` blocks with Batch Normalization, `ELU` activation, and `MaxPooling2D` compress spectral energy into high-level timbral and textural feature maps.
+  * **RNN Temporal Sequence Modeling**: Stacked bidirectional `GRU` or `LSTM` layers process time-series frame vectors to model rhythm pulse, melodic contours, dynamic transitions, and cadence over musical time.
+  * **Dense Projection & Multi-Label Classification**: Dense linear layers with Softmax/Sigmoid activations predict genre distributions and assign deterministic Rhythm-DNA vectors (`tempoBucket`, `vibeCategory`, `instrumentation`, `energyLevel`, and `harmonicMood`).
+
+---
+
+## 10. License
 
 This system architecture is licensed under the **GNU General Public License v3.0**. See the [LICENSE](LICENSE) file for details.

@@ -195,6 +195,10 @@ class OpenCatalogService {
     final trackName = item['trackName']?.toString().trim();
     final artistName = item['artistName']?.toString().trim() ?? '';
     if (trackId == null || trackName == null || trackName.isEmpty || artistName.isEmpty) return null;
+    if (trackName.length <= 2 || trackName.length > 65) return null;
+    if (RegExp(r'\b(top\s*\d+|\d+\s*years?|\d+\s*biggest|interview|trailer|teaser|review|box\s*office|re-release|remembers?)\b', caseSensitive: false).hasMatch(trackName)) {
+      return null;
+    }
 
     final rawCollection = item['collectionName']?.toString() ?? '';
     final cleanCollection = rawCollection
@@ -255,9 +259,7 @@ class OpenCatalogService {
       title: trackName,
       movie: cleanCollection.isNotEmpty
           ? cleanCollection
-          : (lang == 'english'
-              ? 'Global Single'
-              : (lang.isNotEmpty ? '${lang[0].toUpperCase()}${lang.substring(1)} Track' : 'Cinema Track')),
+          : (rawCollection.isNotEmpty ? rawCollection : trackName),
       year: year,
       decade: decade,
       composer: singers.isNotEmpty ? singers.first : artistName,

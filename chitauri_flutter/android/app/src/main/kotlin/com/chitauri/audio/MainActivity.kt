@@ -227,10 +227,10 @@ class MainActivity: FlutterActivity() {
                                     addOption("-J")
                                     addOption("--no-check-certificates")
                                     addOption("--user-agent", userAgent)
+                                    addOption("--extractor-args", "youtube:player_client=android,mweb")
                                     if (cookies.isNotEmpty()) {
                                         addOption("--add-header", "Cookie: $cookies")
                                     }
-                                    addOption("--extractor-args", "youtube:player_client=android,ios;player_skip=webpage,configs")
                                 }
                                 val response = YoutubeDL.getInstance().execute(request)
                                 val jsonOut = response.out
@@ -378,11 +378,8 @@ class MainActivity: FlutterActivity() {
                                     addOption("--concurrent-fragments", "4")
                                     if (!isYtSearch) {
                                         addOption("--user-agent", userAgent)
-                                        if (cookies.isNotEmpty()) {
-                                            addOption("--add-header", "Cookie: $cookies")
-                                        }
                                     }
-                                    addOption("--extractor-args", "youtube:player_client=android,ios;player_skip=webpage,configs")
+                                    addOption("--extractor-args", "youtube:player_client=android,mweb")
 
                                     if (isYtSearch) {
                                         addOption("--max-downloads", "1")
@@ -404,7 +401,9 @@ class MainActivity: FlutterActivity() {
                                         addOption("--audio-format", "mp3")
                                         addOption("--postprocessor-args", "ffmpeg:-threads 4 -b:a 128k -compression_level 9 -write_xing 1")
                                     } else {
-                                        addOption("-f", "140/ba[ext=m4a]/ba")
+                                        addOption("-f", "140/ba[ext=m4a]/ba/b")
+                                        addOption("-x")
+                                        addOption("--audio-format", "m4a")
                                     }
                                     if (!isYtSearch) {
                                         addOption("--no-playlist")

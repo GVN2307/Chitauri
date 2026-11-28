@@ -1,254 +1,694 @@
 {
-  "version": "4.1.0",
-  "generated_at": "2026-10-30T08:36:00.290792+00:00",
-  "total_songs": 29007,
+  "version": "4.2.0",
+  "generated_at": "2026-11-27T06:58:16.141075+00:00",
+  "total_songs": 5263,
   "languages": [
-    "telugu",
-    "tamil",
-    "malayalam",
+    "hindi",
     "kannada",
-    "hindi"
+    "malayalam",
+    "tamil",
+    "telugu"
   ],
   "shards": {
     "hindi_1970s": {
       "file": "hindi_1970s.json",
+      "type": "decade_shard",
       "language": "hindi",
       "decade": "1970s",
-      "count": 932,
-      "size_kb": 312.1,
-      "sha256_short": "16dabe3ac2fa"
+      "count": 137,
+      "size_kb": 84.0,
+      "sha256_short": "9543d7290b20",
+      "top_composers": [
+        "R. D. Burman",
+        "Laxmikant-Pyarelal",
+        "Kalyanji-Anandji",
+        "Kalyanji–Anandji",
+        "S. D. Burman"
+      ]
     },
     "hindi_1980s": {
       "file": "hindi_1980s.json",
+      "type": "decade_shard",
       "language": "hindi",
       "decade": "1980s",
-      "count": 1294,
-      "size_kb": 429.9,
-      "sha256_short": "2702cc945b9e"
+      "count": 121,
+      "size_kb": 68.2,
+      "sha256_short": "aec237fdd522",
+      "top_composers": [
+        "Hariprasad Chaurasia",
+        "Laxmikant-Pyarelal",
+        "Bappi Lahiri",
+        "R. D. Burman",
+        "Shiv-Hari"
+      ]
     },
     "hindi_1990s": {
       "file": "hindi_1990s.json",
+      "type": "decade_shard",
       "language": "hindi",
       "decade": "1990s",
-      "count": 1147,
-      "size_kb": 379.0,
-      "sha256_short": "c2b6eae9b07c"
+      "count": 184,
+      "size_kb": 112.0,
+      "sha256_short": "9a0428483c3c",
+      "top_composers": [
+        "Raam Laxman",
+        "Nadeem-Shravan",
+        "Anu Malik",
+        "Anand-Milind",
+        "A. R. Rahman"
+      ]
     },
     "hindi_2000s": {
       "file": "hindi_2000s.json",
+      "type": "decade_shard",
       "language": "hindi",
       "decade": "2000s",
-      "count": 1314,
-      "size_kb": 437.7,
-      "sha256_short": "8858134bb148"
+      "count": 811,
+      "size_kb": 441.9,
+      "sha256_short": "7171b5173732",
+      "top_composers": [
+        "Rajesh Roshan",
+        "Salim-Sulaiman",
+        "Jatin–Lalit",
+        "Pritam Chakraborty",
+        "A. R. Rahman"
+      ]
     },
     "hindi_2010s": {
       "file": "hindi_2010s.json",
+      "type": "decade_shard",
       "language": "hindi",
       "decade": "2010s",
-      "count": 2056,
-      "size_kb": 685.0,
-      "sha256_short": "b02ce1142f16"
+      "count": 154,
+      "size_kb": 78.8,
+      "sha256_short": "de7b2a2cad96",
+      "top_composers": [
+        "Mithoon",
+        "Pritam",
+        "A. R. Rahman",
+        "Vishal–Shekhar",
+        "Shankar-Ehsaan-Loy"
+      ]
     },
     "hindi_2020s": {
       "file": "hindi_2020s.json",
+      "type": "decade_shard",
       "language": "hindi",
       "decade": "2020s",
-      "count": 972,
-      "size_kb": 320.0,
-      "sha256_short": "29f79ca9c13d"
+      "count": 82,
+      "size_kb": 43.2,
+      "sha256_short": "a240c9f2310a",
+      "top_composers": [
+        "Pritam",
+        "A. R. Rahman",
+        "Sachin-Jigar",
+        "Vishal-Shekhar",
+        "Devi Sri Prasad"
+      ]
     },
     "kannada_1970s": {
       "file": "kannada_1970s.json",
+      "type": "decade_shard",
       "language": "kannada",
       "decade": "1970s",
-      "count": 342,
-      "size_kb": 116.4,
-      "sha256_short": "86c6b26a646b"
+      "count": 95,
+      "size_kb": 48.8,
+      "sha256_short": "764714d657b1",
+      "top_composers": [
+        "Rajan-Nagendra",
+        "Vijaya Bhaskar",
+        "G. K. Venkatesh",
+        "Upendra Kumar",
+        "T. G. Lingappa"
+      ]
     },
     "kannada_1980s": {
       "file": "kannada_1980s.json",
+      "type": "decade_shard",
       "language": "kannada",
       "decade": "1980s",
-      "count": 546,
-      "size_kb": 185.4,
-      "sha256_short": "9bbb6fa04a8d"
+      "count": 80,
+      "size_kb": 42.8,
+      "sha256_short": "4ea9d35ed61e",
+      "top_composers": [
+        "Hamsalekha",
+        "M. Ranga Rao",
+        "Ilaiyaraaja",
+        "Rajan-Nagendra",
+        "Chellapilla Satyam"
+      ]
     },
     "kannada_1990s": {
       "file": "kannada_1990s.json",
+      "type": "decade_shard",
       "language": "kannada",
       "decade": "1990s",
-      "count": 666,
-      "size_kb": 223.9,
-      "sha256_short": "e505c21164a1"
+      "count": 76,
+      "size_kb": 39.1,
+      "sha256_short": "5cee65abf989",
+      "top_composers": [
+        "Hamsalekha",
+        "V. Manohar",
+        "Upendra Kumar",
+        "Ilaiyaraaja",
+        "Gurukiran"
+      ]
     },
     "kannada_2000s": {
       "file": "kannada_2000s.json",
+      "type": "decade_shard",
       "language": "kannada",
       "decade": "2000s",
-      "count": 978,
-      "size_kb": 321.9,
-      "sha256_short": "5ac1de78703d"
+      "count": 109,
+      "size_kb": 53.9,
+      "sha256_short": "0be93f45f6e9",
+      "top_composers": [
+        "Hamsalekha",
+        "Gurukiran",
+        "Mano Murthy",
+        "V. Harikrishna",
+        "Sadhu Kokila"
+      ]
     },
     "kannada_2010s": {
       "file": "kannada_2010s.json",
+      "type": "decade_shard",
       "language": "kannada",
       "decade": "2010s",
-      "count": 1644,
-      "size_kb": 541.6,
-      "sha256_short": "378cd28de3dd"
+      "count": 152,
+      "size_kb": 74.9,
+      "sha256_short": "70f1c1158bb9",
+      "top_composers": [
+        "V. Harikrishna",
+        "Arjun Janya",
+        "Jassie Gift",
+        "Sandeep Chowta",
+        "B. Ajaneesh Loknath"
+      ]
     },
     "kannada_2020s": {
       "file": "kannada_2020s.json",
+      "type": "decade_shard",
       "language": "kannada",
       "decade": "2020s",
-      "count": 153,
-      "size_kb": 50.8,
-      "sha256_short": "86e6445f946b"
+      "count": 61,
+      "size_kb": 31.4,
+      "sha256_short": "7de70926b54f",
+      "top_composers": [
+        "B. Ajaneesh Loknath",
+        "Charan Raj",
+        "Arjun Janya",
+        "Ravi Basrur",
+        "Vasuki Vaibhav"
+      ]
     },
     "malayalam_1970s": {
       "file": "malayalam_1970s.json",
+      "type": "decade_shard",
       "language": "malayalam",
       "decade": "1970s",
-      "count": 914,
-      "size_kb": 308.6,
-      "sha256_short": "f7aa5f6fe647"
+      "count": 113,
+      "size_kb": 57.3,
+      "sha256_short": "5444ce3e8d65",
+      "top_composers": [
+        "G. Devarajan",
+        "M. K. Arjunan",
+        "Salil Chowdhury",
+        "A. T. Ummer",
+        "M. S. Viswanathan"
+      ]
     },
     "malayalam_1980s": {
       "file": "malayalam_1980s.json",
+      "type": "decade_shard",
       "language": "malayalam",
       "decade": "1980s",
-      "count": 1159,
-      "size_kb": 390.2,
-      "sha256_short": "f4531a915d3a"
+      "count": 144,
+      "size_kb": 71.6,
+      "sha256_short": "0b885c2daf69",
+      "top_composers": [
+        "Shyam",
+        "Johnson",
+        "Jerry Amaldev",
+        "Bombay Ravi",
+        "M. B. Sreenivasan"
+      ]
     },
     "malayalam_1990s": {
       "file": "malayalam_1990s.json",
+      "type": "decade_shard",
       "language": "malayalam",
       "decade": "1990s",
-      "count": 891,
-      "size_kb": 302.2,
-      "sha256_short": "a8d79cc217d0"
+      "count": 189,
+      "size_kb": 96.7,
+      "sha256_short": "514b96c91087",
+      "top_composers": [
+        "Ouseppachan",
+        "Raveendran",
+        "M. G. Radhakrishnan",
+        "Johnson",
+        "S. P. Venkatesh"
+      ]
     },
     "malayalam_2000s": {
       "file": "malayalam_2000s.json",
+      "type": "decade_shard",
       "language": "malayalam",
       "decade": "2000s",
-      "count": 758,
-      "size_kb": 256.3,
-      "sha256_short": "851aafcdd171"
+      "count": 205,
+      "size_kb": 103.3,
+      "sha256_short": "646a6788c039",
+      "top_composers": [
+        "M. G. Radhakrishnan",
+        "Alex Paul",
+        "Vidyasagar",
+        "Ilaiyaraaja",
+        "Mohan Sithara"
+      ]
     },
     "malayalam_2010s": {
       "file": "malayalam_2010s.json",
+      "type": "decade_shard",
       "language": "malayalam",
       "decade": "2010s",
-      "count": 1378,
-      "size_kb": 464.3,
-      "sha256_short": "21f4c072746f"
+      "count": 150,
+      "size_kb": 77.6,
+      "sha256_short": "9045b69e23cb",
+      "top_composers": [
+        "Prashant Pillai",
+        "Gopi Sundar",
+        "Shaan Rahman",
+        "Ouseppachan",
+        "M. Jayachandran"
+      ]
     },
     "malayalam_2020s": {
       "file": "malayalam_2020s.json",
+      "type": "decade_shard",
       "language": "malayalam",
       "decade": "2020s",
-      "count": 223,
-      "size_kb": 74.7,
-      "sha256_short": "24934e66781c"
+      "count": 75,
+      "size_kb": 40.0,
+      "sha256_short": "8080bdf78624",
+      "top_composers": [
+        "Sushin Shyam",
+        "Jakes Bejoy",
+        "Hesham Abdul Wahab",
+        "Vishnu Vijay",
+        "A. R. Rahman"
+      ]
     },
     "tamil_1970s": {
       "file": "tamil_1970s.json",
+      "type": "decade_shard",
       "language": "tamil",
       "decade": "1970s",
-      "count": 417,
-      "size_kb": 143.8,
-      "sha256_short": "7be3c9a1f606"
+      "count": 78,
+      "size_kb": 42.5,
+      "sha256_short": "581b80e341a8",
+      "top_composers": [
+        "Ilaiyaraaja",
+        "M. S. Viswanathan",
+        "K. V. Mahadevan",
+        "V. Kumar"
+      ]
     },
     "tamil_1980s": {
       "file": "tamil_1980s.json",
+      "type": "decade_shard",
       "language": "tamil",
       "decade": "1980s",
-      "count": 693,
-      "size_kb": 235.7,
-      "sha256_short": "851ae06a952f"
+      "count": 84,
+      "size_kb": 44.1,
+      "sha256_short": "d49e5e928b1b",
+      "top_composers": [
+        "Ilaiyaraaja",
+        "T. Rajendar",
+        "Shankar-Ganesh"
+      ]
     },
     "tamil_1990s": {
       "file": "tamil_1990s.json",
+      "type": "decade_shard",
       "language": "tamil",
       "decade": "1990s",
-      "count": 1156,
-      "size_kb": 377.2,
-      "sha256_short": "70d628a46436"
+      "count": 260,
+      "size_kb": 129.3,
+      "sha256_short": "e0b9e3007903",
+      "top_composers": [
+        "A. R. Rahman",
+        "Deva",
+        "Ilaiyaraaja",
+        "Mahesh Mahadevan",
+        "S. A. Rajkumar"
+      ]
     },
     "tamil_2000s": {
       "file": "tamil_2000s.json",
+      "type": "decade_shard",
       "language": "tamil",
       "decade": "2000s",
-      "count": 1255,
-      "size_kb": 407.2,
-      "sha256_short": "90ca0b1d87d5"
+      "count": 354,
+      "size_kb": 176.4,
+      "sha256_short": "cfa4c99900b2",
+      "top_composers": [
+        "Harris Jayaraj",
+        "Vidyasagar",
+        "A. R. Rahman",
+        "Yuvan Shankar Raja",
+        "Ilaiyaraaja"
+      ]
     },
     "tamil_2010s": {
       "file": "tamil_2010s.json",
+      "type": "decade_shard",
       "language": "tamil",
       "decade": "2010s",
-      "count": 2187,
-      "size_kb": 725.7,
-      "sha256_short": "561c35593d7f"
+      "count": 129,
+      "size_kb": 68.2,
+      "sha256_short": "e7155f7175a4",
+      "top_composers": [
+        "Yuvan Shankar Raja",
+        "A. R. Rahman",
+        "Anirudh Ravichander",
+        "Santhosh Narayanan",
+        "G. V. Prakash Kumar"
+      ]
     },
     "tamil_2020s": {
       "file": "tamil_2020s.json",
+      "type": "decade_shard",
       "language": "tamil",
       "decade": "2020s",
-      "count": 623,
-      "size_kb": 205.3,
-      "sha256_short": "43b33d5c4062"
+      "count": 90,
+      "size_kb": 50.5,
+      "sha256_short": "2bf47fbe40c2",
+      "top_composers": [
+        "Anirudh Ravichander",
+        "A. R. Rahman",
+        "G. V. Prakash Kumar",
+        "Santhosh Narayanan",
+        "Sean Roldan"
+      ]
     },
     "telugu_1970s": {
       "file": "telugu_1970s.json",
+      "type": "decade_shard",
       "language": "telugu",
       "decade": "1970s",
-      "count": 435,
-      "size_kb": 150.5,
-      "sha256_short": "64106458345a"
+      "count": 64,
+      "size_kb": 36.1,
+      "sha256_short": "df1832c65195",
+      "top_composers": [
+        "M. S. Viswanathan",
+        "Pendyala Nageswara Rao",
+        "K. Chakravarthy",
+        "K. V. Mahadevan",
+        "Chellapilla Satyam"
+      ]
     },
     "telugu_1980s": {
       "file": "telugu_1980s.json",
+      "type": "decade_shard",
       "language": "telugu",
       "decade": "1980s",
-      "count": 773,
-      "size_kb": 265.5,
-      "sha256_short": "a0fa7df106cc"
+      "count": 132,
+      "size_kb": 74.0,
+      "sha256_short": "9df9934ba3a1",
+      "top_composers": [
+        "Ilaiyaraaja",
+        "K. Chakravarthy",
+        "K. V. Mahadevan",
+        "Raj-Koti",
+        "Ramesh Naidu"
+      ]
     },
     "telugu_1990s": {
       "file": "telugu_1990s.json",
+      "type": "decade_shard",
       "language": "telugu",
       "decade": "1990s",
-      "count": 563,
-      "size_kb": 190.4,
-      "sha256_short": "cf77e08daabe"
+      "count": 251,
+      "size_kb": 135.8,
+      "sha256_short": "ac538da0130e",
+      "top_composers": [
+        "M. M. Keeravani",
+        "Raj-Koti",
+        "Mani Sharma",
+        "Saluri Koteswara Rao",
+        "Ilaiyaraaja"
+      ]
     },
     "telugu_2000s": {
       "file": "telugu_2000s.json",
+      "type": "decade_shard",
       "language": "telugu",
       "decade": "2000s",
-      "count": 1090,
-      "size_kb": 357.3,
-      "sha256_short": "4ff4c4d335b4"
+      "count": 460,
+      "size_kb": 242.0,
+      "sha256_short": "d07ce362db1a",
+      "top_composers": [
+        "Mani Sharma",
+        "Devi Sri Prasad",
+        "M. M. Keeravani",
+        "Saluri Koteswara Rao",
+        "Mickey J. Meyer"
+      ]
     },
     "telugu_2010s": {
       "file": "telugu_2010s.json",
+      "type": "decade_shard",
       "language": "telugu",
       "decade": "2010s",
-      "count": 1470,
-      "size_kb": 487.5,
-      "sha256_short": "f5eb9c92b80b"
+      "count": 287,
+      "size_kb": 155.0,
+      "sha256_short": "3a86be33c944",
+      "top_composers": [
+        "S. Thaman",
+        "Devi Sri Prasad",
+        "Ilaiyaraaja",
+        "M. M. Keeravani",
+        "Thaman S"
+      ]
     },
     "telugu_2020s": {
       "file": "telugu_2020s.json",
+      "type": "decade_shard",
       "language": "telugu",
       "decade": "2020s",
-      "count": 978,
-      "size_kb": 329.6,
-      "sha256_short": "d44028f1db8d"
+      "count": 136,
+      "size_kb": 77.6,
+      "sha256_short": "d09659fe9618",
+      "top_composers": [
+        "Thaman S",
+        "Devi Sri Prasad",
+        "Santhosh Narayanan",
+        "Hesham Abdul Wahab",
+        "Bheems Ceciroleo"
+      ]
+    },
+    "dna_breezy_melody_part1": {
+      "file": "dna_cluster_breezy_melody_part1.json",
+      "type": "dna_cluster",
+      "language": "all",
+      "vibe_category": "Breezy Melody",
+      "count": 1200,
+      "size_kb": 651.0,
+      "sha256_short": "8579cfcee1a2",
+      "top_composers": [
+        "A. R. Rahman",
+        "Ilaiyaraaja",
+        "Pritam",
+        "Harris Jayaraj",
+        "R. D. Burman"
+      ]
+    },
+    "dna_breezy_melody_part2": {
+      "file": "dna_cluster_breezy_melody_part2.json",
+      "type": "dna_cluster",
+      "language": "all",
+      "vibe_category": "Breezy Melody",
+      "count": 1200,
+      "size_kb": 658.1,
+      "sha256_short": "a5e75ba02bdf",
+      "top_composers": [
+        "Pritam Chakraborty",
+        "Jatin–Lalit",
+        "Ilaiyaraaja",
+        "Salim-Sulaiman",
+        "Anu Malik"
+      ]
+    },
+    "dna_breezy_melody_part3": {
+      "file": "dna_cluster_breezy_melody_part3.json",
+      "type": "dna_cluster",
+      "language": "all",
+      "vibe_category": "Breezy Melody",
+      "count": 1200,
+      "size_kb": 584.2,
+      "sha256_short": "973eab4e2745",
+      "top_composers": [
+        "Rajesh Roshan",
+        "A. R. Rahman",
+        "Vidyasagar",
+        "Harris Jayaraj",
+        "Ilaiyaraaja"
+      ]
+    },
+    "dna_breezy_melody_part4": {
+      "file": "dna_cluster_breezy_melody_part4.json",
+      "type": "dna_cluster",
+      "language": "all",
+      "vibe_category": "Breezy Melody",
+      "count": 755,
+      "size_kb": 392.5,
+      "sha256_short": "75f34b67cefd",
+      "top_composers": [
+        "S. Thaman",
+        "Ilaiyaraaja",
+        "M. M. Keeravani",
+        "Saluri Koteswara Rao",
+        "Mani Sharma"
+      ]
+    },
+    "dna_chill_lofi": {
+      "file": "dna_cluster_chill_lofi.json",
+      "type": "dna_cluster",
+      "language": "all",
+      "vibe_category": "Chill / Late Night",
+      "count": 14,
+      "size_kb": 7.5,
+      "sha256_short": "23ccc5bb43bd",
+      "top_composers": [
+        "Rajesh Roshan",
+        "Mani Sharma",
+        "S. D. Burman",
+        "Sean Roldan",
+        "Alex Paul"
+      ]
+    },
+    "dna_classical": {
+      "file": "dna_cluster_classical.json",
+      "type": "dna_cluster",
+      "language": "all",
+      "vibe_category": "Classical / Soulful",
+      "count": 242,
+      "size_kb": 137.1,
+      "sha256_short": "3f3120dc5f3b",
+      "top_composers": [
+        "Ilaiyaraaja",
+        "M. M. Keeravani",
+        "Raveendran",
+        "K. V. Mahadevan",
+        "G. Devarajan"
+      ]
+    },
+    "dna_pathos": {
+      "file": "dna_cluster_pathos.json",
+      "type": "dna_cluster",
+      "language": "all",
+      "vibe_category": "Deep Pathos / Heartbreak",
+      "count": 11,
+      "size_kb": 6.1,
+      "sha256_short": "9e3f5f6cb95f",
+      "top_composers": [
+        "Bombay Ravi",
+        "Kalyanji-Anandji",
+        "Mano Murthy",
+        "G. K. Venkatesh",
+        "L. Vaidyanathan"
+      ]
+    },
+    "dna_mass_folk": {
+      "file": "dna_cluster_mass_folk.json",
+      "type": "dna_cluster",
+      "language": "all",
+      "vibe_category": "High-Energy Mass / Folk",
+      "count": 607,
+      "size_kb": 342.1,
+      "sha256_short": "ab7fa4dda141",
+      "top_composers": [
+        "Anirudh Ravichander",
+        "Devi Sri Prasad",
+        "Thaman S",
+        "Laxmikant-Pyarelal",
+        "R. D. Burman"
+      ]
+    },
+    "dna_upbeat_groove": {
+      "file": "dna_cluster_upbeat_groove.json",
+      "type": "dna_cluster",
+      "language": "all",
+      "vibe_category": "Upbeat / Groove",
+      "count": 34,
+      "size_kb": 18.4,
+      "sha256_short": "14dc54258c8b",
+      "top_composers": [
+        "Bappi Lahiri",
+        "Rajesh Roshan",
+        "Deva",
+        "Thaman S",
+        "Yuvan Shankar Raja"
+      ]
+    }
+  },
+  "clusters": {
+    "Breezy Melody": {
+      "vibe_category": "Breezy Melody",
+      "slug": "breezy_melody",
+      "shards": [
+        "dna_cluster_breezy_melody_part1.json",
+        "dna_cluster_breezy_melody_part2.json",
+        "dna_cluster_breezy_melody_part3.json",
+        "dna_cluster_breezy_melody_part4.json"
+      ],
+      "total_tracks": 4355,
+      "primary_tempo": "Mid-Groove (85–115 BPM)"
+    },
+    "Chill / Late Night": {
+      "vibe_category": "Chill / Late Night",
+      "slug": "chill_lofi",
+      "shards": [
+        "dna_cluster_chill_lofi.json"
+      ],
+      "total_tracks": 14,
+      "primary_tempo": "Slow (<85 BPM)"
+    },
+    "Classical / Soulful": {
+      "vibe_category": "Classical / Soulful",
+      "slug": "classical",
+      "shards": [
+        "dna_cluster_classical.json"
+      ],
+      "total_tracks": 242,
+      "primary_tempo": "Mid-Groove (85–115 BPM)"
+    },
+    "Deep Pathos / Heartbreak": {
+      "vibe_category": "Deep Pathos / Heartbreak",
+      "slug": "pathos",
+      "shards": [
+        "dna_cluster_pathos.json"
+      ],
+      "total_tracks": 11,
+      "primary_tempo": "Slow (<85 BPM)"
+    },
+    "High-Energy Mass / Folk": {
+      "vibe_category": "High-Energy Mass / Folk",
+      "slug": "mass_folk",
+      "shards": [
+        "dna_cluster_mass_folk.json"
+      ],
+      "total_tracks": 607,
+      "primary_tempo": "High-Tempo/Mass (>135 BPM)"
+    },
+    "Upbeat / Groove": {
+      "vibe_category": "Upbeat / Groove",
+      "slug": "upbeat_groove",
+      "shards": [
+        "dna_cluster_upbeat_groove.json"
+      ],
+      "total_tracks": 34,
+      "primary_tempo": "Upbeat (115–135 BPM)"
     }
   }
 }

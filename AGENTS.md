@@ -52,21 +52,22 @@ This document establishes the multi-agent governance model for developing, audit
 
 ---
 
-## 2. Review & Approval Hierarchy
+## 3. Strict Invariant: Zero Placeholders, Zero Hardcoded Fallbacks & Pure Raw Data Flow
 
-```mermaid
-flowchart TD
-    Architect["Lead Architect<br>(agent:lead-architect)"]
-    Storage["Storage & Security Guard<br>(agent:storage-guard)"]
-    Desktop["Windows Desktop Specialist<br>(agent:desktop-specialist)"]
-    Mobile["Android Mobile Engineer<br>(agent:mobile-engineer)"]
-    Audio["Core Systems & Audio Engineer<br>(agent:audio-systems-engineer)"]
+> **CRITICAL ARCHITECTURAL MANDATE:** No placeholders, seeded mock titles, dummy fallbacks, or synthetic dummy metadata are permitted anywhere in this repository or in the runtime application. Only verified, raw, authentic data must flow through every layer of Chitauri.
 
-    Architect -->|"Architecture Governance & Code Review"| Storage
-    Architect -->|"Desktop Application Release Gates"| Desktop
-    Architect -->|"Android Native & APK Validation"| Mobile
-    
-    Storage -->|"Storage Isolation Invariants"| Audio
-    Desktop -->|"REST API & Desktop State Parity"| Audio
-    Mobile -->|"MethodChannel State Synchronization"| Audio
-```
+1. **Strict Prohibition of Synthetic Placeholders**:
+   * No titles like `"Cinema Track"`, `"Cinema Composer"`, `"Title Song"`, `"Unknown Song"`, or fabricated artist names.
+   * No citation strings, news headlines, or listicles (e.g., `"10 things you didn't know"`, `"21 Years of..."`, `"before you die"`, dates like `"Feb"`, `"May"`, `"SEP"`, or single numbers).
+   * Any catalog entry failing strict schema validation or containing placeholder tokens must be permanently purged at the ingestion/sharding layer.
+
+2. **Pure Raw Data Invariant**:
+   * All tracks must originate from authentic discography registries (Wikidata, Wikipedia tracklists, MusicBrainz, IMDb, official album releases).
+   * Dynamic search queries, audio resolution, and media playback must derive purely from authentic track attributes (`song.language`, `song.movie`, `song.composer`) without hardcoded language assumptions or static fallbacks.
+
+3. **Acoustic & Genre Classification (CRNN Deep-Music-Tagger Reference)**:
+   * Musical tune classification and Rhythm-DNA categorization must adhere to the **`kristijanbartol/Deep-Music-Tagger`** architecture:
+     * **Mel-Spectrogram Feature Extraction**: Transform raw audio waveforms into time-frequency Mel-spectrogram energy representations (log-magnitude Mel filterbanks across 96/128 frequency bins).
+     * **Convolutional Recurrent Neural Network (CRNN)**: Combine 2D Convolutional layers (capturing timbral and harmonic frequency textures) with Recurrent layers (GRU/LSTM modeling temporal rhythm pulse and song progression) followed by dense genre projection.
+     * **Rhythm-DNA Attributes**: Classify `tempoBucket`, `vibeCategory`, `instrumentation`, `energyLevel`, and `harmonicMood` from real acoustic spectrogram features.
+

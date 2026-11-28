@@ -1,6257 +1,1592 @@
 [
   {
-    "id": "tam_1972_deivam_102",
-    "title": "Deivam (Original Soundtrack)",
-    "movie": "Deivam",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_needhi_464",
-    "title": "Needhi (Original Soundtrack)",
-    "movie": "Needhi",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_anbeaaruyire_008",
-    "title": "Anbe Aaruyire (Original Soundtrack)",
-    "movie": "Anbe Aaruyire",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 97,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_drsiva_1125",
-    "title": "Dr. Siva (Original Soundtrack)",
-    "movie": "Dr. Siva",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 97,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_enkelvikkuennabathil_248",
-    "title": "En Kelvikku Enna Bathil (Original Soundtrack)",
-    "movie": "En Kelvikku Enna Bathil",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_babu_132",
-    "title": "Babu (Original Soundtrack)",
-    "movie": "Babu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_pearlinthesnail_199",
-    "title": "Pearl in the snail (Original Soundtrack)",
-    "movie": "Pearl in the snail",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_alaigal_326",
-    "title": "Alaigal (Original Soundtrack)",
-    "movie": "Alaigal",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_rajarajacholan_1056",
-    "title": "Rajaraja Cholan (Original Soundtrack)",
-    "movie": "Rajaraja Cholan",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_thangapathakkam_395",
-    "title": "Thanga Pathakkam (Original Soundtrack)",
-    "movie": "Thanga Pathakkam",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 96,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_paruvakaalam_1000",
-    "title": "Paruva Kaalam (Original Soundtrack)",
-    "movie": "Paruva Kaalam",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 96,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_bhadrakali_088",
-    "title": "Bhadrakali (Original Soundtrack)",
-    "movie": "Bhadrakali",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 96,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_puthiyavaarpugal_1045",
-    "title": "Puthiya Vaarpugal (Original Soundtrack)",
-    "movie": "Puthiya Vaarpugal",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_noolveli_1074",
-    "title": "Nool Veli (Original Soundtrack)",
-    "movie": "Nool Veli",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_kasturithilakam_855",
-    "title": "Kasturi Thilakam (Original Soundtrack)",
-    "movie": "Kasturi Thilakam",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "V. S. Narasimhan",
-    "singers": [
-      "V. S. Narasimhan"
-    ],
-    "mood": "Romantic",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_agathiyar_640",
-    "title": "Agathiyar (Original Soundtrack)",
-    "movie": "Agathiyar",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_avasarakalyanam_1103",
-    "title": "Avasara Kalyanam (Original Soundtrack)",
-    "movie": "Avasara Kalyanam",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Thiruthuraipoondi Radhakrishnan Pappa",
-    "singers": [
-      "Thiruthuraipoondi Radhakrishnan Pappa"
-    ],
-    "mood": "Romantic",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_gangagowri_489",
-    "title": "Ganga Gowri (Original Soundtrack)",
-    "movie": "Ganga Gowri",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_manidharilmanikkam_749",
-    "title": "Manidharil Manikkam (Original Soundtrack)",
-    "movie": "Manidharil Manikkam",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_pallanduvazhga_883",
-    "title": "Pallandu Vazhga (Original Soundtrack)",
-    "movie": "Pallandu Vazhga",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_oruoodhappukansimitt_936",
-    "title": "Oru Oodhappu Kan Simittugiradhu (Original Soundtrack)",
-    "movie": "Oru Oodhappu Kan Simittugiradhu",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_payanam_996",
-    "title": "Payanam (Original Soundtrack)",
-    "movie": "Payanam",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_ennaipoloruvan_893",
-    "title": "Ennai Pol Oruvan (Original Soundtrack)",
-    "movie": "Ennai Pol Oruvan",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_andamainaanubhavam_010",
-    "title": "Andamaina Anubhavam (Original Soundtrack)",
-    "movie": "Andamaina Anubhavam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_aasaikkuvayasillai_684",
-    "title": "Aasaikku Vayasillai (Original Soundtrack)",
-    "movie": "Aasaikku Vayasillai",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_thenkinnam_698",
-    "title": "Then Kinnam (Original Soundtrack)",
-    "movie": "Then Kinnam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 94,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_annamittakai_782",
-    "title": "Annamitta Kai (Original Soundtrack)",
-    "movie": "Annamitta Kai",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_idhayaveenai_790",
-    "title": "Idhaya Veenai (Original Soundtrack)",
-    "movie": "Idhaya Veenai",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_vatathukkulchadhuram_604",
-    "title": "Vatathukkul Chadhuram (Original Soundtrack)",
-    "movie": "Vatathukkul Chadhuram",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_oruthaaimakkal_937",
-    "title": "Oru Thaai Makkal (Original Soundtrack)",
-    "movie": "Oru Thaai Makkal",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 93,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_chakravarthy_573",
-    "title": "Chakravarthy (Original Soundtrack)",
-    "movie": "Chakravarthy",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 93,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_aathiparasakthi_147",
-    "title": "Aathi Parasakthi (Original Soundtrack)",
-    "movie": "Aathi Parasakthi",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_aattukaraalamelu_587",
-    "title": "Aattukara Alamelu (Original Soundtrack)",
-    "movie": "Aattukara Alamelu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_nammaveettudeivam_1088",
-    "title": "Namma Veettu Deivam (Original Soundtrack)",
-    "movie": "Namma Veettu Deivam",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_jeevanadi_1119",
-    "title": "Jeevanadi (Original Soundtrack)",
-    "movie": "Jeevanadi",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_navagraham_1124",
-    "title": "Navagraham (Original Soundtrack)",
-    "movie": "Navagraham",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_annaivelankanni_016",
-    "title": "Annai Velankanni (Original Soundtrack)",
-    "movie": "Annai Velankanni",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_neerumneruppum_408",
-    "title": "Neerum Neruppum (Original Soundtrack)",
-    "movie": "Neerum Neruppum",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_muhammadbintughluq_734",
-    "title": "Muhammad bin Tughluq (Original Soundtrack)",
-    "movie": "Muhammad bin Tughluq",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_kettikaran_878",
-    "title": "Kettikaran (Original Soundtrack)",
-    "movie": "Kettikaran",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_dhikkutheriyadhakaat_983",
-    "title": "Dhikku Theriyadha Kaattil (Original Soundtrack)",
-    "movie": "Dhikku Theriyadha Kaattil",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_pattikadapattanama_1007",
-    "title": "Pattikada Pattanama (Original Soundtrack)",
-    "movie": "Pattikada Pattanama",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_pethamanampithu_047",
-    "title": "Petha Manam Pithu (Original Soundtrack)",
-    "movie": "Petha Manam Pithu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_puthiyamanithan_137",
-    "title": "Puthiya Manithan (Original Soundtrack)",
-    "movie": "Puthiya Manithan",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_thirudi_1087",
-    "title": "Thirudi (Original Soundtrack)",
-    "movie": "Thirudi",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_piriyavidai_029",
-    "title": "Piriya Vidai (Original Soundtrack)",
-    "movie": "Piriya Vidai",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Shankar–Ganesh",
-    "singers": [
-      "Shankar–Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_thottathellamponnagu_196",
-    "title": "Thottathellam Ponnagum (Original Soundtrack)",
-    "movie": "Thottathellam Ponnagum",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Jecin George",
-    "singers": [
-      "Jecin George"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_mannavanvanthaanadi_610",
-    "title": "Mannavan Vanthaanadi (Original Soundtrack)",
-    "movie": "Mannavan Vanthaanadi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_uravukkukaikoduppom_902",
-    "title": "Uravukku Kai Koduppom (Original Soundtrack)",
-    "movie": "Uravukku Kai Koduppom",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Shankar–Ganesh",
-    "singers": [
-      "Shankar–Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_pattikkaatturaja_1008",
-    "title": "Pattikkaattu Raja (Original Soundtrack)",
-    "movie": "Pattikkaattu Raja",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_moondrumudichu_072",
-    "title": "Moondru Mudichu (Original Soundtrack)",
-    "movie": "Moondru Mudichu",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_idhayamalar_215",
-    "title": "Idhaya Malar (Original Soundtrack)",
-    "movie": "Idhaya Malar",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_gruhapravesam_861",
-    "title": "Gruhapravesam (Original Soundtrack)",
-    "movie": "Gruhapravesam",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_kaalangalilavalvasan_977",
-    "title": "Kaalangalil Aval Vasantham (Original Soundtrack)",
-    "movie": "Kaalangalil Aval Vasantham",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_needhikkuthalaivanan_1065",
-    "title": "Needhikku Thalaivanangu (Original Soundtrack)",
-    "movie": "Needhikku Thalaivanangu",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_navarathinam_706",
-    "title": "Navarathinam (Original Soundtrack)",
-    "movie": "Navarathinam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_chollukannachollu_1096",
-    "title": "Chollu Kanna Chollu (Original Soundtrack)",
-    "movie": "Chollu Kanna Chollu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "F. S. Faizal",
-    "singers": [
-      "F. S. Faizal"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_thangarangan_166",
-    "title": "Thanga Rangan (Original Soundtrack)",
-    "movie": "Thanga Rangan",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_thirukkalyanam_182",
-    "title": "Thirukkalyanam (Original Soundtrack)",
-    "movie": "Thirukkalyanam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_karunaiullam_319",
-    "title": "Karunai Ullam (Original Soundtrack)",
-    "movie": "Karunai Ullam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_adukkumalli_642",
-    "title": "Adukku Malli (Original Soundtrack)",
-    "movie": "Adukku Malli",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_gnanakuzhandhai_693",
-    "title": "Gnana Kuzhandhai (Original Soundtrack)",
-    "movie": "Gnana Kuzhandhai",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_kandharalangaram_845",
-    "title": "Kandhar Alangaram (Original Soundtrack)",
-    "movie": "Kandhar Alangaram",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_nallathorukudumbam_1122",
-    "title": "Nallathoru Kudumbam (Original Soundtrack)",
-    "movie": "Nallathoru Kudumbam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_athaiyamamiya_077",
-    "title": "Athaiya Mamiya (Original Soundtrack)",
-    "movie": "Athaiya Mamiya",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 91,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_kainirayakasu_874",
-    "title": "Kai Niraya Kasu (Original Soundtrack)",
-    "movie": "Kai Niraya Kasu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 91,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_aemalikal_1078",
-    "title": "Aemalikal (Original Soundtrack)",
-    "movie": "Aemalikal",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "S. M. Subbaiah Naidu",
-    "singers": [
-      "S. M. Subbaiah Naidu"
-    ],
-    "mood": "Romantic",
-    "popularity": 91,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_thenumpaalum_194",
-    "title": "Thenum Paalum (Original Soundtrack)",
-    "movie": "Thenum Paalum",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 90,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_kasiyathirai_857",
-    "title": "Kasi Yathirai (Original Soundtrack)",
-    "movie": "Kasi Yathirai",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 90,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_kalyanamamkalyanam_853",
-    "title": "Kalyanamam Kalyanam (Original Soundtrack)",
-    "movie": "Kalyanamam Kalyanam",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Bjorn Surrao",
-    "singers": [
-      "Bjorn Surrao"
-    ],
-    "mood": "Melody",
-    "popularity": 90,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_roshakkari_1086",
-    "title": "Roshakkari (Original Soundtrack)",
-    "movie": "Roshakkari",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 90,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_agraharathilkazhutai_005",
-    "title": "Agraharathil Kazhutai (Original Soundtrack)",
-    "movie": "Agraharathil Kazhutai",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Romantic",
-    "popularity": 90,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_thedivandhamappillai_401",
-    "title": "Thedi Vandha Mappillai (Original Soundtrack)",
-    "movie": "Thedi Vandha Mappillai",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_raniyaarkuzhanthai_1089",
-    "title": "Rani Yaar Kuzhanthai (Original Soundtrack)",
-    "movie": "Rani Yaar Kuzhanthai",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Thotakura Venkata Raju",
-    "singers": [
-      "Thotakura Venkata Raju"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_thaimeethusathiyam_118",
-    "title": "Thai Meethu Sathiyam (Original Soundtrack)",
-    "movie": "Thai Meethu Sathiyam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_thaayillamalnaanilla_117",
-    "title": "Thaayillamal Naan Illai (Original Soundtrack)",
-    "movie": "Thaayillamal Naan Illai",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_kudisai_264",
-    "title": "Kudisai (Original Soundtrack)",
-    "movie": "Kudisai",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ron Ethan Yohann",
-    "singers": [
-      "Ron Ethan Yohann"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_kaathirupaenunakaaha_552",
-    "title": "Kaathirupaen Unakaaha (Original Soundtrack)",
-    "movie": "Kaathirupaen Unakaaha",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "S. A. Rajkumar",
-    "singers": [
-      "S. A. Rajkumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_indrupolendrumvaazhg_793",
-    "title": "Indru Pol Endrum Vaazhga (Original Soundtrack)",
-    "movie": "Indru Pol Endrum Vaazhga",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_tripurasundari_697",
-    "title": "Tripura Sundari (Original Soundtrack)",
-    "movie": "Tripura Sundari",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_mullummalarum_735",
-    "title": "Mullum Malarum (Original Soundtrack)",
-    "movie": "Mullum Malarum",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_akka_061",
-    "title": "Akka (Original Soundtrack)",
-    "movie": "Akka",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_marupiravi_562",
-    "title": "Maru Piravi (Original Soundtrack)",
-    "movie": "Maru Piravi",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Thiruthuraipoondi Radhakrishnan Pappa",
-    "singers": [
-      "Thiruthuraipoondi Radhakrishnan Pappa"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_lalitha_485",
-    "title": "Lalitha (Original Soundtrack)",
-    "movie": "Lalitha",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_sathiyam_1032",
-    "title": "Sathiyam (Original Soundtrack)",
-    "movie": "Sathiyam",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_thirisoolam_019",
-    "title": "Thirisoolam (Original Soundtrack)",
-    "movie": "Thirisoolam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 86,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_orevaanamorebhoomi_718",
-    "title": "Ore Vaanam Ore Bhoomi (Original Soundtrack)",
-    "movie": "Ore Vaanam Ore Bhoomi",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 86,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_penndeivam_040",
-    "title": "Penn Deivam (Original Soundtrack)",
-    "movie": "Penn Deivam",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_thalaivan_124",
-    "title": "Thalaivan (Original Soundtrack)",
-    "movie": "Thalaivan",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "S. M. Subbaiah Naidu",
-    "singers": [
-      "S. M. Subbaiah Naidu"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_dharisanam_310",
-    "title": "Dharisanam (Original Soundtrack)",
-    "movie": "Dharisanam",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Bobo Shashi",
-    "singers": [
-      "Bobo Shashi"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_kalamvellum_858",
-    "title": "Kalam Vellum (Original Soundtrack)",
-    "movie": "Kalam Vellum",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_therottam_1113",
-    "title": "Therottam (Original Soundtrack)",
-    "movie": "Therottam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "S. M. Subbaiah Naidu",
-    "singers": [
-      "S. M. Subbaiah Naidu"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_pillaiyopillai_030",
-    "title": "Pillaiyo Pillai (Original Soundtrack)",
-    "movie": "Pillaiyo Pillai",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_kannanalama_526",
-    "title": "Kanna Nalama (Original Soundtrack)",
-    "movie": "Kanna Nalama",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_kadhalikkavanga_568",
-    "title": "Kadhalikka Vanga (Original Soundtrack)",
-    "movie": "Kadhalikka Vanga",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "J. V. Raghavulu",
-    "singers": [
-      "J. V. Raghavulu"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_kanimuthupaappa_635",
-    "title": "Kanimuthu Paappa (Original Soundtrack)",
-    "movie": "Kanimuthu Paappa",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Thotakura Venkata Raju",
-    "singers": [
-      "Thotakura Venkata Raju"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_ramanthediyaseethai_1057",
-    "title": "Raman Thediya Seethai (Original Soundtrack)",
-    "movie": "Raman Thediya Seethai",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_radha_286",
-    "title": "Radha (Original Soundtrack)",
-    "movie": "Radha",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_karaikkalammaiyar_1060",
-    "title": "Karaikkal Ammaiyar (Original Soundtrack)",
-    "movie": "Karaikkal Ammaiyar",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_thirumangalyam_186",
-    "title": "Thirumangalyam (Original Soundtrack)",
-    "movie": "Thirumangalyam",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_unnaithanthambi_802",
-    "title": "Unnaithan Thambi (Original Soundtrack)",
-    "movie": "Unnaithan Thambi",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. R. Rajakrishnan",
-    "singers": [
-      "M. R. Rajakrishnan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_sirithuvazhavendum_1070",
-    "title": "Sirithu Vazha Vendum (Original Soundtrack)",
-    "movie": "Sirithu Vazha Vendum",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_sivagamiyinselvan_1071",
-    "title": "Sivagamiyin Selvan (Original Soundtrack)",
-    "movie": "Sivagamiyin Selvan",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_cinemapaithiyam_099",
-    "title": "Cinema Paithiyam (Original Soundtrack)",
-    "movie": "Cinema Paithiyam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_avalukkuaayiramkanga_679",
-    "title": "Avalukku Aayiram Kangal (Original Soundtrack)",
-    "movie": "Avalukku Aayiram Kangal",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "T. K. Ramamoorthy",
-    "singers": [
-      "T. K. Ramamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_orethanthai_716",
-    "title": "Ore Thanthai (Original Soundtrack)",
-    "movie": "Ore Thanthai",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_thunivethunai_838",
-    "title": "Thunive Thunai (Original Soundtrack)",
-    "movie": "Thunive Thunai",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_gaayathri_107",
-    "title": "Gaayathri (Original Soundtrack)",
-    "movie": "Gaayathri",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_avarenakkesontham_731",
-    "title": "Avar Enakke Sontham (Original Soundtrack)",
-    "movie": "Avar Enakke Sontham",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Viswanathan–Ramamoorthy",
-    "singers": [
-      "Viswanathan–Ramamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_aadupuliattam_1107",
-    "title": "Aadu Puli Attam (Original Soundtrack)",
-    "movie": "Aadu Puli Attam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_nandhaennila_1138",
-    "title": "Nandha En Nila (Original Soundtrack)",
-    "movie": "Nandha En Nila",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "V. Dakshinamoorthy",
-    "singers": [
-      "V. Dakshinamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_sigappurojakkal_069",
-    "title": "Sigappu Rojakkal (Original Soundtrack)",
-    "movie": "Sigappu Rojakkal",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_bairavi_083",
-    "title": "Bairavi (Original Soundtrack)",
-    "movie": "Bairavi",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_kanchikamakshi_258",
-    "title": "Kanchi Kamakshi (Original Soundtrack)",
-    "movie": "Kanchi Kamakshi",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_rudhrathaandavam_340",
-    "title": "Rudhra Thaandavam (Original Soundtrack)",
-    "movie": "Rudhra Thaandavam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_velummayilumthunai_470",
-    "title": "Velum Mayilum Thunai (Original Soundtrack)",
-    "movie": "Velum Mayilum Thunai",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_nenjukkuneethi_1090",
-    "title": "Nenjukku Neethi (Original Soundtrack)",
-    "movie": "Nenjukku Neethi",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_agalvilakku_144",
-    "title": "Agal Vilakku (Original Soundtrack)",
-    "movie": "Agal Vilakku",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 84,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_kaaviyathalaivi_992",
-    "title": "Kaaviya Thalaivi (Original Soundtrack)",
-    "movie": "Kaaviya Thalaivi",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 84,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_rickshawkaran_323",
-    "title": "Rickshawkaran (Original Soundtrack)",
-    "movie": "Rickshawkaran",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_justiceviswanathan_549",
-    "title": "Justice Viswanathan (Original Soundtrack)",
-    "movie": "Justice Viswanathan",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Vedha",
-    "singers": [
-      "Vedha"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_kumarikottam_608",
-    "title": "Kumari Kottam (Original Soundtrack)",
-    "movie": "Kumari Kottam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_varaprasadham_296",
-    "title": "Varaprasadham (Original Soundtrack)",
-    "movie": "Varaprasadham",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 84,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_rojavinraja_341",
-    "title": "Rojavin Raja (Original Soundtrack)",
-    "movie": "Rojavin Raja",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 84,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_bhuvanaorukelvikuri_091",
-    "title": "Bhuvana Oru Kelvi Kuri (Original Soundtrack)",
-    "movie": "Bhuvana Oru Kelvi Kuri",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_ramanethanairamanadi_339",
-    "title": "Raman Ethanai Ramanadi (Original Soundtrack)",
-    "movie": "Raman Ethanai Ramanadi",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 83,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_sontham_142",
-    "title": "Sontham (Original Soundtrack)",
-    "movie": "Sontham",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 83,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_thensindhudhevaanam_402",
-    "title": "Then Sindhudhe Vaanam (Original Soundtrack)",
-    "movie": "Then Sindhudhe Vaanam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 83,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_sonnadhuneedhanaa_158",
-    "title": "Sonnadhu Nee Dhanaa (Original Soundtrack)",
-    "movie": "Sonnadhu Nee Dhanaa",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 83,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_manidharilithanainir_657",
-    "title": "Manidharil Ithanai Nirangala (Original Soundtrack)",
-    "movie": "Manidharil Ithanai Nirangala",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Shyam",
-    "singers": [
-      "Shyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 83,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_nangooram_197",
-    "title": "Nangooram (Original Soundtrack)",
-    "movie": "Nangooram",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ghantasala",
-    "singers": [
-      "Ghantasala"
-    ],
-    "mood": "Melody",
-    "popularity": 83,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_punnagai_034",
-    "title": "Punnagai (Original Soundtrack)",
-    "movie": "Punnagai",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 82,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_vellivizha_580",
-    "title": "Velli Vizha (Original Soundtrack)",
-    "movie": "Velli Vizha",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_rajanagam_334",
-    "title": "Raja Nagam (Original Soundtrack)",
-    "movie": "Raja Nagam",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_madhuraiyaimeettasun_651",
-    "title": "Madhuraiyai Meetta Sundharapandiyan (Original Soundtrack)",
-    "movie": "Madhuraiyai Meetta Sundharapandiyan",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_kannanorukaikuzhandh_726",
-    "title": "Kannan Oru Kai Kuzhandhai (Original Soundtrack)",
-    "movie": "Kannan Oru Kai Kuzhandhai",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_gumasthavinmagal_111",
-    "title": "Gumasthavin Magal (Original Soundtrack)",
-    "movie": "Gumasthavin Magal",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 81,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_panathukkaga_415",
-    "title": "Panathukkaga (Original Soundtrack)",
-    "movie": "Panathukkaga",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 81,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_jesus_362",
-    "title": "Jesus (Original Soundtrack)",
-    "movie": "Jesus",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_melnaattumarumagal_631",
-    "title": "Melnaattu Marumagal (Original Soundtrack)",
-    "movie": "Melnaattu Marumagal",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_swargamnarakam_756",
-    "title": "Swargam Narakam (Original Soundtrack)",
-    "movie": "Swargam Narakam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_pattampoochi_1005",
-    "title": "Pattampoochi (Original Soundtrack)",
-    "movie": "Pattampoochi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_manthoppukiliye_388",
-    "title": "Manthoppu Kiliye (Original Soundtrack)",
-    "movie": "Manthoppu Kiliye",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_moondrudheivangal_769",
-    "title": "Moondru Dheivangal (Original Soundtrack)",
-    "movie": "Moondru Dheivangal",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 79,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_idhoenthandeivam_1077",
-    "title": "Idho Enthan Deivam (Original Soundtrack)",
-    "movie": "Idho Enthan Deivam",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 79,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_pennondrukanden_313",
-    "title": "Penn Ondru Kanden (Original Soundtrack)",
-    "movie": "Penn Ondru Kanden",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 79,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_dheergasumangali_837",
-    "title": "Dheerga Sumangali (Original Soundtrack)",
-    "movie": "Dheerga Sumangali",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 79,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_vandikkaranmagan_344",
-    "title": "Vandikkaran Magan (Original Soundtrack)",
-    "movie": "Vandikkaran Magan",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 79,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_veettukuveedu_467",
-    "title": "Veettuku Veedu (Original Soundtrack)",
-    "movie": "Veettuku Veedu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 78,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_uttharavindriullevaa_453",
-    "title": "Uttharavindri Ulle Vaa (Original Soundtrack)",
-    "movie": "Uttharavindri Ulle Vaa",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 78,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_akkaraipachai_828",
-    "title": "Akkarai Pachai (Original Soundtrack)",
-    "movie": "Akkarai Pachai",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 78,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_vazhvuenpakkam_1137",
-    "title": "Vazhvu En Pakkam (Original Soundtrack)",
-    "movie": "Vazhvu En Pakkam",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 78,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_aarilirunthuarubathu_238",
-    "title": "Aarilirunthu Arubathu Varai (Original Soundtrack)",
-    "movie": "Aarilirunthu Arubathu Varai",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 78,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_vanakkatukuriyakatha_599",
-    "title": "Vanakkatukuriya Kathaliye (Original Soundtrack)",
-    "movie": "Vanakkatukuriya Kathaliye",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 77,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_inikkumilamai_974",
-    "title": "Inikkum Ilamai (Original Soundtrack)",
-    "movie": "Inikkum Ilamai",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 77,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_praptham_475",
-    "title": "Praptham (Original Soundtrack)",
-    "movie": "Praptham",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_vegulipenn_824",
-    "title": "Veguli Penn (Original Soundtrack)",
-    "movie": "Veguli Penn",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_thaaliyasalangaiya_127",
-    "title": "Thaaliya Salangaiya (Original Soundtrack)",
-    "movie": "Thaaliya Salangaiya",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_unnaisuttrumulagam_365",
-    "title": "Unnai Suttrum Ulagam (Original Soundtrack)",
-    "movie": "Unnai Suttrum Ulagam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_andamankadhali_830",
-    "title": "Andaman Kadhali (Original Soundtrack)",
-    "movie": "Andaman Kadhali",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 76,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_sakkapodupoduraja_1026",
-    "title": "Sakka Podu Podu Raja (Original Soundtrack)",
-    "movie": "Sakka Podu Podu Raja",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 76,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_pattikaattuponnaiya_784",
-    "title": "Pattikaattu Ponnaiya (Original Soundtrack)",
-    "movie": "Pattikaattu Ponnaiya",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 75,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_aarupushpangal_239",
-    "title": "Aarupushpangal (Original Soundtrack)",
-    "movie": "Aarupushpangal",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 75,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_oruvidukadhaioruthod_938",
-    "title": "Oru Vidukadhai Oru Thodarkadhai (Original Soundtrack)",
-    "movie": "Oru Vidukadhai Oru Thodarkadhai",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Gangai Amaran",
-    "singers": [
-      "Gangai Amaran"
-    ],
-    "mood": "Melody",
-    "popularity": 75,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_anadhaianandhan_1101",
-    "title": "Anadhai Anandhan (Original Soundtrack)",
-    "movie": "Anadhai Anandhan",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 74,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_nyayamketkirom_701",
-    "title": "Nyayam Ketkirom (Original Soundtrack)",
-    "movie": "Nyayam Ketkirom",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_avalappadithan_080",
-    "title": "Aval Appadithan (Original Soundtrack)",
-    "movie": "Aval Appadithan",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 74,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_justicegopinath_548",
-    "title": "Justice Gopinath (Original Soundtrack)",
-    "movie": "Justice Gopinath",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 74,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_generalchakravarthi_692",
-    "title": "General Chakravarthi (Original Soundtrack)",
-    "movie": "General Chakravarthi",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 74,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_naanvazhavaippen_660",
-    "title": "Naan Vazhavaippen (Original Soundtrack)",
-    "movie": "Naan Vazhavaippen",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_kannankarunai_1139",
-    "title": "Kannan Karunai (Original Soundtrack)",
-    "movie": "Kannan Karunai",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Satish Chakravarthy",
-    "singers": [
-      "Satish Chakravarthy"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_kurathimagan_267",
-    "title": "Kurathi Magan (Original Soundtrack)",
-    "movie": "Kurathi Magan",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_jakkamma_1117",
-    "title": "Jakkamma (Original Soundtrack)",
-    "movie": "Jakkamma",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "S. M. Subbaiah Naidu",
-    "singers": [
-      "S. M. Subbaiah Naidu"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_thangathilevairam_397",
-    "title": "Thangathile Vairam (Original Soundtrack)",
-    "movie": "Thangathile Vairam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_naalainamadhe_812",
-    "title": "Naalai Namadhe (Original Soundtrack)",
-    "movie": "Naalai Namadhe",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_pattinapravesam_738",
-    "title": "Pattina Pravesam (Original Soundtrack)",
-    "movie": "Pattina Pravesam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_malathi_393",
-    "title": "Malathi (Original Soundtrack)",
-    "movie": "Malathi",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_arunodhayam_446",
-    "title": "Arunodhayam (Original Soundtrack)",
-    "movie": "Arunodhayam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 72,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_avaloruthodarkathai_079",
-    "title": "Aval Oru Thodar Kathai (Original Soundtrack)",
-    "movie": "Aval Oru Thodar Kathai",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_vilaiyaattupillai_128",
-    "title": "Vilaiyaattu Pillai (Original Soundtrack)",
-    "movie": "Vilaiyaattu Pillai",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 71,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_nawabnaarkali_699",
-    "title": "Nawab Naarkali (Original Soundtrack)",
-    "movie": "Nawab Naarkali",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 71,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_vaazhnthukaattugiren_822",
-    "title": "Vaazhnthu Kaattugiren (Original Soundtrack)",
-    "movie": "Vaazhnthu Kaattugiren",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_swamiayyappan_931",
-    "title": "Swami Ayyappan (Original Soundtrack)",
-    "movie": "Swami Ayyappan",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_annapurni_1100",
-    "title": "Annapurni (Original Soundtrack)",
-    "movie": "Annapurni",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 71,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_kadavulamaithamedai_721",
-    "title": "Kadavul Amaitha Medai (Original Soundtrack)",
-    "movie": "Kadavul Amaitha Medai",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 71,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_ennamuthalalisowkiya_910",
-    "title": "Enna Muthalali Sowkiyama (Original Soundtrack)",
-    "movie": "Enna Muthalali Sowkiyama",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 70,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_kanmaniraja_899",
-    "title": "Kanmani Raja (Original Soundtrack)",
-    "movie": "Kanmani Raja",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "P. B. Balaji",
-    "singers": [
-      "P. B. Balaji"
-    ],
-    "mood": "Melody",
-    "popularity": 70,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_thirumalaithenkumari_185",
-    "title": "Thirumalai Thenkumari (Original Soundtrack)",
-    "movie": "Thirumalai Thenkumari",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 69,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_unmaiyeunvilaienna_801",
-    "title": "Unmaiye Un Vilai Enna? (Original Soundtrack)",
-    "movie": "Unmaiye Un Vilai Enna?",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 69,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_kumaaravijayam_868",
-    "title": "Kumaara Vijayam (Original Soundtrack)",
-    "movie": "Kumaara Vijayam",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Romantic",
-    "popularity": 69,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_neelamalargal_708",
-    "title": "Neela Malargal (Original Soundtrack)",
-    "movie": "Neela Malargal",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 69,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_adhisayaraagam_1075",
-    "title": "Adhisaya Raagam (Original Soundtrack)",
-    "movie": "Adhisaya Raagam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Vedha",
-    "singers": [
-      "Vedha"
-    ],
-    "mood": "Melody",
-    "popularity": 69,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_ninaithadhaimudippav_532",
-    "title": "Ninaithadhai Mudippavan (Original Soundtrack)",
-    "movie": "Ninaithadhai Mudippavan",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 68,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_uthaman_619",
-    "title": "Uthaman (Original Soundtrack)",
-    "movie": "Uthaman",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 68,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_vaadaikaatru_302",
-    "title": "Vaadai Kaatru (Original Soundtrack)",
-    "movie": "Vaadai Kaatru",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Sean Roldan",
-    "singers": [
-      "Sean Roldan"
-    ],
-    "mood": "Melody",
-    "popularity": 68,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_nizhalnijamagiradhu_843",
-    "title": "Nizhal Nijamagiradhu (Original Soundtrack)",
-    "movie": "Nizhal Nijamagiradhu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 68,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_mangalavaathiyam_655",
-    "title": "Mangala Vaathiyam (Original Soundtrack)",
-    "movie": "Mangala Vaathiyam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 68,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_pagaliloruiravu_882",
-    "title": "Pagalil Oru Iravu (Original Soundtrack)",
-    "movie": "Pagalil Oru Iravu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 68,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_rangarattinam_777",
-    "title": "Ranga Rattinam (Original Soundtrack)",
-    "movie": "Ranga Rattinam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 67,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_maalaisoodavaa_487",
-    "title": "Maalai Sooda Vaa (Original Soundtrack)",
-    "movie": "Maalai Sooda Vaa",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Melody",
-    "popularity": 67,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_naanungalthozhan_210",
-    "title": "Naan Ungal Thozhan (Original Soundtrack)",
-    "movie": "Naan Ungal Thozhan",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. K. Rocksamy",
-    "singers": [
-      "M. K. Rocksamy"
-    ],
-    "mood": "Romantic",
-    "popularity": 67,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_allidarbar_966",
-    "title": "Alli Darbar (Original Soundtrack)",
-    "movie": "Alli Darbar",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Shyam",
-    "singers": [
-      "Shyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 67,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_maattukaravelan_834",
-    "title": "Maattukara Velan (Original Soundtrack)",
-    "movie": "Maattukara Velan",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_naduiravil_913",
-    "title": "Nadu Iravil (Original Soundtrack)",
-    "movie": "Nadu Iravil",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "S. Balachander",
-    "singers": [
-      "S. Balachander"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_sudarumsooravaliyum_575",
-    "title": "Sudarum Sooravaliyum (Original Soundtrack)",
-    "movie": "Sudarum Sooravaliyum",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_kannansgrace_727",
-    "title": "Kannan's Grace (Original Soundtrack)",
-    "movie": "Kannan's Grace",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "S. V. Venkatraman",
-    "singers": [
-      "S. V. Venkatraman"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_thangagopuram_988",
-    "title": "Thanga Gopuram (Original Soundtrack)",
-    "movie": "Thanga Gopuram",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "S. M. Subbaiah Naidu",
-    "singers": [
-      "S. M. Subbaiah Naidu"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_annaivelankanni_015",
-    "title": "Annai Velankanni (Original Soundtrack)",
-    "movie": "Annai Velankanni",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_raja_336",
-    "title": "Raja (Original Soundtrack)",
-    "movie": "Raja",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_veettukkuvandhamarum_129",
-    "title": "Veettukku Vandha Marumagal (Original Soundtrack)",
-    "movie": "Veettukku Vandha Marumagal",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_vandhalemagarasi_345",
-    "title": "Vandhale Magarasi (Original Soundtrack)",
-    "movie": "Vandhale Magarasi",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_ponvandu_745",
-    "title": "Ponvandu (Original Soundtrack)",
-    "movie": "Ponvandu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_engammasapatham_906",
-    "title": "Engamma Sapatham (Original Soundtrack)",
-    "movie": "Engamma Sapatham",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_amutha_675",
-    "title": "Amutha (Original Soundtrack)",
-    "movie": "Amutha",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_orukudumbathinkathai_897",
-    "title": "Oru Kudumbathin Kathai (Original Soundtrack)",
-    "movie": "Oru Kudumbathin Kathai",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_thennangkeetru_1108",
-    "title": "Thennangkeetru (Original Soundtrack)",
-    "movie": "Thennangkeetru",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Rajan–Nagendra",
-    "singers": [
-      "Rajan–Nagendra"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_yarukkumaappillaiyar_1123",
-    "title": "Yarukku Maappillai Yaro (Original Soundtrack)",
-    "movie": "Yarukku Maappillai Yaro",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_thayillakuzhandhai_178",
-    "title": "Thayilla Kuzhandhai (Original Soundtrack)",
-    "movie": "Thayilla Kuzhandhai",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_komaligal_271",
-    "title": "Komaligal (Original Soundtrack)",
-    "movie": "Komaligal",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Vijay Antony",
-    "singers": [
-      "Vijay Antony"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_chitrapournami_448",
-    "title": "Chitra Pournami (Original Soundtrack)",
-    "movie": "Chitra Pournami",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_uzhaikkumkarangal_1064",
-    "title": "Uzhaikkum Karangal (Original Soundtrack)",
-    "movie": "Uzhaikkum Karangal",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_thunaiiruppalmeenaks_188",
-    "title": "Thunai Iruppal Meenakshi (Original Soundtrack)",
-    "movie": "Thunai Iruppal Meenakshi",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_srikrishnaleela_827",
-    "title": "Sri Krishna Leela (Original Soundtrack)",
-    "movie": "Sri Krishna Leela",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "S. V. Venkatraman",
-    "singers": [
-      "S. V. Venkatraman"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_thappidathala_398",
-    "title": "Thappida Thala (Original Soundtrack)",
-    "movie": "Thappida Thala",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_kizhakepogumrail_598",
-    "title": "Kizhake Pogum Rail (Original Soundtrack)",
-    "movie": "Kizhake Pogum Rail",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_seervarisai_955",
-    "title": "Seervarisai (Original Soundtrack)",
-    "movie": "Seervarisai",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_priya_1017",
-    "title": "Priya (Original Soundtrack)",
-    "movie": "Priya",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_kavarimaan_257",
-    "title": "Kavari Maan (Original Soundtrack)",
-    "movie": "Kavari Maan",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_azhageunnaiaarathikk_678",
-    "title": "Azhage Unnai Aarathikkiren (Original Soundtrack)",
-    "movie": "Azhage Unnai Aarathikkiren",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_enippadigal_710",
-    "title": "Enippadigal (Original Soundtrack)",
-    "movie": "Enippadigal",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_yaen_629",
-    "title": "Yaen? (Original Soundtrack)",
-    "movie": "Yaen?",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Thiruthuraipoondi Radhakrishnan Pappa",
-    "singers": [
-      "Thiruthuraipoondi Radhakrishnan Pappa"
-    ],
-    "mood": "Romantic",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_ethirkalam_892",
-    "title": "Ethirkalam (Original Soundtrack)",
-    "movie": "Ethirkalam",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_avalukendruorumanam_081",
-    "title": "Avalukendru Oru Manam (Original Soundtrack)",
-    "movie": "Avalukendru Oru Manam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_thangaikkaaga_616",
-    "title": "Thangaikkaaga (Original Soundtrack)",
-    "movie": "Thangaikkaaga",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_thiruneelakandar_926",
-    "title": "Thiruneelakandar (Original Soundtrack)",
-    "movie": "Thiruneelakandar",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "C. N. Pandurangan",
-    "singers": [
-      "C. N. Pandurangan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_sollathaanninaikkire_251",
-    "title": "Sollathaan Ninaikkiren (Original Soundtrack)",
-    "movie": "Sollathaan Ninaikkiren",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_anbuthangai_009",
-    "title": "Anbu Thangai (Original Soundtrack)",
-    "movie": "Anbu Thangai",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_vellikizhamaiviratha_469",
-    "title": "Vellikizhamai Viratham (Original Soundtrack)",
-    "movie": "Vellikizhamai Viratham",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_maanikkathottil_836",
-    "title": "Maanikka Thottil (Original Soundtrack)",
-    "movie": "Maanikka Thottil",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_avanthanmanithan_447",
-    "title": "Avanthan Manithan (Original Soundtrack)",
-    "movie": "Avanthan Manithan",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_thiruvarul_733",
-    "title": "Thiruvarul (Original Soundtrack)",
-    "movie": "Thiruvarul",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Balamurali Balu",
-    "singers": [
-      "Balamurali Balu"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_edupparkaipillai_806",
-    "title": "Eduppar Kai Pillai (Original Soundtrack)",
-    "movie": "Eduppar Kai Pillai",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Rajesh Ramanath",
-    "singers": [
-      "Rajesh Ramanath"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_unakkaganaan_364",
-    "title": "Unakkaga Naan (Original Soundtrack)",
-    "movie": "Unakkaga Naan",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_oorukkuuzhaippavan_933",
-    "title": "Oorukku Uzhaippavan (Original Soundtrack)",
-    "movie": "Oorukku Uzhaippavan",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_perumaikkuriyaval_1085",
-    "title": "Perumaikkuriyaval (Original Soundtrack)",
-    "movie": "Perumaikkuriyaval",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_taxidriver_164",
-    "title": "Taxi Driver (Original Soundtrack)",
-    "movie": "Taxi Driver",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_ilamaioonjalaadukira_217",
-    "title": "Ilamai Oonjal Aadukirathu (Original Soundtrack)",
-    "movie": "Ilamai Oonjal Aadukirathu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_adhaividaragasiyam_646",
-    "title": "Adhaivida Ragasiyam (Original Soundtrack)",
-    "movie": "Adhaivida Ragasiyam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_orunadigainatakampar_714",
-    "title": "Oru Nadigai Natakam Parkiral (Original Soundtrack)",
-    "movie": "Oru Nadigai Natakam Parkiral",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_kungumamkathaisolgir_862",
-    "title": "Kungumam Kathai Solgirathu (Original Soundtrack)",
-    "movie": "Kungumam Kathai Solgirathu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_imayam_794",
-    "title": "Imayam (Original Soundtrack)",
-    "movie": "Imayam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_sigappukkalmookkuthi_1068",
-    "title": "Sigappukkal Mookkuthi (Original Soundtrack)",
-    "movie": "Sigappukkal Mookkuthi",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_sorgam_252",
-    "title": "Sorgam (Original Soundtrack)",
-    "movie": "Sorgam",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_bathilukkubathil_120",
-    "title": "Bathilukku Bathil (Original Soundtrack)",
-    "movie": "Bathilukku Bathil",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "T. V. Raju",
-    "singers": [
-      "T. V. Raju"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_gauravam_109",
-    "title": "Gauravam (Original Soundtrack)",
-    "movie": "Gauravam",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_enmagan_442",
-    "title": "En Magan (Original Soundtrack)",
-    "movie": "En Magan",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_ungalviruppam_888",
-    "title": "Ungal Viruppam (Original Soundtrack)",
-    "movie": "Ungal Viruppam",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Raghava Lawrence",
-    "singers": [
-      "Raghava Lawrence"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_manidhanumdheivamaga_750",
-    "title": "Manidhanum Dheivamagalam (Original Soundtrack)",
-    "movie": "Manidhanum Dheivamagalam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_engapattansothu_905",
-    "title": "Enga Pattan Sothu (Original Soundtrack)",
-    "movie": "Enga Pattan Sothu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_aanpillaisingam_971",
-    "title": "Aan Pillai Singam (Original Soundtrack)",
-    "movie": "Aan Pillai Singam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Romantic",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_manmadhaleelai_558",
-    "title": "Manmadha Leelai (Original Soundtrack)",
-    "movie": "Manmadha Leelai",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_paalootivalarthakili_636",
-    "title": "Paalooti Valartha Kili (Original Soundtrack)",
-    "movie": "Paalooti Valartha Kili",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Ghibran Vaibodha",
-    "singers": [
-      "Ghibran Vaibodha"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_mogammuppadhuvarusha_773",
-    "title": "Mogam Muppadhu Varusham (Original Soundtrack)",
-    "movie": "Mogam Muppadhu Varusham",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_pennjenmam_043",
-    "title": "Penn Jenmam (Original Soundtrack)",
-    "movie": "Penn Jenmam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_dheepam_449",
-    "title": "Dheepam (Original Soundtrack)",
-    "movie": "Dheepam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_kavikkuyil_597",
-    "title": "Kavikkuyil (Original Soundtrack)",
-    "movie": "Kavikkuyil",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_aasaimanaivi_682",
-    "title": "Aasai Manaivi (Original Soundtrack)",
-    "movie": "Aasai Manaivi",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_pilotpremnath_060",
-    "title": "Pilot Premnath (Original Soundtrack)",
-    "movie": "Pilot Premnath",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_vayasuponnu_346",
-    "title": "Vayasu Ponnu (Original Soundtrack)",
-    "movie": "Vayasu Ponnu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_thyagam_363",
-    "title": "Thyagam (Original Soundtrack)",
-    "movie": "Thyagam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_mangudiminor_656",
-    "title": "Mangudi Minor (Original Soundtrack)",
-    "movie": "Mangudi Minor",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Chandrabose",
-    "singers": [
-      "Chandrabose"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_sadhurangam_923",
-    "title": "Sadhurangam (Original Soundtrack)",
-    "movie": "Sadhurangam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_paavathinsambalam_943",
-    "title": "Paavathin Sambalam (Original Soundtrack)",
-    "movie": "Paavathin Sambalam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_kanniparuvathile_527",
-    "title": "Kanni Paruvathile (Original Soundtrack)",
-    "movie": "Kanni Paruvathile",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_kuppathuraja_578",
-    "title": "Kuppathu Raja (Original Soundtrack)",
-    "movie": "Kuppathu Raja",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_suvarilladhachiththi_754",
-    "title": "Suvarilladha Chiththirangal (Original Soundtrack)",
-    "movie": "Suvarilladha Chiththirangal",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Gangai Amaran",
-    "singers": [
-      "Gangai Amaran"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_chakkalathi_877",
-    "title": "Chakkalathi (Original Soundtrack)",
-    "movie": "Chakkalathi",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_illayarajavinrasigai_1097",
-    "title": "Illayarajavin Rasigai (Original Soundtrack)",
-    "movie": "Illayarajavin Rasigai",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_enannan_246",
-    "title": "En Annan (Original Soundtrack)",
-    "movie": "En Annan",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_paadhukaappu_508",
-    "title": "Paadhukaappu (Original Soundtrack)",
-    "movie": "Paadhukaappu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_sangamam_1079",
-    "title": "Sangamam (Original Soundtrack)",
-    "movie": "Sangamam",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "T. K. Ramamoorthy",
-    "singers": [
-      "T. K. Ramamoorthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_pudhiyavazhkai_615",
-    "title": "Pudhiya Vazhkai (Original Soundtrack)",
-    "movie": "Pudhiya Vazhkai",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_sabatham_946",
-    "title": "Sabatham (Original Soundtrack)",
-    "movie": "Sabatham",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_vasanthamaligai_603",
-    "title": "Vasantha Maligai (Original Soundtrack)",
-    "movie": "Vasantha Maligai",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_ammanarul_006",
-    "title": "Amman Arul (Original Soundtrack)",
-    "movie": "Amman Arul",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_pookkari_036",
-    "title": "Pookkari (Original Soundtrack)",
-    "movie": "Pookkari",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_ponnukkuthangamanasu_053",
-    "title": "Ponnukku Thanga Manasu (Original Soundtrack)",
-    "movie": "Ponnukku Thanga Manasu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_arangetram_074",
-    "title": "Arangetram (Original Soundtrack)",
-    "movie": "Arangetram",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_bharathavilas_090",
-    "title": "Bharatha Vilas (Original Soundtrack)",
-    "movie": "Bharatha Vilas",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_ulagamsutrumvaliban_564",
-    "title": "Ulagam Sutrum Valiban (Original Soundtrack)",
-    "movie": "Ulagam Sutrum Valiban",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_rajapartrangadurai_1055",
-    "title": "Rajapart Rangadurai (Original Soundtrack)",
-    "movie": "Rajapart Rangadurai",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_vanirani_688",
-    "title": "Vani Rani (Original Soundtrack)",
-    "movie": "Vani Rani",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_anaiyavilakku_643",
-    "title": "Anaiya Vilakku (Original Soundtrack)",
-    "movie": "Anaiya Vilakku",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_yarukkumvetkamillai_819",
-    "title": "Yarukkum Vetkam Illai (Original Soundtrack)",
-    "movie": "Yarukkum Vetkam Illai",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_dasavatharam_686",
-    "title": "Dasavatharam (Original Soundtrack)",
-    "movie": "Dasavatharam",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_kanavanmanaivi_985",
-    "title": "Kanavan Manaivi (Original Soundtrack)",
-    "movie": "Kanavan Manaivi",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_ponmani_1091",
-    "title": "Ponmani (Original Soundtrack)",
-    "movie": "Ponmani",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. K. Rocksamy",
-    "singers": [
-      "M. K. Rocksamy"
-    ],
-    "mood": "Romantic",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_ilayathalaimurai_440",
-    "title": "Ilaya Thalaimurai (Original Soundtrack)",
-    "movie": "Ilaya Thalaimurai",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_raghupathiraghavanra_622",
-    "title": "Raghupathi Raghavan Rajaram (Original Soundtrack)",
-    "movie": "Raghupathi Raghavan Rajaram",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_annanorukoyil_644",
-    "title": "Annan Oru Koyil (Original Soundtrack)",
-    "movie": "Annan Oru Koyil",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_iraivankoduthavaram_218",
-    "title": "Iraivan Kodutha Varam (Original Soundtrack)",
-    "movie": "Iraivan Kodutha Varam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_vaazhkaialaigal_441",
-    "title": "Vaazhkai Alaigal (Original Soundtrack)",
-    "movie": "Vaazhkai Alaigal",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_agalvilakku_143",
-    "title": "Agal Vilakku (Original Soundtrack)",
-    "movie": "Agal Vilakku",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_vetrikkuoruvan_468",
-    "title": "Vetrikku Oruvan (Original Soundtrack)",
-    "movie": "Vetrikku Oruvan",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_rosaapporavikkaikaar_920",
-    "title": "Rosaappo Ravikkai Kaari (Original Soundtrack)",
-    "movie": "Rosaappo Ravikkai Kaari",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_pasi_1002",
-    "title": "Pasi (Original Soundtrack)",
-    "movie": "Pasi",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_pathampasali_417",
-    "title": "Patham Pasali (Original Soundtrack)",
-    "movie": "Patham Pasali",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_uttharavindriullevaa_454",
-    "title": "Uttharavindri Ulle Vaa (Original Soundtrack)",
-    "movie": "Uttharavindri Ulle Vaa",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_kannanvaruvan_461",
-    "title": "Kannan Varuvan (Original Soundtrack)",
-    "movie": "Kannan Varuvan",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_irulumoliyum_799",
-    "title": "Irulum Oliyum (Original Soundtrack)",
-    "movie": "Irulum Oliyum",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_dharmamengey_121",
-    "title": "Dharmam Engey (Original Soundtrack)",
-    "movie": "Dharmam Engey",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_ganga_898",
-    "title": "Ganga (Original Soundtrack)",
-    "movie": "Ganga",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_anbaithedi_670",
-    "title": "Anbai Thedi (Original Soundtrack)",
-    "movie": "Anbai Thedi",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_anbusagodharargal_962",
-    "title": "Anbu Sagodharargal (Original Soundtrack)",
-    "movie": "Anbu Sagodharargal",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_komathaenkulamatha_984",
-    "title": "Komatha En Kulamatha (Original Soundtrack)",
-    "movie": "Komatha En Kulamatha",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_baghdadperazhagi_989",
-    "title": "Baghdad Perazhagi (Original Soundtrack)",
-    "movie": "Baghdad Perazhagi",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_onneonnukannekannu_712",
-    "title": "Onne Onnu Kanne Kannu (Original Soundtrack)",
-    "movie": "Onne Onnu Kanne Kannu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_netruindrunaalai_841",
-    "title": "Netru Indru Naalai (Original Soundtrack)",
-    "movie": "Netru Indru Naalai",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_idhayakkani_216",
-    "title": "Idhayakkani (Original Soundtrack)",
-    "movie": "Idhayakkani",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_ippadiyumorupenn_477",
-    "title": "Ippadiyum Oru Penn (Original Soundtrack)",
-    "movie": "Ippadiyum Oru Penn",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Bhanumati Ramakrishna",
-    "singers": [
-      "Bhanumati Ramakrishna"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_annakili_018",
-    "title": "Annakili (Original Soundtrack)",
-    "movie": "Annakili",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_janakisabatham_162",
-    "title": "Janaki Sabatham (Original Soundtrack)",
-    "movie": "Janaki Sabatham",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_naampirandhamann_814",
-    "title": "Naam Pirandha Mann (Original Soundtrack)",
-    "movie": "Naam Pirandha Mann",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_vaazhaninaithaalvaaz_306",
-    "title": "Vaazha Ninaithaal Vaazhalaam (Original Soundtrack)",
-    "movie": "Vaazha Ninaithaal Vaazhalaam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_thisaimaariyaparavai_181",
-    "title": "Thisai Maariya Paravaigal (Original Soundtrack)",
-    "movie": "Thisai Maariya Paravaigal",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_nirammaarathapookkal_405",
-    "title": "Niram Maaratha Pookkal (Original Soundtrack)",
-    "movie": "Niram Maaratha Pookkal",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_kalyanaraman_433",
-    "title": "Kalyanaraman (Original Soundtrack)",
-    "movie": "Kalyanaraman",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_pattakkathibhairavan_1004",
-    "title": "Pattakkathi Bhairavan (Original Soundtrack)",
-    "movie": "Pattakkathi Bhairavan",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_ullathilkuzhanthaiya_904",
-    "title": "Ullathil Kuzhanthaiyadi (Original Soundtrack)",
-    "movie": "Ullathil Kuzhanthaiyadi",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_savaalesamali_1034",
-    "title": "Savaale Samali (Original Soundtrack)",
-    "movie": "Savaale Samali",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_nallaneram_663",
-    "title": "Nalla Neram (Original Soundtrack)",
-    "movie": "Nalla Neram",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_sangemuzhangu_1029",
-    "title": "Sange Muzhangu (Original Soundtrack)",
-    "movie": "Sange Muzhangu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_thirumalaideivam_990",
-    "title": "Thirumalai Deivam (Original Soundtrack)",
-    "movie": "Thirumalai Deivam",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Kunnakudi Vaidyanathan",
-    "singers": [
-      "Kunnakudi Vaidyanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_urimaikural_617",
-    "title": "Urimaikural (Original Soundtrack)",
-    "movie": "Urimaikural",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_kaliyugakannan_850",
-    "title": "Kaliyuga Kannan (Original Soundtrack)",
-    "movie": "Kaliyuga Kannan",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_paattumbharathamum_420",
-    "title": "Paattum Bharathamum (Original Soundtrack)",
-    "movie": "Paattum Bharathamum",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_uravusollaoruvan_889",
-    "title": "Uravu Solla Oruvan (Original Soundtrack)",
-    "movie": "Uravu Solla Oruvan",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "T. G. Lingappa",
-    "singers": [
-      "T. G. Lingappa"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_mayormeenakshi_771",
-    "title": "Mayor Meenakshi (Original Soundtrack)",
-    "movie": "Mayor Meenakshi",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_silanerangalilsilama_1069",
-    "title": "Sila Nerangalil Sila Manithargal (Original Soundtrack)",
-    "movie": "Sila Nerangalil Sila Manithargal",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_meenavananban_565",
-    "title": "Meenava Nanban (Original Soundtrack)",
-    "movie": "Meenava Nanban",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_sainthadammasainthad_1080",
-    "title": "Sainthadamma Sainthadu (Original Soundtrack)",
-    "movie": "Sainthadamma Sainthadu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_varuvanvadivelan_297",
-    "title": "Varuvan Vadivelan (Original Soundtrack)",
-    "movie": "Varuvan Vadivelan",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_kaatrinilevarumgeeth_476",
-    "title": "Kaatrinile Varum Geetham (Original Soundtrack)",
-    "movie": "Kaatrinile Varum Geetham",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_anuragam_1076",
-    "title": "Anuragam (Original Soundtrack)",
-    "movie": "Anuragam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Yugendran",
-    "singers": [
-      "Yugendran"
-    ],
-    "mood": "Romantic",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_uthiripookkal_434",
-    "title": "Uthiripookkal (Original Soundtrack)",
-    "movie": "Uthiripookkal",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_nammakuzhandaigal_202",
-    "title": "Namma Kuzhandaigal (Original Soundtrack)",
-    "movie": "Namma Kuzhandaigal",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_vietnamveedu_466",
-    "title": "Vietnam Veedu (Original Soundtrack)",
-    "movie": "Vietnam Veedu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_engamama_805",
-    "title": "Enga Mama (Original Soundtrack)",
-    "movie": "Enga Mama",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_engirundhovandhaal_907",
-    "title": "Engirundho Vandhaal (Original Soundtrack)",
-    "movie": "Engirundho Vandhaal",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_ethiroli_908",
-    "title": "Ethiroli (Original Soundtrack)",
-    "movie": "Ethiroli",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_kulamagunama_268",
-    "title": "Kulama Gunama (Original Soundtrack)",
-    "movie": "Kulama Gunama",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_iruthuruvam_361",
-    "title": "Iru Thuruvam (Original Soundtrack)",
-    "movie": "Iru Thuruvam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_sumathiensundari_930",
-    "title": "Sumathi En Sundari (Original Soundtrack)",
-    "movie": "Sumathi En Sundari",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_arutperunjothi_964",
-    "title": "Arutperunjothi (Original Soundtrack)",
-    "movie": "Arutperunjothi",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Thiruthuraipoondi Radhakrishnan Pappa",
-    "singers": [
-      "Thiruthuraipoondi Radhakrishnan Pappa"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_naanyenpirandhen_661",
-    "title": "Naan Yen Pirandhen (Original Soundtrack)",
-    "movie": "Naan Yen Pirandhen",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_mrsampath_818",
-    "title": "Mr. Sampath (Original Soundtrack)",
-    "movie": "Mr. Sampath",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_shakthileelai_1035",
-    "title": "Shakthi Leelai (Original Soundtrack)",
-    "movie": "Shakthi Leelai",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "T. K. Ramamoorthy",
-    "singers": [
-      "T. K. Ramamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_engalthangaraja_450",
-    "title": "Engal Thanga Raja (Original Soundtrack)",
-    "movie": "Engal Thanga Raja",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_kattilathottila_722",
-    "title": "Kattila Thottila (Original Soundtrack)",
-    "movie": "Kattila Thottila",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_naanavanillai_001",
-    "title": "Naan Avanillai (Original Soundtrack)",
-    "movie": "Naan Avanillai",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_andharangam_013",
-    "title": "Andharangam (Original Soundtrack)",
-    "movie": "Andharangam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_apoorvaraagangal_073",
-    "title": "Apoorva Raagangal (Original Soundtrack)",
-    "movie": "Apoorva Raagangal",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_unarchigal_280",
-    "title": "Unarchigal (Original Soundtrack)",
-    "movie": "Unarchigal",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Shyam",
-    "singers": [
-      "Shyam"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_uravadumnenjam_368",
-    "title": "Uravadum Nenjam (Original Soundtrack)",
-    "movie": "Uravadum Nenjam",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_swargamnarakam_755",
-    "title": "Swargam Narakam (Original Soundtrack)",
-    "movie": "Swargam Narakam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_andrusinthiyaratham_900",
-    "title": "Andru Sinthiya Ratham (Original Soundtrack)",
-    "movie": "Andru Sinthiya Ratham",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_palabishegham_1132",
-    "title": "Palabishegham (Original Soundtrack)",
-    "movie": "Palabishegham",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_achchani_829",
-    "title": "Achchani (Original Soundtrack)",
-    "movie": "Achchani",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_poonthalir_1016",
-    "title": "Poonthalir (Original Soundtrack)",
-    "movie": "Poonthalir",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 60,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_thepostmanssister_171",
-    "title": "The Postman's Sister (Original Soundtrack)",
-    "movie": "The Postman's Sister",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_suryakanthi_753",
-    "title": "Suryakanthi (Original Soundtrack)",
-    "movie": "Suryakanthi",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_chittukuruvi_098",
-    "title": "Chittu Kuruvi (Original Soundtrack)",
-    "movie": "Chittu Kuruvi",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_sattamenkaiyil_1033",
-    "title": "Sattam En Kaiyil (Original Soundtrack)",
-    "movie": "Sattam En Kaiyil",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_ponnuoorukkupudhusu_048",
-    "title": "Ponnu Oorukku Pudhusu (Original Soundtrack)",
-    "movie": "Ponnu Oorukku Pudhusu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_veettukkuveeduvasapp_1025",
-    "title": "Veettukku Veedu Vasappadi (Original Soundtrack)",
-    "movie": "Veettukku Veedu Vasappadi",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_dikkatraparvathi_105",
-    "title": "Dikkatra Parvathi (Original Soundtrack)",
-    "movie": "Dikkatra Parvathi",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Chitti Babu",
-    "singers": [
-      "Chitti Babu"
-    ],
-    "mood": "Melody",
-    "popularity": 58,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_anbaithedi_669",
-    "title": "Anbai Thedi (Original Soundtrack)",
-    "movie": "Anbai Thedi",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 58,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_ellorumnallavare_245",
-    "title": "Ellorum Nallavare (Original Soundtrack)",
-    "movie": "Ellorum Nallavare",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 58,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_deivakuzhandhaigal_840",
-    "title": "Deiva Kuzhandhaigal (Original Soundtrack)",
-    "movie": "Deiva Kuzhandhaigal",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 57,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_thaai_177",
-    "title": "Thaai (Original Soundtrack)",
-    "movie": "Thaai",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 57,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_vairam_472",
-    "title": "Vairam (Original Soundtrack)",
-    "movie": "Vairam",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Thiruthuraipoondi Radhakrishnan Pappa",
-    "singers": [
-      "Thiruthuraipoondi Radhakrishnan Pappa"
-    ],
-    "mood": "Romantic",
-    "popularity": 57,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1974_avalumpennthaane_1106",
-    "title": "Avalum Penn Thaane (Original Soundtrack)",
-    "movie": "Avalum Penn Thaane",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 57,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1976_neeindrinaanillai_1084",
-    "title": "Nee Indri Naan Illai (Original Soundtrack)",
-    "movie": "Nee Indri Naan Illai",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 57,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_avargal_328",
-    "title": "Avargal (Original Soundtrack)",
-    "movie": "Avargal",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 57,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_prarthanai_027",
-    "title": "Prarthanai (Original Soundtrack)",
-    "movie": "Prarthanai",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "T. K. Ramamoorthy",
-    "singers": [
-      "T. K. Ramamoorthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 56,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_thirumagal_136",
-    "title": "Thirumagal (Original Soundtrack)",
-    "movie": "Thirumagal",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 55,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_madhurageetham_057",
-    "title": "Madhurageetham (Original Soundtrack)",
-    "movie": "Madhurageetham",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Adithyan",
-    "singers": [
-      "Adithyan"
-    ],
-    "mood": "Melody",
-    "popularity": 55,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_16vayathinile_235",
-    "title": "16 Vayathinile (Original Soundtrack)",
+    "id": "tam_1977_16vayathinile_004",
+    "title": "Senthoora Poove",
     "movie": "16 Vayathinile",
     "year": 1977,
     "decade": "1970s",
     "composer": "Ilaiyaraaja",
     "singers": [
-      "Ilaiyaraaja"
+      "S. Janaki"
     ],
-    "mood": "Melody",
-    "popularity": 55,
+    "mood": "Romantic Melody",
+    "popularity": 99,
     "language": "tamil",
-    "bannerUrl": null
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/0/01/16_Vayathinile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tam_1978_thendralumpuyalum_1082",
-    "title": "Thendralum Puyalum (Original Soundtrack)",
-    "movie": "Thendralum Puyalum",
+    "id": "tam_1975_apoorvaraagangal_035",
+    "title": "Athisaya Raagam",
+    "movie": "Apoorva Raagangal",
+    "year": 1975,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "K. J. Yesudas"
+    ],
+    "mood": "Classical / Devotional",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/05/Ganga-2015.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
+  },
+  {
+    "id": "tam_1978_ilamaioonjaladuk_044",
+    "title": "Ilamai Ennum Poongatru",
+    "movie": "Ilamai Oonjaladukirathu",
     "year": 1978,
     "decade": "1970s",
-    "composer": "Mani Sharma",
+    "composer": "Ilaiyaraaja",
     "singers": [
-      "Mani Sharma"
+      "K. J. Yesudas"
     ],
-    "mood": "Romantic",
-    "popularity": 55,
+    "mood": "Romantic Melody",
+    "popularity": 99,
     "language": "tamil",
-    "bannerUrl": null
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/9/99/Ilamai_Oonjal_Aadukirathu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tam_1970_maanavan_488",
-    "title": "Maanavan (Original Soundtrack)",
-    "movie": "Maanavan",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 54,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_meendumvazhven_764",
-    "title": "Meendum Vazhven (Original Soundtrack)",
-    "movie": "Meendum Vazhven",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 54,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_neeya_709",
-    "title": "Neeya (Original Soundtrack)",
-    "movie": "Neeya",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 54,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_cidshankar_157",
-    "title": "CID Shankar (Original Soundtrack)",
-    "movie": "CID Shankar",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Vedha",
-    "singers": [
-      "Vedha"
-    ],
-    "mood": "Romantic",
-    "popularity": 53,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1970_engalthangam_451",
-    "title": "Engal Thangam (Original Soundtrack)",
-    "movie": "Engal Thangam",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 53,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_gnanaoli_110",
-    "title": "Gnana Oli (Original Soundtrack)",
-    "movie": "Gnana Oli",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 53,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_manipayal_055",
-    "title": "Manipayal (Original Soundtrack)",
-    "movie": "Manipayal",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 53,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_ponnunjal_614",
-    "title": "Ponnunjal (Original Soundtrack)",
-    "movie": "Ponnunjal",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 53,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_aayirathiloruthi_242",
-    "title": "Aayirathil Oruthi (Original Soundtrack)",
-    "movie": "Aayirathil Oruthi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 53,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_avalumpennthaane_1105",
-    "title": "Avalum Penn Thaane (Original Soundtrack)",
-    "movie": "Avalum Penn Thaane",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 53,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_dharmayuddham_103",
-    "title": "Dharma Yuddham (Original Soundtrack)",
-    "movie": "Dharma Yuddham",
+    "id": "tam_1979_moodupani_009",
+    "title": "En Iniya Pon Nilaave",
+    "movie": "Moodu Pani",
     "year": 1979,
     "decade": "1970s",
     "composer": "Ilaiyaraaja",
     "singers": [
-      "Ilaiyaraaja"
+      "K. J. Yesudas"
     ],
-    "mood": "Melody",
-    "popularity": 53,
+    "mood": "Romantic Melody",
+    "popularity": 99,
     "language": "tamil",
-    "bannerUrl": null
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/1/17/Moodu_Pani_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tam_1971_aanavalarthiyavanamp_237",
-    "title": "Aana Valarthiya Vanampadiyude Makan (Original Soundtrack)",
-    "movie": "Aana Valarthiya Vanampadiyude Makan",
-    "year": 1971,
+    "id": "tam_1978_mullummalarum_011",
+    "title": "Senthazham Poovil",
+    "movie": "Mullum Malarum",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1979_ninaithaleinikku_022",
+    "title": "Engeyum Eppothum",
+    "movie": "Ninaithale Inikkum",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/e/e9/Ninaithale_Inikkum_1979_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tam_1977_pattinapravesam_050",
+    "title": "Vaan Nila Nila Alla",
+    "movie": "Pattina Pravesam",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1972_vasanthamaligai_067",
+    "title": "Mayakkamenna",
+    "movie": "Vasantha Maligai",
+    "year": 1972,
     "decade": "1970s",
     "composer": "K. V. Mahadevan",
     "singers": [
-      "K. V. Mahadevan"
+      "T. M. Soundararajan"
     ],
-    "mood": "Romantic",
-    "popularity": 52,
+    "mood": "Romantic Melody",
+    "popularity": 99,
     "language": "tamil",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2020/04/Antham-1992jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tam_1971_nootrukkunooru_844",
-    "title": "Nootrukku Nooru (Original Soundtrack)",
-    "movie": "Nootrukku Nooru",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Romantic",
-    "popularity": 52,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_kasethankadavulada_594",
-    "title": "Kasethan Kadavulada (Original Soundtrack)",
-    "movie": "Kasethan Kadavulada",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 52,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_mayangukiralorumaadh_058",
-    "title": "Mayangukiral Oru Maadhu (Original Soundtrack)",
-    "movie": "Mayangukiral Oru Maadhu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Romantic",
-    "popularity": 52,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_uyarndhavargal_435",
-    "title": "Uyarndhavargal (Original Soundtrack)",
-    "movie": "Uyarndhavargal",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 52,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_avanorusarithiram_439",
-    "title": "Avan Oru Sarithiram (Original Soundtrack)",
-    "movie": "Avan Oru Sarithiram",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 52,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_aayiramjenmangal_241",
-    "title": "Aayiram Jenmangal (Original Soundtrack)",
-    "movie": "Aayiram Jenmangal",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 52,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_oruveeduoruulagam_460",
-    "title": "Oru Veedu Oru Ulagam (Original Soundtrack)",
-    "movie": "Oru Veedu Oru Ulagam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 52,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_shankarsalimsimon_1066",
-    "title": "Shankar Salim Simon (Original Soundtrack)",
-    "movie": "Shankar Salim Simon",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 52,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1971_fourwalls_212",
-    "title": "Four Walls (Original Soundtrack)",
-    "movie": "Four Walls",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 51,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1973_thedivandhalakshmi_400",
-    "title": "Thedi Vandha Lakshmi (Original Soundtrack)",
-    "movie": "Thedi Vandha Lakshmi",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Rajesh Ramanath",
-    "singers": [
-      "Rajesh Ramanath"
-    ],
-    "mood": "Melody",
-    "popularity": 51,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1977_thanikudithanam_290",
-    "title": "Thani Kudithanam (Original Soundtrack)",
-    "movie": "Thani Kudithanam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 51,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_azhiyadhakolangal_332",
-    "title": "Azhiyadha Kolangal (Original Soundtrack)",
-    "movie": "Azhiyadha Kolangal",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Salil Chowdhury",
-    "singers": [
-      "Salil Chowdhury"
-    ],
-    "mood": "Melody",
-    "popularity": 51,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1972_she_681",
-    "title": "She (Original Soundtrack)",
-    "movie": "She",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 50,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1975_vairanenjam_133",
-    "title": "Vaira Nenjam (Original Soundtrack)",
-    "movie": "Vaira Nenjam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1978_punniyaboomi_741",
-    "title": "Punniya Boomi (Original Soundtrack)",
-    "movie": "Punniya Boomi",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 50,
-    "language": "tamil",
-    "bannerUrl": null
-  },
-  {
-    "id": "tam_1979_annaioruaalayam_014",
-    "title": "Annai Oru Aalayam (Original Soundtrack)",
-    "movie": "Annai Oru Aalayam",
+    "id": "tam_1979_aarilirunthuarub_066",
+    "title": "Kanmaniye Kadhal Enbathu",
+    "movie": "Aarilirunthu Arubathu Varai",
     "year": 1979,
     "decade": "1970s",
     "composer": "Ilaiyaraaja",
     "singers": [
-      "Ilaiyaraaja"
+      "S. P. Balasubrahmanyam",
+      "S. Janaki"
     ],
-    "mood": "Romantic",
-    "popularity": 50,
+    "mood": "Romantic Melody",
+    "popularity": 99,
     "language": "tamil",
-    "bannerUrl": null
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1976_annakkili_001",
+    "title": "Annakkili Unna Theduthe",
+    "movie": "Annakkili",
+    "year": 1976,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1975_apoorvaraagangal_037",
+    "title": "Yezhu Swarangalukkul",
+    "movie": "Apoorva Raagangal",
+    "year": 1975,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "Vani Jayaram"
+    ],
+    "mood": "Classical / Devotional",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/05/Ganga-2015.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
+  },
+  {
+    "id": "tam_1978_avalappadithan_024",
+    "title": "Uravugal Thodarkathai",
+    "movie": "Aval Appadithan",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1978_ilamaioonjaladuk_045",
+    "title": "Ore Naal Unai Naan",
+    "movie": "Ilamai Oonjaladukirathu",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Vani Jayaram"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/9/99/Ilamai_Oonjal_Aadukirathu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1979_ninaithaleinikku_021",
+    "title": "Ninaithale Inikkum",
+    "movie": "Ninaithale Inikkum",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/e/e9/Ninaithale_Inikkum_1979_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1979_rosappuravikkaik_028",
+    "title": "Uchi Vaguntheduthu",
+    "movie": "Rosappu Ravikkaikari",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1978_sigappurojakkal_008",
+    "title": "Ninaivo Oru Paravai",
+    "movie": "Sigappu Rojakkal",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "Kamal Haasan",
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1973_ulagamsutrumvali_031",
+    "title": "Pachai Kili Muthu Charam",
+    "movie": "Ulagam Sutrum Valiban",
+    "year": 1973,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 99,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1977_16vayathinile_005",
+    "title": "Chinnanchiru Vayathil",
+    "movie": "16 Vayathinile",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas",
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/0/01/16_Vayathinile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1979_agalvilakku_065",
+    "title": "Yedho Ninaivugal",
+    "movie": "Agal Vilakku",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas",
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1975_apoorvaraagangal_036",
+    "title": "Kaatrukkenna Veli",
+    "movie": "Apoorva Raagangal",
+    "year": 1975,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/05/Ganga-2015.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1976_bhadrakali_041",
+    "title": "Kannan Oru Kaikkuzhandhai",
+    "movie": "Bhadrakali",
+    "year": 1976,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas",
+      "P. Susheela"
+    ],
+    "mood": "Classical / Devotional",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/06/Bhadra-jpeg-300x300.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
+  },
+  {
+    "id": "tam_1977_bhuvanaorukelvik_043",
+    "title": "Vizhiyile Malarnthathu",
+    "movie": "Bhuvana Oru Kelvikuri",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1978_chittukuruvi_063",
+    "title": "Unna Nenachen Paattu Padichen",
+    "movie": "Chittukuruvi",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1970_enannan_073",
+    "title": "Nenjam Undu Nermai Undu",
+    "movie": "En Annan",
+    "year": 1970,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1970_engaveettupillai_078",
+    "title": "Naan Ungal Veettu Pillai",
+    "movie": "Enga Veettu Pillai",
+    "year": 1970,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tam_1978_ilamaioonjaladuk_046",
+    "title": "Ennadi Meenakshi",
+    "movie": "Ilamai Oonjaladukirathu",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/9/99/Ilamai_Oonjal_Aadukirathu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1974_naanavanillai_060",
+    "title": "Radha Kadhal Varatha",
+    "movie": "Naan Avanillai",
+    "year": 1974,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1979_ninaithaleinikku_020",
+    "title": "Sambo Siva Sambo",
+    "movie": "Ninaithale Inikkum",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "M. S. Viswanathan",
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/e/e9/Ninaithale_Inikkum_1979_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tam_1978_priya_015",
+    "title": "Ye Paadal Ondru",
+    "movie": "Priya",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas",
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2026/03/Priya-1981.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1971_rickshawkaran_055",
+    "title": "Azhagiya Tamizh Magal Ival",
+    "movie": "Rickshawkaran",
+    "year": 1971,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1974_thangapathakkam_053",
+    "title": "Nallathoru Kudumbam",
+    "movie": "Thangapathakkam",
+    "year": 1974,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1973_ulagamsutrumvali_034",
+    "title": "Aval Oru Navarasa Nadanam",
+    "movie": "Ulagam Sutrum Valiban",
+    "year": 1973,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Classical / Devotional",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
+  },
+  {
+    "id": "tam_1973_ulagamsutrumvali_032",
+    "title": "Nilavu Oru Pennagi",
+    "movie": "Ulagam Sutrum Valiban",
+    "year": 1973,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1972_vasanthamaligai_068",
+    "title": "Oru Kinnathai",
+    "movie": "Vasantha Maligai",
+    "year": 1972,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "T. M. Soundararajan",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2020/04/Antham-1992jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1972_vasanthamaligai_070",
+    "title": "Yaarukkaga",
+    "movie": "Vasantha Maligai",
+    "year": 1972,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 98,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2020/04/Antham-1992jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1977_16vayathinile_007",
+    "title": "Aattukkutti Muttai Ittu",
+    "movie": "16 Vayathinile",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "Malaysia Vasudevan",
+      "S. Janaki"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/0/01/16_Vayathinile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1976_annakkili_002",
+    "title": "Machana Paatheengala",
+    "movie": "Annakkili",
+    "year": 1976,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. Janaki"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1973_arangetram_059",
+    "title": "Aandavan Thodangi",
+    "movie": "Arangetram",
+    "year": 1973,
+    "decade": "1970s",
+    "composer": "V. Kumar",
+    "singers": [
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1977_avargal_062",
+    "title": "Angum Ingum",
+    "movie": "Avargal",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1977_bhuvanaorukelvik_042",
+    "title": "Raja Enbar Manthiri Enbar",
+    "movie": "Bhuvana Oru Kelvikuri",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1978_chittukuruvi_064",
+    "title": "En Kanmani",
+    "movie": "Chittukuruvi",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1977_dheepam_048",
+    "title": "Poovarasam Poo Poothachu",
+    "movie": "Dheepam",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1973_gowravam_051",
+    "title": "Neengaatha Ninaivugal",
+    "movie": "Gowravam",
+    "year": 1973,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/11/Puttinti-Gowravam-1996jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1979_kalyanaraman_029",
+    "title": "Kathal Vandhirichu",
+    "movie": "Kalyanaraman",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "Malaysia Vasudevan"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1970_maattukaravelan_072",
+    "title": "Sathiyam Idhu Sathiyam",
+    "movie": "Maattukara Velan",
+    "year": 1970,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1979_netrikkann_014",
+    "title": "Ramanin Mohanam",
+    "movie": "Netrikkann",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas",
+      "S. Janaki"
+    ],
+    "mood": "Classical / Devotional",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
+  },
+  {
+    "id": "tam_1979_ninaithaleinikku_018",
+    "title": "Engengum Kanden",
+    "movie": "Ninaithale Inikkum",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "L. R. Eswari"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/e/e9/Ninaithale_Inikkum_1979_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tam_1971_rickshawkaran_057",
+    "title": "Kadaloram Vangiya Kaatru",
+    "movie": "Rickshawkaran",
+    "year": 1971,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1979_rosappuravikkaik_027",
+    "title": "Maaman Machan",
+    "movie": "Rosappu Ravikkaikari",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "S. Janaki"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1973_sollathaanninaik_039",
+    "title": "Sollathaan Ninaikkiren",
+    "movie": "Sollathaan Ninaikkiren",
+    "year": 1973,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "M. S. Viswanathan",
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1974_thangapathakkam_054",
+    "title": "Sondhamillai Bandhamillai",
+    "movie": "Thangapathakkam",
+    "year": 1974,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1973_ulagamsutrumvali_033",
+    "title": "Sirithu Vaazha Vendum",
+    "movie": "Ulagam Sutrum Valiban",
+    "year": 1973,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tam_1979_uthiripookkal_025",
+    "title": "Kalyana Maalai",
+    "movie": "Uthiripookkal",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1972_vasanthamaligai_069",
+    "title": "Kalaimagal Kaipporule",
+    "movie": "Vasantha Maligai",
+    "year": 1972,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "P. Susheela"
+    ],
+    "mood": "Classical / Devotional",
+    "popularity": 97,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2020/04/Antham-1992jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
+  },
+  {
+    "id": "tam_1977_16vayathinile_006",
+    "title": "Sevvanthi Pookkalil Seidha Veedu",
+    "movie": "16 Vayathinile",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/0/01/16_Vayathinile.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1975_apoorvaraagangal_038",
+    "title": "Kelviyin Nayagane",
+    "movie": "Apoorva Raagangal",
+    "year": 1975,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "Vani Jayaram",
+      "B. S. Sasirekha"
+    ],
+    "mood": "Classical / Devotional",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/05/Ganga-2015.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
+  },
+  {
+    "id": "tam_1977_avargal_061",
+    "title": "Junior Junior",
+    "movie": "Avargal",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tam_1977_dheepam_049",
+    "title": "Anthapurathu Nilavu",
+    "movie": "Dheepam",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas",
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1970_enannan_074",
+    "title": "Kannan Ennum Mannan",
+    "movie": "En Annan",
+    "year": 1970,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1970_engamama_076",
+    "title": "Neela Vaanil Oodum",
+    "movie": "Enga Mama",
+    "year": 1970,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1973_gowravam_052",
+    "title": "Yamuna Nadhi Inge",
+    "movie": "Gowravam",
+    "year": 1973,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/11/Puttinti-Gowravam-1996jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1978_ilamaioonjaladuk_047",
+    "title": "Kinnaththil Then",
+    "movie": "Ilamai Oonjaladukirathu",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas",
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/9/99/Ilamai_Oonjal_Aadukirathu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1979_kalyanaraman_030",
+    "title": "Aaha Vandhirichu",
+    "movie": "Kalyanaraman",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "Malaysia Vasudevan"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1970_maattukaravelan_071",
+    "title": "Pattikada Pattanama",
+    "movie": "Maattukara Velan",
+    "year": 1970,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "T. M. Soundararajan",
+      "L. R. Eswari"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1978_mullummalarum_012",
+    "title": "Nitham Nitham Nella Choru",
+    "movie": "Mullum Malarum",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "Vani Jayaram"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1979_ninaithaleinikku_019",
+    "title": "Nizhalgalai Thaedum",
+    "movie": "Ninaithale Inikkum",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/e/e9/Ninaithale_Inikkum_1979_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1978_priya_016",
+    "title": "Akarai Cheemai",
+    "movie": "Priya",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "K. J. Yesudas"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2026/03/Priya-1981.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1971_rickshawkaran_056",
+    "title": "Kollimalai Chaaralile",
+    "movie": "Rickshawkaran",
+    "year": 1971,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan",
+      "P. Susheela"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tam_1973_sollathaanninaik_040",
+    "title": "Kalyanam Katchery",
+    "movie": "Sollathaan Ninaikkiren",
+    "year": 1973,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "L. R. Eswari"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tam_1979_uthiripookkal_026",
+    "title": "Naan Paadum Paadal",
+    "movie": "Uthiripookkal",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1972_vellivizha_058",
+    "title": "Kaintha Vedhaiyil",
+    "movie": "Velli Vizha",
+    "year": 1972,
+    "decade": "1970s",
+    "composer": "V. Kumar",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 96,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1976_annakkili_003",
+    "title": "Sontham Illai Bandham Illai",
+    "movie": "Annakkili",
+    "year": 1976,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 95,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1970_anubavampudhumai_075",
+    "title": "Muthukulikka Vaareegala",
+    "movie": "Anubavam Pudhumai",
+    "year": 1970,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan",
+      "L. R. Eswari"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 95,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tam_1978_mullummalarum_013",
+    "title": "Adi Penne",
+    "movie": "Mullum Malarum",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 95,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1971_neerumneruppum_077",
+    "title": "Kettavarey Kettavarey",
+    "movie": "Neerum Neruppum",
+    "year": 1971,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "T. M. Soundararajan"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 95,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tam_1979_ninaithaleinikku_023",
+    "title": "Aanandha Thaandavam",
+    "movie": "Ninaithale Inikkum",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "L. R. Eswari"
+    ],
+    "mood": "Classical / Devotional",
+    "popularity": 95,
+    "language": "tamil",
+    "bannerUrl": "https://upload.wikimedia.org/wikipedia/en/e/e9/Ninaithale_Inikkum_1979_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
+  },
+  {
+    "id": "tam_1978_priya_017",
+    "title": "Darling Darling",
+    "movie": "Priya",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 95,
+    "language": "tamil",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2026/03/Priya-1981.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tam_1978_sigappurojakkal_010",
+    "title": "Indha Minminikku",
+    "movie": "Sigappu Rojakkal",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "Ilaiyaraaja",
+    "singers": [
+      "Malaysia Vasudevan",
+      "S. Janaki"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 95,
+    "language": "tamil",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   }
 ]

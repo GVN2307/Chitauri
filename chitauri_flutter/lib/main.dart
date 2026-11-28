@@ -81,10 +81,17 @@ class _MainScreenState extends State<MainScreen> {
   void initState() {
     super.initState();
     _loadTracks();
-    // Run legacy upgrades once in background after app launch
-    Future.microtask(() async {
-      await YouTubeService.instance.upgradeLegacyTrackNames();
-      if (mounted) _loadTracks();
+    // Run legacy upgrades once in background safely deferred after initial frame render
+    Future.delayed(const Duration(seconds: 4), () async {
+      try {
+        final prefs = await SharedPreferences.getInstance();
+        final alreadyUpgraded = prefs.getBool('legacy_track_names_upgraded_v4') ?? false;
+        if (!alreadyUpgraded) {
+          await YouTubeService.instance.upgradeLegacyTrackNames();
+          await prefs.setBool('legacy_track_names_upgraded_v4', true);
+          if (mounted) _loadTracks();
+        }
+      } catch (_) {}
     });
 
     // Check first-launch language onboarding

@@ -27,6 +27,7 @@ class DynamicPlaylistMix {
   final String title;
   final String subtitle;
   final String iconName;
+  final String? assetCoverPath;
   final List<TeluguSong> tracks;
 
   const DynamicPlaylistMix({
@@ -34,6 +35,7 @@ class DynamicPlaylistMix {
     required this.title,
     required this.subtitle,
     required this.iconName,
+    this.assetCoverPath,
     required this.tracks,
   });
 }
@@ -69,6 +71,7 @@ class TasteProfiler {
   final Set<String> _seenFingerprintsSet = {};
 
   bool _isInitialized = false;
+  Completer<void>? _initCompleter;
 
   Map<String, double> get composerWeights => Map.unmodifiable(_composerWeights);
   Map<String, double> get singerWeights => Map.unmodifiable(_singerWeights);
@@ -93,6 +96,11 @@ class TasteProfiler {
   /// Initialize and load taste profile from local disk
   Future<void> initialize() async {
     if (_isInitialized) return;
+    if (_initCompleter != null) {
+      return _initCompleter!.future;
+    }
+    final completer = Completer<void>();
+    _initCompleter = completer;
 
     try {
       final file = await _getProfileFile();
@@ -156,10 +164,17 @@ class TasteProfiler {
 
     _normalizeAllWeights();
     _isInitialized = true;
+    completer.complete();
+    _initCompleter = null;
   }
 
   String _normalizeTitleKey(String title) {
-    return title.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]'), '').trim();
+    var clean = title.toLowerCase();
+    // Strip common YouTube fluff and brackets
+    clean = clean.replaceAll(RegExp(r'\((full\s+video|lyric\s+video|official|audio|video|lyrical|hd|4k|song|audio\s+song)[^)]*\)', caseSensitive: false), '');
+    clean = clean.replaceAll(RegExp(r'\[(full\s+video|lyric\s+video|official|audio|video|lyrical|hd|4k|song|audio\s+song)[^\]]*\]', caseSensitive: false), '');
+    clean = clean.replaceAll(RegExp(r'\b(full\s+video\s+song|lyric\s+video|official\s+video|video\s+song|audio\s+song|lyrical\s+song)\b', caseSensitive: false), '');
+    return clean.replaceAll(RegExp(r'[^a-z0-9]'), '').trim();
   }
 
   void _normalizeAllWeights() {
@@ -268,12 +283,22 @@ class TasteProfiler {
     }
   }
 
-  /// Check whether a song is already downloaded
+  /// Check whether a song is already downloaded using deterministic multi-key matching
   bool isSongDownloaded(TeluguSong song) {
     if (_downloadedSongIds.contains(song.id)) return true;
     final key = _normalizeTitleKey(song.title);
+    if (key.isEmpty) return false;
     if (_downloadedTitleKeys.contains(key)) return true;
     if (_downloadedFingerprints.contains(song.canonicalFingerprint)) return true;
+
+    // Fuzzy substring matching: matches "Samajavaragamana" with "Samajavaragamana Full Video Song"
+    for (final downloadedKey in _downloadedTitleKeys) {
+      if (downloadedKey.length >= 4 && key.length >= 4) {
+        if (downloadedKey.contains(key) || key.contains(downloadedKey)) {
+          return true;
+        }
+      }
+    }
     return false;
   }
 
@@ -625,6 +650,7 @@ class TasteProfiler {
         title: c['title'] as String,
         subtitle: c['subtitle'] as String,
         iconName: c['icon'] as String,
+        assetCoverPath: 'assets/mix_covers/${c['id']}.png',
         tracks: selected,
       ));
     }

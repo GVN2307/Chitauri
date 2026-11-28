@@ -12,6 +12,7 @@ import '../services/youtube_service.dart';
 import '../theme/pulse_theme.dart';
 import '../widgets/cached_banner_image.dart';
 import '../widgets/language_onboarding_dialog.dart';
+import '../services/recommendation_ml_engine.dart';
 
 enum RecommendationViewMode {
   iconGrid,
@@ -44,6 +45,10 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     with AutomaticKeepAliveClientMixin {
   final TeluguCatalogService _catalogService = TeluguCatalogService.instance;
   final TasteProfiler _tasteProfiler = TasteProfiler.instance;
+  final RecommendationMlEngine _mlEngine = RecommendationMlEngine.instance;
+
+  MoodCategory? _activeMoodFilter;
+  MoodSuggestion? _currentMoodSuggestion;
 
   @override
   bool get wantKeepAlive => true;
@@ -128,6 +133,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
             _completedSongIds.add(event.songId);
             _downloadProgress.remove(event.songId);
             _downloadStatusText.remove(event.songId);
+            _tasteProfiler.addDownloadedSong(event.songId, event.title);
           } else {
             _downloadProgress[event.songId] = event.progress;
             _downloadStatusText[event.songId] = event.statusText;
@@ -157,9 +163,14 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
 
     await _tasteProfiler.initialize();
     await _catalogService.initializeCatalog();
+    if (!mounted) return;
     _topComposers = _tasteProfiler.getTopComposers(limit: 5);
     _applyFilterAndSort();
-    _isLoading = false;
+    if (mounted) {
+      setState(() {
+        _isLoading = false;
+      });
+    }
   }
 
   void _applyFilterAndSort() {
@@ -177,26 +188,33 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
 
     // 2. Filter Pool based on Category Filter Chips
     List<TeluguSong> filteredPool = [];
-    switch (_selectedFilter) {
-      case 'For You':
-        filteredPool = rawPool;
-        break;
-      case '70s–80s Retro':
-        filteredPool = rawPool.where((s) => s.decade == '1970s' || s.decade == '1980s').toList();
-        break;
-      case '90s–00s Gold':
-        filteredPool = rawPool.where((s) => s.decade == '1990s' || s.decade == '2000s').toList();
-        break;
-      case '2010s–20s Hits':
-        filteredPool = rawPool.where((s) => s.decade == '2010s' || s.decade == '2020s').toList();
-        break;
-      default:
-        filteredPool = rawPool.where((s) => s.composer.toLowerCase().contains(_selectedFilter.toLowerCase())).toList();
-        break;
+    if (_activeMoodFilter != null) {
+      filteredPool = _mlEngine.clusterByMoodKNN(rawPool, _activeMoodFilter!, k: 50);
+    } else {
+      switch (_selectedFilter) {
+        case 'For You':
+          filteredPool = rawPool;
+          break;
+        case '70s–80s Retro':
+          filteredPool = rawPool.where((s) => s.decade == '1970s' || s.decade == '1980s').toList();
+          break;
+        case '90s–00s Gold':
+          filteredPool = rawPool.where((s) => s.decade == '1990s' || s.decade == '2000s').toList();
+          break;
+        case '2010s–20s Hits':
+          filteredPool = rawPool.where((s) => s.decade == '2010s' || s.decade == '2020s').toList();
+          break;
+        default:
+          filteredPool = rawPool.where((s) => s.composer.toLowerCase().contains(_selectedFilter.toLowerCase())).toList();
+          break;
+      }
     }
 
-    // 3. Rank candidate songs using TasteProfiler
-    var ranked = _tasteProfiler.rankSongs(filteredPool, excludeDownloaded: false);
+    _currentMoodSuggestion = _mlEngine.detectContextualMood(rawPool);
+
+    // 3. Rank candidate songs using TasteProfiler (Strictly exclude downloaded songs from "For You")
+    final bool isForYou = (_selectedFilter == 'For You');
+    var ranked = _tasteProfiler.rankSongs(filteredPool, excludeDownloaded: isForYou);
 
     // 4. Apply Sorting
     switch (_sortOption) {
@@ -209,10 +227,22 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
         ranked.sort((a, b) => b.song.title.toLowerCase().compareTo(a.song.title.toLowerCase()));
         break;
       case RecommendationSortOption.latestFirst:
-        ranked.sort((a, b) => b.song.year.compareTo(a.song.year));
+        ranked.sort((a, b) {
+          final yr = b.song.year.compareTo(a.song.year);
+          if (yr != 0) return yr;
+          final pop = b.song.popularity.compareTo(a.song.popularity);
+          if (pop != 0) return pop;
+          return a.song.title.toLowerCase().compareTo(b.song.title.toLowerCase());
+        });
         break;
       case RecommendationSortOption.oldestFirst:
-        ranked.sort((a, b) => a.song.year.compareTo(b.song.year));
+        ranked.sort((a, b) {
+          final yr = a.song.year.compareTo(b.song.year);
+          if (yr != 0) return yr;
+          final pop = b.song.popularity.compareTo(a.song.popularity);
+          if (pop != 0) return pop;
+          return a.song.title.toLowerCase().compareTo(b.song.title.toLowerCase());
+        });
         break;
     }
 
@@ -256,18 +286,18 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     final isDownloaded = _completedSongIds.contains(song.id) || _tasteProfiler.isSongDownloaded(song);
     if (isDownloaded) {
       final tracks = await StorageService.instance.loadTracks();
-      final match = tracks.firstWhere(
-        (t) => t.id == song.id || t.title.toLowerCase().contains(song.cleanTitle.toLowerCase()),
-        orElse: () => tracks.isNotEmpty ? tracks.first : Track(
-          id: song.id,
-          title: song.title,
-          artist: song.subtitle,
-          filePath: '',
-          durationSecs: 240,
-          fileSize: 0,
-        ),
-      );
-      if (match.filePath.isNotEmpty) {
+      Track? match;
+      try {
+        match = tracks.firstWhere(
+          (t) =>
+              t.id == song.id ||
+              t.title.toLowerCase().trim() == song.title.toLowerCase().trim() ||
+              t.title.toLowerCase().contains(song.cleanTitle.toLowerCase()) ||
+              song.cleanTitle.toLowerCase().contains(t.title.toLowerCase()),
+        );
+      } catch (_) {}
+
+      if (match != null && match.filePath.isNotEmpty) {
         await AudioPlayerService.instance.playTrack(match, tracks);
         return;
       }
@@ -279,13 +309,12 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
   Future<void> _triggerDownload(TeluguSong song) async {
     if (_downloadProgress.containsKey(song.id)) return;
 
-    // Immediate exclusion from "For You" feed
+    // Register downloaded song for taste profiling
     _tasteProfiler.addDownloadedSong(song.id, song.title);
 
     setState(() {
       _downloadProgress[song.id] = 0.05;
       _downloadStatusText[song.id] = '0%';
-      _allRankedSongs.removeWhere((s) => s.song.id == song.id);
     });
 
     if (widget.onStartDownload != null) {
@@ -392,14 +421,26 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                       const SizedBox(height: 16),
                       Row(
                         children: [
-                          Container(
-                            padding: const EdgeInsets.all(10),
-                            decoration: BoxDecoration(
-                              color: PulseColors.primaryMint.withOpacity(0.15),
+                          if (mix.assetCoverPath != null) ...[
+                            ClipRRect(
                               borderRadius: BorderRadius.circular(12),
+                              child: Image.asset(
+                                mix.assetCoverPath!,
+                                width: 50,
+                                height: 50,
+                                fit: BoxFit.cover,
+                              ),
                             ),
-                            child: const Icon(Icons.auto_awesome, color: PulseColors.primaryMint, size: 24),
-                          ),
+                          ] else ...[
+                            Container(
+                              padding: const EdgeInsets.all(10),
+                              decoration: BoxDecoration(
+                                color: PulseColors.primaryMint.withOpacity(0.15),
+                                borderRadius: BorderRadius.circular(12),
+                              ),
+                              child: const Icon(Icons.auto_awesome, color: PulseColors.primaryMint, size: 24),
+                            ),
+                          ],
                           const SizedBox(width: 12),
                           Expanded(
                             child: Column(
@@ -555,6 +596,39 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     );
   }
 
+  Future<void> _handleRefresh() async {
+    setState(() {
+      _refreshCounter++;
+      _tasteProfiler.clearSessionImpressions();
+    });
+    try {
+      final added = await _catalogService.fetchDnaTunedSlice(
+        profiler: _tasteProfiler,
+        language: _selectedLanguage,
+      );
+      if (!mounted) return;
+      _applyFilterAndSort();
+      if (added > 0) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              '⚡ DNA Slice synced: +$added fresh tracks tuned to your taste',
+              style: const TextStyle(color: PulseColors.primaryMint, fontWeight: FontWeight.bold),
+            ),
+            backgroundColor: PulseColors.cardSurface,
+            duration: const Duration(seconds: 2),
+            behavior: SnackBarBehavior.floating,
+          ),
+        );
+      }
+    } catch (e) {
+      debugPrint('Error during onRefresh: $e');
+      if (mounted) {
+        _applyFilterAndSort();
+      }
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     super.build(context);
@@ -569,14 +643,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     return RefreshIndicator(
       color: PulseColors.primaryMint,
       backgroundColor: PulseColors.cardSurface,
-      onRefresh: () async {
-        setState(() {
-          _refreshCounter++;
-          _tasteProfiler.clearSessionImpressions();
-        });
-        await _catalogService.refreshFromCloud(language: _selectedLanguage);
-        _applyFilterAndSort();
-      },
+      onRefresh: _handleRefresh,
       child: CustomScrollView(
         controller: _scrollController,
         slivers: [
@@ -650,6 +717,10 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                   _buildSpotifyCompactMixGrid(),
                   const SizedBox(height: 16),
                 ],
+
+                // Mood AI & Random Forest Shuffler
+                _buildMoodUnderstandingShelf(),
+                const SizedBox(height: 16),
 
                 // Section 2: "Picked For Your Rhythm-DNA" Spotlight Shelf
                 if (_spotlightSongs.isNotEmpty) ...[
@@ -872,15 +943,31 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                 children: [
                   ClipRRect(
                     borderRadius: const BorderRadius.horizontal(left: Radius.circular(8)),
-                    child: CachedBannerImage(
-                      imageUrl: firstBanner,
-                      movie: mix.tracks.isNotEmpty ? mix.tracks.first.movie : null,
-                      language: mix.tracks.isNotEmpty ? mix.tracks.first.language : null,
-                      videoId: mix.tracks.isNotEmpty ? mix.tracks.first.id : null,
-                      width: 54,
-                      height: 54,
-                      fit: BoxFit.cover,
-                    ),
+                    child: mix.assetCoverPath != null
+                        ? Image.asset(
+                            mix.assetCoverPath!,
+                            width: 54,
+                            height: 54,
+                            fit: BoxFit.cover,
+                            errorBuilder: (_, __, ___) => CachedBannerImage(
+                              imageUrl: firstBanner,
+                              movie: mix.tracks.isNotEmpty ? mix.tracks.first.movie : null,
+                              language: mix.tracks.isNotEmpty ? mix.tracks.first.language : null,
+                              videoId: mix.tracks.isNotEmpty ? mix.tracks.first.id : null,
+                              width: 54,
+                              height: 54,
+                              fit: BoxFit.cover,
+                            ),
+                          )
+                        : CachedBannerImage(
+                            imageUrl: firstBanner,
+                            movie: mix.tracks.isNotEmpty ? mix.tracks.first.movie : null,
+                            language: mix.tracks.isNotEmpty ? mix.tracks.first.language : null,
+                            videoId: mix.tracks.isNotEmpty ? mix.tracks.first.id : null,
+                            width: 54,
+                            height: 54,
+                            fit: BoxFit.cover,
+                          ),
                   ),
                   const SizedBox(width: 8),
                   Expanded(
@@ -926,6 +1013,230 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     );
   }
 
+  void _triggerRandomForestShuffle() {
+    final rawPool = _selectedLanguage == 'all'
+        ? _catalogService.allSongs.where((s) => _userLanguages.contains(s.language.toLowerCase())).toList()
+        : _catalogService.allSongs.where((s) => s.language.toLowerCase() == _selectedLanguage.toLowerCase()).toList();
+
+    setState(() {
+      _refreshCounter++;
+      _activeMoodFilter = null;
+      final forestShuffled = _mlEngine.randomForestMoodShuffle(
+        rawPool,
+        count: 36,
+        explorationRate: 0.40,
+        randomSeed: _refreshCounter * 47 + DateTime.now().minute,
+      );
+      _allRankedSongs = forestShuffled.map((song) => ScoredTeluguSong(
+        song: song,
+        score: (song.popularity / 100.0).clamp(0.70, 0.99),
+        recommendationReason: '🌲 Random Forest Discovery',
+      )).toList();
+      _displayedCount = 24.clamp(0, _allRankedSongs.length);
+    });
+
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: const Row(
+          children: [
+            Icon(Icons.forest_rounded, color: PulseColors.onPrimary, size: 20),
+            SizedBox(width: 8),
+            Expanded(
+              child: Text(
+                'Random Forest shuffled songs & moods across diverse clusters!',
+                style: TextStyle(color: PulseColors.onPrimary, fontWeight: FontWeight.bold, fontSize: 12),
+              ),
+            ),
+          ],
+        ),
+        backgroundColor: const Color(0xFF2E7D32),
+        behavior: SnackBarBehavior.floating,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+        duration: const Duration(seconds: 2),
+      ),
+    );
+  }
+
+  String _getMoodChipLabel(MoodCategory cat) {
+    switch (cat) {
+      case MoodCategory.breezyMelody:
+        return '🌸 Melody';
+      case MoodCategory.massEnergy:
+        return '⚡ Mass Beats';
+      case MoodCategory.chillLofi:
+        return '🌙 Late Night';
+      case MoodCategory.deepPathos:
+        return '💔 Pathos';
+      case MoodCategory.retroGold:
+        return '📻 Retro 80s';
+      case MoodCategory.upbeatParty:
+        return '🎉 Peppy Pop';
+    }
+  }
+
+  Widget _buildMoodUnderstandingShelf() {
+    if (_currentMoodSuggestion == null) return const SizedBox.shrink();
+    final suggestion = _currentMoodSuggestion!;
+
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              const Icon(Icons.psychology_outlined, color: PulseColors.primaryMint, size: 20),
+              const SizedBox(width: 6),
+              const Text(
+                'Mood AI & Exploration',
+                style: TextStyle(
+                  color: PulseColors.textWhite,
+                  fontSize: 16,
+                  fontWeight: FontWeight.bold,
+                  letterSpacing: -0.2,
+                ),
+              ),
+              const Spacer(),
+              // Random Forest Shuffle action button
+              InkWell(
+                onTap: _triggerRandomForestShuffle,
+                borderRadius: BorderRadius.circular(12),
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                  decoration: BoxDecoration(
+                    gradient: const LinearGradient(
+                      colors: [Color(0xFF2E7D32), Color(0xFF1B5E20)],
+                    ),
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(color: PulseColors.primaryMint.withOpacity(0.5)),
+                  ),
+                  child: const Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Icon(Icons.shuffle_rounded, color: Colors.white, size: 14),
+                      SizedBox(width: 4),
+                      Text(
+                        'Forest Shuffle',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 11,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+
+          // Contextual Mood Card
+          Container(
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              color: PulseColors.surfaceContainerHigh,
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: PulseColors.primaryMint.withOpacity(0.2)),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Container(
+                      padding: const EdgeInsets.all(8),
+                      decoration: BoxDecoration(
+                        color: PulseColors.primaryMint.withOpacity(0.15),
+                        shape: BoxShape.circle,
+                      ),
+                      child: const Icon(Icons.auto_awesome, color: PulseColors.primaryMint, size: 18),
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            suggestion.title,
+                            style: const TextStyle(
+                              color: PulseColors.textWhite,
+                              fontWeight: FontWeight.bold,
+                              fontSize: 14,
+                            ),
+                          ),
+                          const SizedBox(height: 2),
+                          Text(
+                            suggestion.timeReason,
+                            style: const TextStyle(
+                              color: PulseColors.primaryMint,
+                              fontSize: 11,
+                              fontWeight: FontWeight.w500,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    if (_activeMoodFilter != null)
+                      TextButton(
+                        onPressed: () {
+                          setState(() {
+                            _activeMoodFilter = null;
+                          });
+                          _applyFilterAndSort();
+                        },
+                        child: const Text('Reset', style: TextStyle(color: PulseColors.textMuted, fontSize: 11)),
+                      ),
+                  ],
+                ),
+                const SizedBox(height: 10),
+
+                // Horizontal Interactive Mood Chips
+                SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(
+                    children: MoodCategory.values.map((cat) {
+                      final isSelected = _activeMoodFilter == cat;
+                      final label = _getMoodChipLabel(cat);
+                      return Padding(
+                        padding: const EdgeInsets.only(right: 6),
+                        child: ChoiceChip(
+                          label: Text(
+                            label,
+                            style: TextStyle(
+                              fontSize: 11,
+                              fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
+                              color: isSelected ? PulseColors.onPrimary : PulseColors.textWhite,
+                            ),
+                          ),
+                          selected: isSelected,
+                          selectedColor: PulseColors.primaryMint,
+                          backgroundColor: PulseColors.surfaceContainerLowest,
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(16),
+                            side: BorderSide(
+                              color: isSelected ? PulseColors.primaryMint : const Color(0x2AFFFFFF),
+                            ),
+                          ),
+                          onSelected: (selected) {
+                            setState(() {
+                              _activeMoodFilter = selected ? cat : null;
+                            });
+                            _applyFilterAndSort();
+                          },
+                        ),
+                      );
+                    }).toList(),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
   // Section 2: "Picked For Your Rhythm-DNA" Spotlight Shelf (Horizontal scrolling)
   Widget _buildSpotlightShelf() {
     return SizedBox(
@@ -938,8 +1249,10 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
         itemBuilder: (context, index) {
           final song = _spotlightSongs[index];
           final isSaved = _completedSongIds.contains(song.id) || _tasteProfiler.isSongDownloaded(song);
+          final isDownloading = _downloadProgress.containsKey(song.id);
 
           return GestureDetector(
+            key: ValueKey('spotlight_song_${song.id}'),
             onTap: () => _onSongCardTap(song),
             child: Container(
               width: 136,
@@ -956,6 +1269,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                     child: Stack(
                       children: [
                         CachedBannerImage(
+                          key: ValueKey('banner_spotlight_${song.id}'),
                           imageUrl: song.bannerUrl,
                           movie: song.movie,
                           language: song.language,
@@ -1005,11 +1319,18 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                                 ),
                               ),
                             ),
-                            Icon(
-                              isSaved ? Icons.check_circle_rounded : Icons.download_rounded,
-                              color: PulseColors.primaryMint,
-                              size: 15,
-                            ),
+                            if (isDownloading)
+                              const SizedBox(
+                                width: 14,
+                                height: 14,
+                                child: CircularProgressIndicator(strokeWidth: 1.8, color: PulseColors.primaryMint),
+                              )
+                            else
+                              Icon(
+                                isSaved ? Icons.check_circle_rounded : Icons.download_rounded,
+                                color: PulseColors.primaryMint,
+                                size: 15,
+                              ),
                           ],
                         ),
                         const SizedBox(height: 2),
@@ -1148,6 +1469,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     final isDownloading = _downloadProgress.containsKey(song.id);
 
     return Container(
+      key: ValueKey('grid_song_${song.id}'),
       decoration: BoxDecoration(
         color: PulseColors.cardSurface,
         borderRadius: BorderRadius.circular(14),
@@ -1166,6 +1488,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
                   fit: StackFit.expand,
                   children: [
                     CachedBannerImage(
+                      key: ValueKey('banner_grid_${song.id}'),
                       imageUrl: song.bannerUrl,
                       movie: song.movie,
                       language: song.language,
@@ -1244,6 +1567,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     final isDownloading = _downloadProgress.containsKey(song.id);
 
     return Container(
+      key: ValueKey('list_song_${song.id}'),
       margin: const EdgeInsets.only(bottom: 8),
       decoration: BoxDecoration(
         color: PulseColors.cardSurface,
@@ -1255,6 +1579,7 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
         leading: ClipRRect(
           borderRadius: BorderRadius.circular(8),
           child: CachedBannerImage(
+            key: ValueKey('banner_compact_${song.id}'),
             imageUrl: song.bannerUrl,
             movie: song.movie,
             language: song.language,

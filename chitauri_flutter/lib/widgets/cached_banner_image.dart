@@ -45,14 +45,26 @@ class _CachedBannerImageState extends State<CachedBannerImage> {
   @override
   void initState() {
     super.initState();
-    _loadImage();
+    if (widget.imageUrl != null && CachedBannerImage._memCache.containsKey(widget.imageUrl!)) {
+      _imageBytes = CachedBannerImage._memCache[widget.imageUrl!];
+      _isLoading = false;
+      _hasError = false;
+    } else {
+      _loadImage();
+    }
   }
 
   @override
   void didUpdateWidget(covariant CachedBannerImage oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.imageUrl != widget.imageUrl || oldWidget.movie != widget.movie) {
-      _loadImage();
+      if (widget.imageUrl != null && CachedBannerImage._memCache.containsKey(widget.imageUrl!)) {
+        _imageBytes = CachedBannerImage._memCache[widget.imageUrl!];
+        _isLoading = false;
+        _hasError = false;
+      } else {
+        _loadImage();
+      }
     }
   }
 
@@ -118,8 +130,14 @@ class _CachedBannerImageState extends State<CachedBannerImage> {
         return;
       }
 
-      // 3. Download from CDN
-      final resp = await http.get(Uri.parse(url)).timeout(const Duration(seconds: 7));
+      // 3. Download from CDN with browser User-Agent to bypass 403 blocks
+      final resp = await http.get(
+        Uri.parse(url),
+        headers: const {
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+          'Accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8',
+        },
+      ).timeout(const Duration(seconds: 7));
       if (resp.statusCode == 200 && resp.bodyBytes.length > 500) {
         final bytes = resp.bodyBytes;
         await diskFile.writeAsBytes(bytes, flush: true);

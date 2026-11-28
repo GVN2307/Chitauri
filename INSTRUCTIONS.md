@@ -191,3 +191,19 @@ cargo run
 ```powershell
 cargo build --release
 ```
+
+---
+
+## 5. Strict Zero-Placeholder Mandate & Deep Music Tagger (CRNN) Standards
+
+1. **Zero Placeholder Invariant**:
+   * No placeholders, seeded mock titles, dummy fallbacks (`"Cinema Track"`, `"Cinema Composer"`, `"Unknown Song"`), citation strings, or numbers/dates (`"10"`, `"21"`, `"Feb"`, `"May"`, `"SEP"`) are permitted anywhere in the catalog, services, or UI.
+   * Only 100% verified, raw real-world data is permitted to flow through the application.
+
+2. **CRNN Deep-Music-Tagger (`kristijanbartol/Deep-Music-Tagger`) Genre Classification**:
+   * Music classification and Rhythm-DNA tagging must follow the CRNN architecture:
+     * Extract Log-Mel Spectrogram representations using STFT with 96/128 Mel frequency bins.
+     * Use 2D Convolutional layers (`Conv2D` + `BatchNorm` + `ELU` + `MaxPool2D`) for spectral/timbral feature extraction.
+     * Use Recurrent layers (`GRU`/`LSTM`) for temporal sequence rhythm pulse modeling.
+     * Dense output layers classify into verified genres and populate `tempoBucket`, `vibeCategory`, `instrumentation`, and `energyLevel`.
+

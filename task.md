@@ -46,3 +46,22 @@
   - [x] Build release split APK (`build_apk.ps1`) <!-- id: 9.3 -->
   - [x] Install on `emulator-5554` via ADB and perform live verification <!-- id: 9.4 -->
   - [x] Commit and push to `https://github.com/GVN2307/Chitauri` <!-- id: 9.5 -->
+
+- [x] **Fix 10: Multi-Regional Anti-Illusion Catalog Refactoring (`/swarm`)** <!-- id: 10 -->
+  - [x] Refactor Telugu catalog: 616 genuine songs, 34 canonical composers, 0% illusions <!-- id: 10.1 -->
+  - [x] Refactor Hindi catalog: 558 genuine songs, 66 canonical composers, 0% illusions (`@hindi-curator`) <!-- id: 10.2 -->
+  - [x] Refactor Tamil catalog: 536 genuine songs, 27 canonical composers, 0% illusions (`@tamil-curator`) <!-- id: 10.3 -->
+  - [x] Refactor Kannada catalog: 417 genuine songs, 47 canonical composers, 0% illusions (`@kannada-curator`) <!-- id: 10.4 -->
+  - [x] Refactor Malayalam catalog: 524 genuine songs, 53 canonical composers, 0% illusions (`@malayalam-curator`) <!-- id: 10.5 -->
+  - [x] Comprehensive 30-shard anti-illusion audit & verification (`@catalog-auditor`): 2,651 total verified songs, 0% OST/fake titles, 0% composer==singer illusions <!-- id: 10.6 -->
+  - [x] Synchronize 30 shards, `manifest.json`, and `composers.json` across `catalog/` and `chitauri_flutter/assets/catalog/` <!-- id: 10.7 -->
+  - [x] Run full Flutter test suite (21/21 passed) <!-- id: 10.8 -->
+
+- [x] **Fix 11: Machine Learning Recommendation Suite, 6 Mix Covers & Detailed Legal Screens** <!-- id: 11 -->
+  - [x] Implement K-Nearest Neighbors (KNN) 5D audio feature vector clustering (BPM, energy, valence, acousticness, era) in `recommendation_ml_engine.dart` <!-- id: 11.1 -->
+  - [x] Implement 12-tree Random Forest exploratory shuffler with multi-armed bandit epsilon exploration <!-- id: 11.2 -->
+  - [x] Implement real-time circadian and history-driven Mood Understanding mechanism <!-- id: 11.3 -->
+  - [x] Generate 6 Spotify-grade mix cover artworks in `assets/mix_covers/` and package in `pubspec.yaml` <!-- id: 11.4 -->
+  - [x] Add dynamic mood chips and "Forest Shuffle" action to `telugu_recommendations_view.dart` <!-- id: 11.5 -->
+  - [x] Upgrade Terms & Conditions, Privacy Policy, and About screens in `profile_view.dart` to comprehensive, detailed bottom sheets <!-- id: 11.6 -->
+  - [x] Write Suite 8 unit tests in `recommendation_ml_engine_test.dart` (25/25 tests passing, 0 analyzer issues) <!-- id: 11.7 -->

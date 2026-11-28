@@ -1,6527 +1,1255 @@
 [
   {
-    "id": "tel_1971_dasarabullodu_185",
-    "title": "Dasara Bullodu (Original Soundtrack)",
-    "movie": "Dasara Bullodu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 97,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_rajmahal_797",
-    "title": "Raj Mahal (Original Soundtrack)",
-    "movie": "Raj Mahal",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "P. Adinarayana Rao",
-    "singers": [
-      "P. Adinarayana Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_dorababu_287",
-    "title": "Dorababu (Original Soundtrack)",
-    "movie": "Dorababu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "J. V. Raghavulu",
-    "singers": [
-      "J. V. Raghavulu"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_thulambaram_835",
-    "title": "Thulambaram (Original Soundtrack)",
-    "movie": "Thulambaram",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 97,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_suryachandrulu_1108",
-    "title": "Surya Chandrulu (Original Soundtrack)",
-    "movie": "Surya Chandrulu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Viswanathan–Ramamoorthy",
-    "singers": [
-      "Viswanathan–Ramamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 97,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_merupuveerudu_607",
-    "title": "Merupu Veerudu (Original Soundtrack)",
-    "movie": "Merupu Veerudu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Shakthikanth Karthick",
-    "singers": [
-      "Shakthikanth Karthick"
-    ],
-    "mood": "Melody",
-    "popularity": 96,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_vikramarkavijayam_1094",
-    "title": "Vikramarka Vijayam (Original Soundtrack)",
-    "movie": "Vikramarka Vijayam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "M. M. Srilekha",
-    "singers": [
-      "M. M. Srilekha"
-    ],
-    "mood": "Melody",
-    "popularity": 96,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_vaadeveedu_422",
-    "title": "Vaade Veedu (Original Soundtrack)",
-    "movie": "Vaade Veedu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_okanarivandatupakulu_578",
-    "title": "Oka Nari Vanda Tupakulu (Original Soundtrack)",
-    "movie": "Oka Nari Vanda Tupakulu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Rahul Raj",
-    "singers": [
-      "Rahul Raj"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_errakotaveerudu_805",
-    "title": "Errakota Veerudu (Original Soundtrack)",
-    "movie": "Errakota Veerudu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Vivek Sagar",
-    "singers": [
-      "Vivek Sagar"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_khaidikalidasu_959",
-    "title": "Khaidi Kalidasu (Original Soundtrack)",
-    "movie": "Khaidi Kalidasu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Simon K. King",
-    "singers": [
-      "Simon K. King"
-    ],
-    "mood": "Romantic",
-    "popularity": 96,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_thallapellama_406",
-    "title": "Thalla? Pellama? (Original Soundtrack)",
-    "movie": "Thalla? Pellama?",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Thotakura Venkata Raju",
-    "singers": [
-      "Thotakura Venkata Raju"
-    ],
-    "mood": "Romantic",
-    "popularity": 95,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_tallikodukulu_818",
-    "title": "Tallikodukulu (Original Soundtrack)",
-    "movie": "Tallikodukulu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Chandan Shetty",
-    "singers": [
-      "Chandan Shetty"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_devuduchesinapelli_856",
-    "title": "Devudu Chesina Pelli (Original Soundtrack)",
-    "movie": "Devudu Chesina Pelli",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Bheems Ceciroleo",
-    "singers": [
-      "Bheems Ceciroleo"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_kalanthakulu_967",
-    "title": "Kalanthakulu (Original Soundtrack)",
-    "movie": "Kalanthakulu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 95,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_driverramudu_043",
-    "title": "Driver Ramudu (Original Soundtrack)",
-    "movie": "Driver Ramudu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_karthikadeepam_077",
-    "title": "Karthika Deepam (Original Soundtrack)",
-    "movie": "Karthika Deepam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_mandegundelu_1115",
-    "title": "Mande Gundelu (Original Soundtrack)",
-    "movie": "Mande Gundelu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "B. Gopalam",
-    "singers": [
-      "B. Gopalam"
-    ],
-    "mood": "Melody",
-    "popularity": 95,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_yuddhabhoomi1971beyo_793",
-    "title": "Yuddha Bhoomi (1971 Beyond Borders) (Original Soundtrack)",
-    "movie": "Yuddha Bhoomi (1971 Beyond Borders)",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "B. Narsing Rao",
-    "singers": [
-      "B. Narsing Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_vichitrabandham_288",
-    "title": "Vichitra Bandham (Original Soundtrack)",
-    "movie": "Vichitra Bandham",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_anthamanamanchike_1066",
-    "title": "Antha Mana Manchike (Original Soundtrack)",
-    "movie": "Antha Mana Manchike",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Gali Penchala Narasimha Rao",
-    "singers": [
-      "Gali Penchala Narasimha Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_dhanavanthulugunavan_826",
-    "title": "Dhanavanthulu Gunavanthulu (Original Soundtrack)",
-    "movie": "Dhanavanthulu Gunavanthulu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Sunny M.R.",
-    "singers": [
-      "Sunny M.R."
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_alluriseetaramaraju_1070",
-    "title": "Alluri Seetarama Raju (Original Soundtrack)",
+    "id": "tel_1974_alluriseetaramar_016",
+    "title": "Telugu Veera Levara",
     "movie": "Alluri Seetarama Raju",
     "year": 1974,
     "decade": "1970s",
-    "composer": "S. Hanumantha Rao",
-    "singers": [
-      "S. Hanumantha Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_pooja_339",
-    "title": "Pooja (Original Soundtrack)",
-    "movie": "Pooja",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Rajan-Nagendra",
-    "singers": [
-      "Rajan-Nagendra"
-    ],
-    "mood": "Romantic",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_puttintigowravam_869",
-    "title": "Puttinti Gowravam (Original Soundtrack)",
-    "movie": "Puttinti Gowravam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Ramana Gogula",
-    "singers": [
-      "Ramana Gogula"
-    ],
-    "mood": "Romantic",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_jaganmohini_100",
-    "title": "Jaganmohini (Original Soundtrack)",
-    "movie": "Jaganmohini",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "J. K. Bharavi",
-    "singers": [
-      "J. K. Bharavi"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_katakataalarudraiah_579",
-    "title": "Katakataala Rudraiah (Original Soundtrack)",
-    "movie": "Katakataala Rudraiah",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "J. V. Raghavulu",
-    "singers": [
-      "J. V. Raghavulu"
-    ],
-    "mood": "Melody",
-    "popularity": 94,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_pavitrabandham_372",
-    "title": "Pavitra Bandham (Original Soundtrack)",
-    "movie": "Pavitra Bandham",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 93,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_rajakotarahasyam_423",
-    "title": "Rajakota Rahasyam (Original Soundtrack)",
-    "movie": "Rajakota Rahasyam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Baba Sehgal",
-    "singers": [
-      "Baba Sehgal"
-    ],
-    "mood": "Melody",
-    "popularity": 93,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_badipanthulurefcitew_1067",
-    "title": "[[Badi Panthulu]] {{Cite web|url=https://www.imdb.com/title/tt0250237/|title = Badi Panthulu| website=[[IMDb]] }} {{unreliable?|date=September 2022}} (Original Soundtrack)",
-    "movie": "[[Badi Panthulu]] {{Cite web|url=https://www.imdb.com/title/tt0250237/|title = Badi Panthulu| website=[[IMDb]] }} {{unreliable?|date=September 2022}}",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. Ranga Rao",
-    "singers": [
-      "M. Ranga Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 93,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_urvasi_839",
-    "title": "Urvasi (Original Soundtrack)",
-    "movie": "Urvasi",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Achu Rajamani",
-    "singers": [
-      "Achu Rajamani"
-    ],
-    "mood": "Romantic",
-    "popularity": 93,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_nirammaarathapookkal_482",
-    "title": "Niram Maaratha Pookkal (Original Soundtrack)",
-    "movie": "Niram Maaratha Pookkal",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 93,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_mayanimamata_321",
-    "title": "Mayani Mamata (Original Soundtrack)",
-    "movie": "Mayani Mamata",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Achu Rajamani",
-    "singers": [
-      "Achu Rajamani"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_vijayammanade_508",
-    "title": "Vijayam Manade (Original Soundtrack)",
-    "movie": "Vijayam Manade",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Ghantasala Venkateswara Rao",
-    "singers": [
-      "Ghantasala Venkateswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_akhandudu_776",
-    "title": "Akhandudu (Original Soundtrack)",
-    "movie": "Akhandudu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Radhan",
-    "singers": [
-      "Radhan"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_mallipelli_1064",
-    "title": "Malli Pelli (Original Soundtrack)",
-    "movie": "Malli Pelli",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Manu Ramesan",
-    "singers": [
-      "Manu Ramesan"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_mosagallakumosagadu_164",
-    "title": "Mosagallaku Mosagadu (Original Soundtrack)",
-    "movie": "Mosagallaku Mosagadu",
-    "year": 1971,
-    "decade": "1970s",
     "composer": "P. Adinarayana Rao",
     "singers": [
-      "P. Adinarayana Rao"
+      "Ghantasala",
+      "V. Ramakrishna"
     ],
-    "mood": "Romantic",
-    "popularity": 92,
+    "mood": "Mass / Folk",
+    "popularity": 99,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": null,
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
   },
   {
-    "id": "tel_1971_manasumangalyam_300",
-    "title": "Manasu Mangalyam (Original Soundtrack)",
-    "movie": "Manasu Mangalyam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Pendyala Nageswara Rao",
-    "singers": [
-      "Pendyala Nageswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_rangeliraja_371",
-    "title": "Rangeli Raja (Original Soundtrack)",
-    "movie": "Rangeli Raja",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Ghantasala Venkateswara Rao",
-    "singers": [
-      "Ghantasala Venkateswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_pagabattinapaduchu_787",
-    "title": "Pagabattina Paduchu (Original Soundtrack)",
-    "movie": "Pagabattina Paduchu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Rajan–Nagendra",
-    "singers": [
-      "Rajan–Nagendra"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_kalammarindi_179",
-    "title": "Kalam Marindi (Original Soundtrack)",
-    "movie": "Kalam Marindi",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_mamatha_809",
-    "title": "Mamatha (Original Soundtrack)",
-    "movie": "Mamatha",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Satyam",
-    "singers": [
-      "Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_paropakaridub_815",
-    "title": "Paropakari Dub) (Original Soundtrack)",
-    "movie": "Paropakari Dub)",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Mahesh Shankar",
-    "singers": [
-      "Mahesh Shankar"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_sarada_1085",
-    "title": "Sarada (Original Soundtrack)",
-    "movie": "Sarada",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Shankar–Jaikishan",
-    "singers": [
-      "Shankar–Jaikishan"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_chaduvusamskaram_847",
-    "title": "Chaduvu Samskaram (Original Soundtrack)",
-    "movie": "Chaduvu Samskaram",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Kaala Bhairava",
-    "singers": [
-      "Kaala Bhairava"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_eekalamdampathulu_857",
-    "title": "Ee Kalam Dampathulu (Original Soundtrack)",
-    "movie": "Ee Kalam Dampathulu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_srichamundeswarimahi_871",
-    "title": "Sri Chamundeswari Mahima (Original Soundtrack)",
-    "movie": "Sri Chamundeswari Mahima",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "R. Govardhanam",
-    "singers": [
-      "R. Govardhanam"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_muthyalapallaki_947",
-    "title": "Muthyala Pallaki (Original Soundtrack)",
-    "movie": "Muthyala Pallaki",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "R. Govardhanam",
-    "singers": [
-      "R. Govardhanam"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_amaradeepam_105",
-    "title": "Amaradeepam (Original Soundtrack)",
-    "movie": "Amaradeepam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_daanaveerasoorakarna_119",
-    "title": "Daana Veera Soora Karna (Original Soundtrack)",
+    "id": "tel_1977_daanaveerasoorak_018",
+    "title": "Chitram Bhalare Vichitram",
     "movie": "Daana Veera Soora Karna",
     "year": 1977,
     "decade": "1970s",
     "composer": "Pendyala Nageswara Rao",
     "singers": [
-      "Pendyala Nageswara Rao"
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
     ],
-    "mood": "Romantic",
-    "popularity": 92,
+    "mood": "Classical / Devotional",
+    "popularity": 98,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/07/Veera-jpeg-300x300.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
   },
   {
-    "id": "tel_1977_chakradhari_292",
-    "title": "Chakradhari (Original Soundtrack)",
-    "movie": "Chakradhari",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_maaiddarikatha_426",
-    "title": "Maa Iddari Katha (Original Soundtrack)",
-    "movie": "Maa Iddari Katha",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_sivaranjani_376",
-    "title": "Sivaranjani (Original Soundtrack)",
-    "movie": "Sivaranjani",
+    "id": "tel_1978_marocharitra_013",
+    "title": "Yeh Theega Poovuno",
+    "movie": "Maro Charitra",
     "year": 1978,
     "decade": "1970s",
-    "composer": "Pasupuleti Ramesh Naidu",
+    "composer": "M. S. Viswanathan",
     "singers": [
-      "Pasupuleti Ramesh Naidu"
+      "S. P. Balasubrahmanyam"
     ],
-    "mood": "Melody",
-    "popularity": 92,
+    "mood": "Romantic Melody",
+    "popularity": 98,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Maro-Charitra-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1978_chiranjeevirambabu_961",
-    "title": "Chiranjeevi Rambabu (Original Soundtrack)",
-    "movie": "Chiranjeevi Rambabu",
-    "year": 1978,
+    "id": "tel_1975_pooja_029",
+    "title": "Ennenno Janmala Bandham",
+    "movie": "Pooja",
+    "year": 1975,
     "decade": "1970s",
-    "composer": "Koti",
+    "composer": "Rajan-Nagendra",
     "singers": [
-      "Koti"
+      "S. P. Balasubrahmanyam",
+      "Vani Jayaram"
     ],
-    "mood": "Romantic",
-    "popularity": 92,
+    "mood": "Romantic Melody",
+    "popularity": 98,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/06/pooja-jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1979_srivinayakavijayamu_988",
-    "title": "Sri Vinayaka Vijayamu (Original Soundtrack)",
-    "movie": "Sri Vinayaka Vijayamu",
+    "id": "tel_1979_vetagadu_023",
+    "title": "Aaku Chaatu Pinde Thadise",
+    "movie": "Vetagadu",
     "year": 1979,
     "decade": "1970s",
-    "composer": "Rahul Raj",
-    "singers": [
-      "Rahul Raj"
-    ],
-    "mood": "Romantic",
-    "popularity": 92,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_nenumanishine_784",
-    "title": "Nenu Manishine (Original Soundtrack)",
-    "movie": "Nenu Manishine",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Karthik Raja",
-    "singers": [
-      "Karthik Raja"
-    ],
-    "mood": "Melody",
-    "popularity": 91,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_maavooriganga_860",
-    "title": "Maa Voori Ganga (Original Soundtrack)",
-    "movie": "Maa Voori Ganga",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Vishal Chandrashekhar",
-    "singers": [
-      "Vishal Chandrashekhar"
-    ],
-    "mood": "Melody",
-    "popularity": 91,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_manchibabai_971",
-    "title": "Manchi Babai (Original Soundtrack)",
-    "movie": "Manchi Babai",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Amar Mohile",
-    "singers": [
-      "Amar Mohile"
-    ],
-    "mood": "Romantic",
-    "popularity": 91,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_srimanthudu_1093",
-    "title": "Srimanthudu (Original Soundtrack)",
-    "movie": "Srimanthudu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Sricharan Pakala",
-    "singers": [
-      "Sricharan Pakala"
-    ],
-    "mood": "Romantic",
-    "popularity": 90,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_devadasu_593",
-    "title": "Devadasu (Original Soundtrack)",
-    "movie": "Devadasu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Pasupuleti Ramesh Naidu",
-    "singers": [
-      "Pasupuleti Ramesh Naidu"
-    ],
-    "mood": "Melody",
-    "popularity": 90,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_naaperebhagavan_946",
-    "title": "Naa Pere Bhagavan (Original Soundtrack)",
-    "movie": "Naa Pere Bhagavan",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "B. Gopalam",
-    "singers": [
-      "B. Gopalam"
-    ],
-    "mood": "Melody",
-    "popularity": 90,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_devathalaradeevincha_993",
-    "title": "Devathalara Deevinchandi (Original Soundtrack)",
-    "movie": "Devathalara Deevinchandi",
-    "year": 1977,
-    "decade": "1970s",
     "composer": "K. Chakravarthy",
     "singers": [
-      "K. Chakravarthy"
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
     ],
-    "mood": "Romantic",
-    "popularity": 90,
+    "mood": "Mass / Folk",
+    "popularity": 98,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Vetagadu-1979jpeg.jpg",
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
   },
   {
-    "id": "tel_1979_andamanammayi_263",
-    "title": "Andaman Ammayi (Original Soundtrack)",
-    "movie": "Andaman Ammayi",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 90,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_anuradha_1087",
-    "title": "Anuradha (Original Soundtrack)",
-    "movie": "Anuradha",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Mahesh Shankar",
-    "singers": [
-      "Mahesh Shankar"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_sharada_241",
-    "title": "Sharada (Original Soundtrack)",
-    "movie": "Sharada",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_abhimanavathi_838",
-    "title": "Abhimanavathi (Original Soundtrack)",
-    "movie": "Abhimanavathi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Samuel Aby",
-    "singers": [
-      "Samuel Aby"
-    ],
-    "mood": "Melody",
-    "popularity": 89,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_thoorpupadamara_1112",
-    "title": "Thoorpu Padamara (Original Soundtrack)",
-    "movie": "Thoorpu Padamara",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Jassie Gift",
-    "singers": [
-      "Jassie Gift"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_goranthadeepam_040",
-    "title": "Gorantha Deepam (Original Soundtrack)",
-    "movie": "Gorantha Deepam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_satisavitri_144",
-    "title": "Sati Savitri (Original Soundtrack)",
-    "movie": "Sati Savitri",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ghantasala Venkateswara Rao",
-    "singers": [
-      "Ghantasala Venkateswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_ramakrishnulu_280",
-    "title": "Rama Krishnulu (Original Soundtrack)",
-    "movie": "Rama Krishnulu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_kumararaja_1006",
-    "title": "Kumara Raja (Original Soundtrack)",
-    "movie": "Kumara Raja",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Madhavapeddi Suresh",
-    "singers": [
-      "Madhavapeddi Suresh"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_okaoorikatha_1105",
-    "title": "Oka Oori Katha (Original Soundtrack)",
-    "movie": "Oka Oori Katha",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Prashanth R Vihari",
-    "singers": [
-      "Prashanth R Vihari"
-    ],
-    "mood": "Romantic",
-    "popularity": 89,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_kalyanamandapam_182",
-    "title": "Kalyana Mandapam (Original Soundtrack)",
-    "movie": "Kalyana Mandapam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "P. Adinarayana Rao",
-    "singers": [
-      "P. Adinarayana Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_kodukukodalu_293",
-    "title": "Koduku Kodalu (Original Soundtrack)",
-    "movie": "Koduku Kodalu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_geeta_1081",
-    "title": "Geeta (Original Soundtrack)",
-    "movie": "Geeta",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Satyam",
-    "singers": [
-      "Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_khaidibabai_1073",
-    "title": "Khaidi Babai (Original Soundtrack)",
-    "movie": "Khaidi Babai",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "R. Rathnam",
-    "singers": [
-      "R. Rathnam"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_teerpu_518",
-    "title": "Teerpu (Original Soundtrack)",
-    "movie": "Teerpu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_cheekativelugulu_851",
-    "title": "Cheekati Velugulu (Original Soundtrack)",
-    "movie": "Cheekati Velugulu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_bangarubommalu_664",
-    "title": "Bangaru Bommalu (Original Soundtrack)",
-    "movie": "Bangaru Bommalu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 88,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_angadibomma_962",
-    "title": "Angadi Bomma (Original Soundtrack)",
-    "movie": "Angadi Bomma",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. M. Radha Krishnan",
-    "singers": [
-      "K. M. Radha Krishnan"
-    ],
-    "mood": "Melody",
-    "popularity": 88,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_varalakshmivratam_788",
-    "title": "Varalakshmi Vratam (Original Soundtrack)",
-    "movie": "Varalakshmi Vratam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "S. A. Rajkumar",
-    "singers": [
-      "S. A. Rajkumar"
-    ],
-    "mood": "Melody",
-    "popularity": 87,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_bantrotubharya_345",
-    "title": "Bantrotu Bharya (Original Soundtrack)",
-    "movie": "Bantrotu Bharya",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Pasupuleti Ramesh Naidu",
-    "singers": [
-      "Pasupuleti Ramesh Naidu"
-    ],
-    "mood": "Romantic",
-    "popularity": 87,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_adambaraluanubandhal_821",
-    "title": "Adambaralu Anubandhalu (Original Soundtrack)",
-    "movie": "Adambaralu Anubandhalu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Sricharan Pakala",
-    "singers": [
-      "Sricharan Pakala"
-    ],
-    "mood": "Romantic",
-    "popularity": 87,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_andaduaagadu_156",
-    "title": "Andadu Aagadu (Original Soundtrack)",
-    "movie": "Andadu Aagadu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 87,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_pagaliloruiravu_222",
-    "title": "Pagalil Oru Iravu (Original Soundtrack)",
-    "movie": "Pagalil Oru Iravu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 87,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_illuillalu_796",
-    "title": "Illu Illalu (Original Soundtrack)",
-    "movie": "Illu Illalu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Ogirala Ramachandra Rao",
-    "singers": [
-      "Ogirala Ramachandra Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_jyothi_588",
-    "title": "Jyothi (Original Soundtrack)",
-    "movie": "Jyothi",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_rajuvedale_950",
-    "title": "Raju Vedale (Original Soundtrack)",
-    "movie": "Raju Vedale",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_sirisirimuvva_1109",
-    "title": "Siri Siri Muvva (Original Soundtrack)",
-    "movie": "Siri Siri Muvva",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Gifton Elias",
-    "singers": [
-      "Gifton Elias"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_manavooripandavulu_561",
-    "title": "Mana Voori Pandavulu (Original Soundtrack)",
-    "movie": "Mana Voori Pandavulu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_sahasavanthudu_671",
-    "title": "Sahasavanthudu (Original Soundtrack)",
-    "movie": "Sahasavanthudu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 86,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_kaliyugamahabharatam_983",
-    "title": "Kaliyuga Mahabharatam (Original Soundtrack)",
-    "movie": "Kaliyuga Mahabharatam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Kabir Rafi",
-    "singers": [
-      "Kabir Rafi"
-    ],
-    "mood": "Romantic",
-    "popularity": 86,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_jaijawan_295",
-    "title": "Jai Jawan (Original Soundtrack)",
-    "movie": "Jai Jawan",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_dharmadaata_995",
-    "title": "Dharma Daata (Original Soundtrack)",
-    "movie": "Dharma Daata",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_ramalayam_274",
-    "title": "Ramalayam (Original Soundtrack)",
-    "movie": "Ramalayam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Ghantasala Venkateswara Rao",
-    "singers": [
-      "Ghantasala Venkateswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_nindudampathulu_328",
-    "title": "Nindu Dampathulu (Original Soundtrack)",
-    "movie": "Nindu Dampathulu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Thotakura Venkata Raju",
-    "singers": [
-      "Thotakura Venkata Raju"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_shrimantudu_374",
-    "title": "Shrimantudu (Original Soundtrack)",
-    "movie": "Shrimantudu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_badipanthulu_017",
-    "title": "Badi Panthulu (Original Soundtrack)",
-    "movie": "Badi Panthulu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_manavududanavudu_033",
-    "title": "Manavudu Danavudu (Original Soundtrack)",
-    "movie": "Manavudu Danavudu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_pandantikapuram_126",
-    "title": "Pandanti Kapuram (Original Soundtrack)",
-    "movie": "Pandanti Kapuram",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "S. P. Kodandapani",
-    "singers": [
-      "S. P. Kodandapani"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_inspectorbharya_794",
-    "title": "Inspector Bharya (Original Soundtrack)",
-    "movie": "Inspector Bharya",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Gali Penchala Narasimha Rao",
-    "singers": [
-      "Gali Penchala Narasimha Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_intidongalu_808",
-    "title": "Inti Dongalu (Original Soundtrack)",
-    "movie": "Inti Dongalu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Ramajogayya Sastry",
-    "singers": [
-      "Ramajogayya Sastry"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_manchimanushulu_037",
-    "title": "Manchi Manushulu (Original Soundtrack)",
-    "movie": "Manchi Manushulu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_deeksha_515",
-    "title": "Deeksha (Original Soundtrack)",
-    "movie": "Deeksha",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Pendyala Nageswara Rao",
-    "singers": [
-      "Pendyala Nageswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_nomu_602",
-    "title": "Nomu (Original Soundtrack)",
-    "movie": "Nomu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_satyanikisankellu_836",
-    "title": "Satyaniki Sankellu (Original Soundtrack)",
-    "movie": "Satyaniki Sankellu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Viswanathan–Ramamoorthy",
-    "singers": [
-      "Viswanathan–Ramamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_yashodakrishna_463",
-    "title": "Yashoda Krishna (Original Soundtrack)",
-    "movie": "Yashoda Krishna",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_chinninatikalalu_850",
-    "title": "Chinninati Kalalu (Original Soundtrack)",
-    "movie": "Chinninati Kalalu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Bharani",
-    "singers": [
-      "Bharani"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_thotaramudu_940",
-    "title": "Thota Ramudu (Original Soundtrack)",
-    "movie": "Thota Ramudu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Gifton Elias",
-    "singers": [
-      "Gifton Elias"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_kurukshetram_131",
-    "title": "Kurukshetram (Original Soundtrack)",
-    "movie": "Kurukshetram",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_sirisirimuvva_375",
-    "title": "Siri Siri Muvva (Original Soundtrack)",
-    "movie": "Siri Siri Muvva",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_yamagola_493",
-    "title": "Yamagola (Original Soundtrack)",
+    "id": "tel_1977_yamagola_043",
+    "title": "Samaraaniki Nede Prarambham",
     "movie": "Yamagola",
     "year": 1977,
     "decade": "1970s",
     "composer": "K. Chakravarthy",
     "singers": [
-      "K. Chakravarthy"
+      "S. P. Balasubrahmanyam"
     ],
-    "mood": "Melody",
-    "popularity": 85,
+    "mood": "Romantic Melody",
+    "popularity": 98,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Yamagola-1977jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1977_kalpanaa_958",
-    "title": "Kalpanaa (Original Soundtrack)",
-    "movie": "Kalpanaa",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. M. Keeravani",
-    "singers": [
-      "M. M. Keeravani"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_annadammulasavaal_199",
-    "title": "Annadammula Savaal (Original Soundtrack)",
-    "movie": "Annadammula Savaal",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_chilipikrishnudu_282",
-    "title": "Chilipi Krishnudu (Original Soundtrack)",
-    "movie": "Chilipi Krishnudu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_devadasumalliputtadu_283",
-    "title": "Devadasu Malli Puttadu (Original Soundtrack)",
-    "movie": "Devadasu Malli Puttadu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_kdno1_504",
-    "title": "KD No:1 (Original Soundtrack)",
-    "movie": "KD No:1",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_indradhanassu_968",
-    "title": "Indradhanassu (Original Soundtrack)",
-    "movie": "Indradhanassu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Kalyani Malik",
-    "singers": [
-      "Kalyani Malik"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_gorintaku_211",
-    "title": "Gorintaku (Original Soundtrack)",
-    "movie": "Gorintaku",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_nagnasathyam_596",
-    "title": "Nagna Sathyam (Original Soundtrack)",
-    "movie": "Nagna Sathyam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Shankar–Ehsaan–Loy",
-    "singers": [
-      "Shankar–Ehsaan–Loy"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_korikalegurralaite_982",
-    "title": "Korikale Gurralaite (Original Soundtrack)",
-    "movie": "Korikale Gurralaite",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Radhan",
-    "singers": [
-      "Radhan"
-    ],
-    "mood": "Melody",
-    "popularity": 85,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_pettandarulu_405",
-    "title": "Pettandarulu (Original Soundtrack)",
-    "movie": "Pettandarulu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 84,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_chellelikapuram_008",
-    "title": "Chelleli Kapuram (Original Soundtrack)",
-    "movie": "Chelleli Kapuram",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_adrustajathakudu_319",
-    "title": "Adrusta Jathakudu (Original Soundtrack)",
-    "movie": "Adrusta Jathakudu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_sthrichandrakala_817",
-    "title": "Sthri Chandra Kala (Original Soundtrack)",
-    "movie": "Sthri Chandra Kala",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Bobo Shashi",
-    "singers": [
-      "Bobo Shashi"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_vemulawadabheemakavi_095",
-    "title": "Vemulawada Bheemakavi (Original Soundtrack)",
-    "movie": "Vemulawada Bheemakavi",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Pendyala Nageswara Rao",
-    "singers": [
-      "Pendyala Nageswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 84,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_adaviramudu_022",
-    "title": "Adavi Ramudu (Original Soundtrack)",
-    "movie": "Adavi Ramudu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_sneham_557",
-    "title": "Sneham (Original Soundtrack)",
-    "movie": "Sneham",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Satyam",
-    "singers": [
-      "Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 84,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_kurukshethram_546",
-    "title": "Kurukshethram (Original Soundtrack)",
-    "movie": "Kurukshethram",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. Raghavan",
-    "singers": [
-      "K. Raghavan"
-    ],
-    "mood": "Romantic",
-    "popularity": 83,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_beedalapatlu_255",
-    "title": "Beedala Patlu (Original Soundtrack)",
-    "movie": "Beedala Patlu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 83,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_ammamata_633",
-    "title": "Amma Mata (Original Soundtrack)",
-    "movie": "Amma Mata",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Pasupuleti Ramesh Naidu",
-    "singers": [
-      "Pasupuleti Ramesh Naidu"
-    ],
-    "mood": "Romantic",
-    "popularity": 83,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_manchivadu_285",
-    "title": "Manchivadu (Original Soundtrack)",
-    "movie": "Manchivadu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 83,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_devuduchesinamanushu_461",
-    "title": "Devudu Chesina Manushulu (Original Soundtrack)",
-    "movie": "Devudu Chesina Manushulu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Pasupuleti Ramesh Naidu",
-    "singers": [
-      "Pasupuleti Ramesh Naidu"
-    ],
-    "mood": "Melody",
-    "popularity": 83,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_ramayyathandri_868",
-    "title": "Ramayya Thandri (Original Soundtrack)",
-    "movie": "Ramayya Thandri",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Girishh Gopalakrishnan",
-    "singers": [
-      "Girishh Gopalakrishnan"
-    ],
-    "mood": "Melody",
-    "popularity": 83,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_yavvanamkatesindi_054",
-    "title": "Yavvanam Katesindi (Original Soundtrack)",
-    "movie": "Yavvanam Katesindi",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 83,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_iddaruiddare_941",
-    "title": "Iddaru Iddare (Original Soundtrack)",
-    "movie": "Iddaru Iddare",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Ghantasala",
-    "singers": [
-      "Ghantasala"
-    ],
-    "mood": "Romantic",
-    "popularity": 83,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_raitukutumbam_366",
-    "title": "Raitu Kutumbam (Original Soundtrack)",
-    "movie": "Raitu Kutumbam",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_dattaputrudu_669",
-    "title": "Datta Putrudu (Original Soundtrack)",
-    "movie": "Datta Putrudu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_muhammadbintuglak_800",
-    "title": "Muhammad Bin Tuglak (Original Soundtrack)",
-    "movie": "Muhammad Bin Tuglak",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 82,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_ramuniminchinaramudu_464",
-    "title": "Ramuni Minchina Ramudu (Original Soundtrack)",
-    "movie": "Ramuni Minchina Ramudu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 82,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_intintiramayanam_1114",
-    "title": "Intinti Ramayanam (Original Soundtrack)",
-    "movie": "Intinti Ramayanam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ramana Gogula",
-    "singers": [
-      "Ramana Gogula"
-    ],
-    "mood": "Romantic",
-    "popularity": 82,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_maamanchiakkayya_775",
-    "title": "Maa Manchi Akkayya (Original Soundtrack)",
-    "movie": "Maa Manchi Akkayya",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Sashi Preetam",
-    "singers": [
-      "Sashi Preetam"
-    ],
-    "mood": "Romantic",
-    "popularity": 81,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_ammamanasu_1069",
-    "title": "Amma Manasu (Original Soundtrack)",
-    "movie": "Amma Manasu",
+    "id": "tel_1974_alluriseetaramar_017",
+    "title": "Vasthadu Naa Raju",
+    "movie": "Alluri Seetarama Raju",
     "year": 1974,
     "decade": "1970s",
     "composer": "P. Adinarayana Rao",
     "singers": [
-      "P. Adinarayana Rao"
+      "P. Susheela"
     ],
-    "mood": "Romantic",
-    "popularity": 81,
+    "mood": "Romantic Melody",
+    "popularity": 97,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1975_gunavanthudu_1076",
-    "title": "Gunavanthudu (Original Soundtrack)",
-    "movie": "Gunavanthudu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Anup Rubens",
-    "singers": [
-      "Anup Rubens"
-    ],
-    "mood": "Melody",
-    "popularity": 81,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_maavarimanchitanam_401",
-    "title": "Maavari Manchitanam (Original Soundtrack)",
-    "movie": "Maavari Manchitanam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Master Venu",
-    "singers": [
-      "Master Venu"
-    ],
-    "mood": "Melody",
-    "popularity": 81,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_nijamnirupistha_648",
-    "title": "Nijam Nirupistha (Original Soundtrack)",
-    "movie": "Nijam Nirupistha",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Vidyasagar",
-    "singers": [
-      "Vidyasagar"
-    ],
-    "mood": "Melody",
-    "popularity": 80,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_manchivallakimanchiv_250",
-    "title": "Manchi Vallaki Manchivadu (Original Soundtrack)",
-    "movie": "Manchi Vallaki Manchivadu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_gajulakishtayya_859",
-    "title": "Gajula Kishtayya (Original Soundtrack)",
-    "movie": "Gajula Kishtayya",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Shekar Chandra",
-    "singers": [
-      "Shekar Chandra"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_khaidino77_970",
-    "title": "Khaidi No. 77 (Original Soundtrack)",
-    "movie": "Khaidi No. 77",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ram Miriyala",
-    "singers": [
-      "Ram Miriyala"
-    ],
-    "mood": "Melody",
-    "popularity": 80,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_srimadvirataparvam_089",
-    "title": "Sri Madvirata Parvam (Original Soundtrack)",
-    "movie": "Sri Madvirata Parvam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Susarla Dakshinamurthi",
-    "singers": [
-      "Susarla Dakshinamurthi"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_muddulakoduku_663",
-    "title": "Muddula Koduku (Original Soundtrack)",
-    "movie": "Muddula Koduku",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 80,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_drohi_1063",
-    "title": "Drohi (Original Soundtrack)",
-    "movie": "Drohi",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Rajesh Ramanath",
-    "singers": [
-      "Rajesh Ramanath"
-    ],
-    "mood": "Romantic",
-    "popularity": 79,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_bhalemosagadu_791",
-    "title": "Bhale Mosagadu (Original Soundtrack)",
-    "movie": "Bhale Mosagadu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Rajesh Ramanath",
-    "singers": [
-      "Rajesh Ramanath"
-    ],
-    "mood": "Romantic",
-    "popularity": 79,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_paropakari_1084",
-    "title": "Paropakari (Original Soundtrack)",
-    "movie": "Paropakari",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Shakthikanth Karthick",
-    "singers": [
-      "Shakthikanth Karthick"
-    ],
-    "mood": "Melody",
-    "popularity": 79,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_ramraheem_088",
-    "title": "Ram Raheem (Original Soundtrack)",
-    "movie": "Ram Raheem",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 79,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_jeevanajyothi_072",
-    "title": "Jeevana Jyothi (Original Soundtrack)",
-    "movie": "Jeevana Jyothi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 79,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_samsaram_872",
-    "title": "Samsaram (Original Soundtrack)",
-    "movie": "Samsaram",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Hamsalekha",
-    "singers": [
-      "Hamsalekha"
-    ],
-    "mood": "Melody",
-    "popularity": 79,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_chanakyachandragupta_004",
-    "title": "Chanakya Chandragupta (Original Soundtrack)",
-    "movie": "Chanakya Chandragupta",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Pendyala Nageswara Rao",
-    "singers": [
-      "Pendyala Nageswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 79,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_kannakoduku_668",
-    "title": "Kanna Koduku (Original Soundtrack)",
-    "movie": "Kanna Koduku",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 78,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_tharammarindi_591",
-    "title": "Tharam Marindi (Original Soundtrack)",
-    "movie": "Tharam Marindi",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 78,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_guppedumanasu_216",
-    "title": "Guppedu Manasu (Original Soundtrack)",
-    "movie": "Guppedu Manasu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 78,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_vidhivilasam_779",
-    "title": "Vidhi Vilasam (Original Soundtrack)",
-    "movie": "Vidhi Vilasam",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "J. V. Raghavulu",
-    "singers": [
-      "J. V. Raghavulu"
-    ],
-    "mood": "Romantic",
-    "popularity": 77,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_okanarivandathupakul_812",
-    "title": "Oka Nari Vanda Thupakulu (Original Soundtrack)",
-    "movie": "Oka Nari Vanda Thupakulu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Shakthikanth Karthick",
-    "singers": [
-      "Shakthikanth Karthick"
-    ],
-    "mood": "Melody",
-    "popularity": 77,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_edurulenimanishi_517",
-    "title": "Eduruleni Manishi (Original Soundtrack)",
-    "movie": "Eduruleni Manishi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 77,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_nindumanishi_125",
-    "title": "Nindu Manishi (Original Soundtrack)",
-    "movie": "Nindu Manishi",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 77,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_panchabhoothalu_161",
-    "title": "Pancha Bhoothalu (Original Soundtrack)",
-    "movie": "Pancha Bhoothalu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 77,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_srungararamudu_506",
-    "title": "Srungara Ramudu (Original Soundtrack)",
-    "movie": "Srungara Ramudu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 77,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_pavitrahrudayalu_327",
-    "title": "Pavitra Hrudayalu (Original Soundtrack)",
-    "movie": "Pavitra Hrudayalu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_manushullodevudu_315",
-    "title": "Manushullo Devudu (Original Soundtrack)",
-    "movie": "Manushullo Devudu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Thotakura Venkata Raju",
-    "singers": [
-      "Thotakura Venkata Raju"
-    ],
-    "mood": "Melody",
-    "popularity": 76,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_bangaarukalalu_344",
-    "title": "Bangaaru Kalalu (Original Soundtrack)",
-    "movie": "Bangaaru Kalalu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 76,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_pandatisamsaram_863",
-    "title": "Pandati Samsaram (Original Soundtrack)",
-    "movie": "Pandati Samsaram",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Raghu Dixit",
-    "singers": [
-      "Raghu Dixit"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_soggadu_1111",
-    "title": "Soggadu (Original Soundtrack)",
-    "movie": "Soggadu",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Ghibran Vaibodha",
-    "singers": [
-      "Ghibran Vaibodha"
-    ],
-    "mood": "Melody",
-    "popularity": 76,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_kanyakumari_1097",
-    "title": "Kanya Kumari (Original Soundtrack)",
-    "movie": "Kanya Kumari",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Gopi Sundar",
-    "singers": [
-      "Gopi Sundar"
-    ],
-    "mood": "Romantic",
-    "popularity": 76,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_patnavasam_974",
-    "title": "Patnavasam (Original Soundtrack)",
-    "movie": "Patnavasam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Puttaparthi Narayanacharyulu",
-    "singers": [
-      "Puttaparthi Narayanacharyulu"
-    ],
-    "mood": "Melody",
-    "popularity": 76,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_raitubidda_516",
-    "title": "Raitu Bidda (Original Soundtrack)",
-    "movie": "Raitu Bidda",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Vidyasagar",
-    "singers": [
-      "Vidyasagar"
-    ],
-    "mood": "Melody",
-    "popularity": 75,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_radhammapelli_833",
-    "title": "Radhamma Pelli (Original Soundtrack)",
-    "movie": "Radhamma Pelli",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Prashanth R Vihari",
-    "singers": [
-      "Prashanth R Vihari"
-    ],
-    "mood": "Romantic",
-    "popularity": 75,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_premabandham_949",
-    "title": "Prema Bandham (Original Soundtrack)",
-    "movie": "Prema Bandham",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Harshavardhan Rameshwar",
-    "singers": [
-      "Harshavardhan Rameshwar"
-    ],
-    "mood": "Romantic",
-    "popularity": 75,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_punadhirallu_132",
-    "title": "Punadhirallu (Original Soundtrack)",
-    "movie": "Punadhirallu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Premji",
-    "singers": [
-      "Premji"
-    ],
-    "mood": "Melody",
-    "popularity": 75,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_tayarammabangarayya_541",
-    "title": "Tayaramma Bangarayya (Original Soundtrack)",
-    "movie": "Tayaramma Bangarayya",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 75,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_samsaramsagaram_354",
-    "title": "Samsaram Sagaram (Original Soundtrack)",
-    "movie": "Samsaram Sagaram",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Pasupuleti Ramesh Naidu",
-    "singers": [
-      "Pasupuleti Ramesh Naidu"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_abhimanavantulu_803",
-    "title": "Abhimanavantulu (Original Soundtrack)",
-    "movie": "Abhimanavantulu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "S. V. Krishna Reddy",
-    "singers": [
-      "S. V. Krishna Reddy"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_parivartana_396",
-    "title": "Parivartana (Original Soundtrack)",
-    "movie": "Parivartana",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_swargamnarakam_538",
-    "title": "Swargam Narakam (Original Soundtrack)",
-    "movie": "Swargam Narakam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_andarumanchivare_841",
-    "title": "Andaru Manchivare (Original Soundtrack)",
-    "movie": "Andaru Manchivare",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Sweekar Agasthi",
-    "singers": [
-      "Sweekar Agasthi"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_secretary_155",
-    "title": "Secretary (Original Soundtrack)",
-    "movie": "Secretary",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_seetakalyanam_236",
-    "title": "Seeta Kalyanam (Original Soundtrack)",
-    "movie": "Seeta Kalyanam",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_manushulantaokkate_466",
-    "title": "Manushulanta Okkate (Original Soundtrack)",
-    "movie": "Manushulanta Okkate",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_lawyerviswanath_503",
-    "title": "Lawyer Viswanath (Original Soundtrack)",
-    "movie": "Lawyer Viswanath",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_vetagaadu_233",
-    "title": "Vetagaadu (Original Soundtrack)",
-    "movie": "Vetagaadu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_judagadu_586",
-    "title": "Judagadu (Original Soundtrack)",
-    "movie": "Judagadu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 74,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_amaayakuraalu_299",
-    "title": "Amaayakuraalu (Original Soundtrack)",
-    "movie": "Amaayakuraalu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_iddaruammayilu_1088",
-    "title": "Iddaru Ammayilu (Original Soundtrack)",
-    "movie": "Iddaru Ammayilu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Mani Sharma",
-    "singers": [
-      "Mani Sharma"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_antamanamanchike_608",
-    "title": "Anta Mana Manchike (Original Soundtrack)",
-    "movie": "Anta Mana Manchike",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Shankar–Jaikishan",
-    "singers": [
-      "Shankar–Jaikishan"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_devudulantimanishi_854",
-    "title": "Devudulanti Manishi (Original Soundtrack)",
-    "movie": "Devudulanti Manishi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "C. N. Pandurangan",
-    "singers": [
-      "C. N. Pandurangan"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_edureeta_999",
-    "title": "Edureeta (Original Soundtrack)",
-    "movie": "Edureeta",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 73,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_padaharellavayasu_219",
-    "title": "Padaharella Vayasu (Original Soundtrack)",
-    "movie": "Padaharella Vayasu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_shriramapattabhishek_230",
-    "title": "Shri Rama Pattabhishekam (Original Soundtrack)",
-    "movie": "Shri Rama Pattabhishekam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Pendyala Nageswara Rao",
-    "singers": [
-      "Pendyala Nageswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_sommokadidhisokokadi_378",
-    "title": "Sommokadidhi Sokokadidhi (Original Soundtrack)",
-    "movie": "Sommokadidhi Sokokadidhi",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Rajan-Nagendra",
-    "singers": [
-      "Rajan-Nagendra"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_gamattugudachari_965",
-    "title": "Gamattu Gudachari (Original Soundtrack)",
-    "movie": "Gamattu Gudachari",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Raghava Lawrence",
-    "singers": [
-      "Raghava Lawrence"
-    ],
-    "mood": "Romantic",
-    "popularity": 73,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_balarajukatha_110",
-    "title": "Balaraju Katha (Original Soundtrack)",
-    "movie": "Balaraju Katha",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_evarikivareyamunathe_824",
-    "title": "Evariki Vare Yamuna Theere (Original Soundtrack)",
-    "movie": "Evariki Vare Yamuna Theere",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "R. Sudarsanam",
-    "singers": [
-      "R. Sudarsanam"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_gowri_1072",
-    "title": "Gowri (Original Soundtrack)",
-    "movie": "Gowri",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_soubhagyavathi_1079",
-    "title": "Soubhagyavathi (Original Soundtrack)",
-    "movie": "Soubhagyavathi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "L. V. Gangadhara Sastry",
-    "singers": [
-      "L. V. Gangadhara Sastry"
-    ],
-    "mood": "Romantic",
-    "popularity": 72,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_anthulenikatha_202",
-    "title": "Anthuleni Katha (Original Soundtrack)",
+    "id": "tel_1976_anthulenikatha_030",
+    "title": "Devude Ichadu Veedhi Okkati",
     "movie": "Anthuleni Katha",
     "year": 1976,
     "decade": "1970s",
     "composer": "M. S. Viswanathan",
     "singers": [
-      "M. S. Viswanathan"
+      "S. P. Balasubrahmanyam"
     ],
-    "mood": "Melody",
-    "popularity": 72,
+    "mood": "Romantic Melody",
+    "popularity": 97,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/03/Anthuleni-Katha-1976jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1978_bommarillu_1100",
-    "title": "Bommarillu (Original Soundtrack)",
-    "movie": "Bommarillu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Mahati Swara Sagar",
-    "singers": [
-      "Mahati Swara Sagar"
-    ],
-    "mood": "Melody",
-    "popularity": 72,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_rangoonrowdy_389",
-    "title": "Rangoon Rowdy (Original Soundtrack)",
-    "movie": "Rangoon Rowdy",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "J. V. Raghavulu",
-    "singers": [
-      "J. V. Raghavulu"
-    ],
-    "mood": "Romantic",
-    "popularity": 72,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_mathrumurthy_799",
-    "title": "Mathru Murthy? (Original Soundtrack)",
-    "movie": "Mathru Murthy?",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 71,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_balipeetam_111",
-    "title": "Balipeetam (Original Soundtrack)",
-    "movie": "Balipeetam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 70,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_bangarukutumbam_782",
-    "title": "Bangaru Kutumbam (Original Soundtrack)",
-    "movie": "Bangaru Kutumbam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Raj–Koti",
-    "singers": [
-      "Raj–Koti"
-    ],
-    "mood": "Melody",
-    "popularity": 69,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_jeevanatarangalu_585",
-    "title": "Jeevana Tarangalu (Original Soundtrack)",
-    "movie": "Jeevana Tarangalu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "J. V. Raghavulu",
-    "singers": [
-      "J. V. Raghavulu"
-    ],
-    "mood": "Melody",
-    "popularity": 69,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_aradhana_520",
-    "title": "Aradhana (Original Soundtrack)",
-    "movie": "Aradhana",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Varikuppala Yadagiri",
-    "singers": [
-      "Varikuppala Yadagiri"
-    ],
-    "mood": "Romantic",
-    "popularity": 69,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_bandipotu_790",
-    "title": "Bandipotu (Original Soundtrack)",
-    "movie": "Bandipotu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "T. K. Ramamoorthy",
-    "singers": [
-      "T. K. Ramamoorthy"
-    ],
-    "mood": "Melody",
-    "popularity": 68,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_dabbukilokamdasoham_325",
-    "title": "Dabbuki Lokam Dasoham (Original Soundtrack)",
-    "movie": "Dabbuki Lokam Dasoham",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 68,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_bharathi_1075",
-    "title": "Bharathi (Original Soundtrack)",
-    "movie": "Bharathi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "S. V. Krishna Reddy",
-    "singers": [
-      "S. V. Krishna Reddy"
-    ],
-    "mood": "Romantic",
-    "popularity": 68,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_monagadu_944",
-    "title": "Monagadu (Original Soundtrack)",
-    "movie": "Monagadu",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Girishh Gopalakrishnan",
-    "singers": [
-      "Girishh Gopalakrishnan"
-    ],
-    "mood": "Melody",
-    "popularity": 68,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_kukkakatukucheppudeb_051",
-    "title": "Kukka Katuku Cheppu Debba (Original Soundtrack)",
-    "movie": "Kukka Katuku Cheppu Debba",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 68,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_soggadu_377",
-    "title": "Soggadu (Original Soundtrack)",
-    "movie": "Soggadu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 67,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_chillarakottuchittem_952",
-    "title": "Chillarakottu Chittemma (Original Soundtrack)",
-    "movie": "Chillarakottu Chittemma",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "S. J. Jananiy",
-    "singers": [
-      "S. J. Jananiy"
-    ],
-    "mood": "Melody",
-    "popularity": 67,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_desamantemanushuloyi_227",
-    "title": "Desamante Manushuloyi (Original Soundtrack)",
-    "movie": "Desamante Manushuloyi",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "R. Govardhanam",
-    "singers": [
-      "R. Govardhanam"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_lakshmikataksham_462",
-    "title": "Lakshmi Kataksham (Original Soundtrack)",
-    "movie": "Lakshmi Kataksham",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "S. P. Kodandapani",
-    "singers": [
-      "S. P. Kodandapani"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_marinamanishi_507",
-    "title": "Marina Manishi (Original Soundtrack)",
-    "movie": "Marina Manishi",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Thotakura Venkata Raju",
-    "singers": [
-      "Thotakura Venkata Raju"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_maanannanirdhoshi_778",
-    "title": "Maa Nanna Nirdhoshi (Original Soundtrack)",
-    "movie": "Maa Nanna Nirdhoshi",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Ganesh Raghavendra",
-    "singers": [
-      "Ganesh Raghavendra"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_pellisambandham_1065",
-    "title": "Pelli Sambandham (Original Soundtrack)",
-    "movie": "Pelli Sambandham",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "B. Narsing Rao",
-    "singers": [
-      "B. Narsing Rao"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_jeevithachakram_073",
-    "title": "Jeevitha Chakram (Original Soundtrack)",
-    "movie": "Jeevitha Chakram",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Shankar–Jaikishan",
-    "singers": [
-      "Shankar–Jaikishan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_chinnanatisnehitulu_320",
-    "title": "Chinnanati Snehitulu (Original Soundtrack)",
-    "movie": "Chinnanati Snehitulu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Thotakura Venkata Raju",
-    "singers": [
-      "Thotakura Venkata Raju"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_suputhrudu_370",
-    "title": "Suputhrudu (Original Soundtrack)",
-    "movie": "Suputhrudu",
+    "id": "tel_1971_dasarabullodu_021",
+    "title": "Chetilo Cheyyesi",
+    "movie": "Dasara Bullodu",
     "year": 1971,
     "decade": "1970s",
     "composer": "K. V. Mahadevan",
     "singers": [
-      "K. V. Mahadevan"
+      "Ghantasala",
+      "P. Susheela"
     ],
-    "mood": "Melody",
-    "popularity": 66,
+    "mood": "Romantic Melody",
+    "popularity": 97,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Dasara-Bullodu-1971jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1972_guduputani_168",
-    "title": "Guduputani (Original Soundtrack)",
-    "movie": "Guduputani",
+    "id": "tel_1972_jagadekaveerunik_032",
+    "title": "Siva Sankari",
+    "movie": "Jagadeka Veeruni Katha",
     "year": 1972,
-    "decade": "1970s",
-    "composer": "S. P. Kodandapani",
-    "singers": [
-      "S. P. Kodandapani"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_oorikiupakari_634",
-    "title": "Ooriki upakari (Original Soundtrack)",
-    "movie": "Ooriki upakari",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "S. Hanumantha Rao",
-    "singers": [
-      "S. Hanumantha Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_puttinillumettinillu_436",
-    "title": "Puttinillu Mettinillu (Original Soundtrack)",
-    "movie": "Puttinillu Mettinillu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_bangarumanasulu_807",
-    "title": "Bangaru Manasulu (Original Soundtrack)",
-    "movie": "Bangaru Manasulu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "L. V. Gangadhara Sastry",
-    "singers": [
-      "L. V. Gangadhara Sastry"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_memumanushulame_811",
-    "title": "Memu Manushulame (Original Soundtrack)",
-    "movie": "Memu Manushulame",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "V. Selvaganesh",
-    "singers": [
-      "V. Selvaganesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_tatamanavadu_1086",
-    "title": "Tata Manavadu (Original Soundtrack)",
-    "movie": "Tata Manavadu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Shankar–Ehsaan–Loy",
-    "singers": [
-      "Shankar–Ehsaan–Loy"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_alluriseetharamaraju_104",
-    "title": "Alluri Seetharama Raju (Original Soundtrack)",
-    "movie": "Alluri Seetharama Raju",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "P. Adinarayana Rao",
-    "singers": [
-      "P. Adinarayana Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_andarudongale_197",
-    "title": "Andaru Dongale (Original Soundtrack)",
-    "movie": "Andaru Dongale",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_galipatalu_828",
-    "title": "Gali Patalu (Original Soundtrack)",
-    "movie": "Gali Patalu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Mahati Swara Sagar",
-    "singers": [
-      "Mahati Swara Sagar"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_babu_016",
-    "title": "Babu (Original Soundtrack)",
-    "movie": "Babu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_bullemmasapatham_849",
-    "title": "Bullemma Sapatham (Original Soundtrack)",
-    "movie": "Bullemma Sapatham",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Chaitan Bharadwaj",
-    "singers": [
-      "Chaitan Bharadwaj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_santhanamsoubhagyam_870",
-    "title": "Santhanam Soubhagyam (Original Soundtrack)",
-    "movie": "Santhanam Soubhagyam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "B. Gopalam",
-    "singers": [
-      "B. Gopalam"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_vaikuntapali_939",
-    "title": "Vaikuntapali (Original Soundtrack)",
-    "movie": "Vaikuntapali",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Raghu Dixit",
-    "singers": [
-      "Raghu Dixit"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_oorummadibrathukulu_218",
-    "title": "Oorummadi Brathukulu (Original Soundtrack)",
-    "movie": "Oorummadi Brathukulu",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_chilakammacheppindi_010",
-    "title": "Chilakamma Cheppindi (Original Soundtrack)",
-    "movie": "Chilakamma Cheppindi",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_jeevanatheeralu_545",
-    "title": "Jeevana Theeralu (Original Soundtrack)",
-    "movie": "Jeevana Theeralu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_aalumagalu_666",
-    "title": "Aalu Magalu (Original Soundtrack)",
-    "movie": "Aalu Magalu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_chalmohanaranga_960",
-    "title": "Chal Mohana Ranga (Original Soundtrack)",
-    "movie": "Chal Mohana Ranga",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "S. P. Kodandapani",
-    "singers": [
-      "S. P. Kodandapani"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_srirenukadevimahatya_981",
-    "title": "Sri Renukadevi Mahatyam (Original Soundtrack)",
-    "movie": "Sri Renukadevi Mahatyam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Sashi Preetam",
-    "singers": [
-      "Sashi Preetam"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_sriramapattabhisheka_1107",
-    "title": "Sri Rama Pattabhishekam (Original Soundtrack)",
-    "movie": "Sri Rama Pattabhishekam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_sritirupativenkatesw_090",
-    "title": "Sri Tirupati Venkateswara Kalyanam (Original Soundtrack)",
-    "movie": "Sri Tirupati Venkateswara Kalyanam",
-    "year": 1979,
     "decade": "1970s",
     "composer": "Pendyala Nageswara Rao",
     "singers": [
-      "Pendyala Nageswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 66,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_revolverrani_627",
-    "title": "Revolver Rani (Original Soundtrack)",
-    "movie": "Revolver Rani",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Kalyani Malik",
-    "singers": [
-      "Kalyani Malik"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_vichithrakutumbam_792",
-    "title": "Vichithra Kutumbam (Original Soundtrack)",
-    "movie": "Vichithra Kutumbam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Manu Ramesan",
-    "singers": [
-      "Manu Ramesan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_kulagowravam_326",
-    "title": "Kula Gowravam (Original Soundtrack)",
-    "movie": "Kula Gowravam",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "T. G. Lingappa",
-    "singers": [
-      "T. G. Lingappa"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_tatamanavadu_540",
-    "title": "Tata Manavadu (Original Soundtrack)",
-    "movie": "Tata Manavadu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Pasupuleti Ramesh Naidu",
-    "singers": [
-      "Pasupuleti Ramesh Naidu"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_meghamala_813",
-    "title": "Meghamala (Original Soundtrack)",
-    "movie": "Meghamala",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Shankar–Jaikishan",
-    "singers": [
-      "Shankar–Jaikishan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_tatammakala_093",
-    "title": "Tatamma Kala (Original Soundtrack)",
-    "movie": "Tatamma Kala",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_peddalumaarali_834",
-    "title": "Peddalu Maarali (Original Soundtrack)",
-    "movie": "Peddalu Maarali",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Ramesh Vinayakam",
-    "singers": [
-      "Ramesh Vinayakam"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_deerghasumangali_1071",
-    "title": "Deergha Sumangali (Original Soundtrack)",
-    "movie": "Deergha Sumangali",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_devudedigivaste_855",
-    "title": "Devude Digivaste (Original Soundtrack)",
-    "movie": "Devude Digivaste",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Sam C. S.",
-    "singers": [
-      "Sam C. S."
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_maaintidevudu_862",
-    "title": "Maa Inti Devudu (Original Soundtrack)",
-    "movie": "Maa Inti Devudu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Devendran",
-    "singers": [
-      "Devendran"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_manchikimaroperu_258",
-    "title": "Manchiki Maro Peru (Original Soundtrack)",
-    "movie": "Manchiki Maro Peru",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_magaadu_945",
-    "title": "Magaadu (Original Soundtrack)",
-    "movie": "Magaadu",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Ramana Gogula",
-    "singers": [
-      "Ramana Gogula"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_maadaivam_998",
-    "title": "Maa Daivam (Original Soundtrack)",
-    "movie": "Maa Daivam",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_aamekatha_018",
-    "title": "Aame Katha (Original Soundtrack)",
-    "movie": "Aame Katha",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_marocharithra_162",
-    "title": "Maro Charithra (Original Soundtrack)",
-    "movie": "Maro Charithra",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_dongalaveta_673",
-    "title": "Dongala Veta (Original Soundtrack)",
-    "movie": "Dongala Veta",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Sashi Preetam",
-    "singers": [
-      "Sashi Preetam"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_enkinaidubava_966",
-    "title": "Enki Naidu Bava (Original Soundtrack)",
-    "movie": "Enki Naidu Bava",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Laxmikant–Pyarelal",
-    "singers": [
-      "Laxmikant–Pyarelal"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_ramachilaka_973",
-    "title": "Ramachilaka (Original Soundtrack)",
-    "movie": "Ramachilaka",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ramesh Naidu",
-    "singers": [
-      "Ramesh Naidu"
-    ],
-    "mood": "Romantic",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_sankarabharanam_192",
-    "title": "Sankarabharanam (Original Soundtrack)",
-    "movie": "Sankarabharanam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_andamainaanubhavam_196",
-    "title": "Andamaina Anubhavam (Original Soundtrack)",
-    "movie": "Andamaina Anubhavam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_srirambantu_383",
-    "title": "Sri Rambantu (Original Soundtrack)",
-    "movie": "Sri Rambantu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_yugandhar_494",
-    "title": "Yugandhar (Original Soundtrack)",
-    "movie": "Yugandhar",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 65,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_thara_399",
-    "title": "Thara (Original Soundtrack)",
-    "movie": "Thara",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "G. Devarajan",
-    "singers": [
-      "G. Devarajan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_kathanayikamolla_498",
-    "title": "Kathanayika Molla (Original Soundtrack)",
-    "movie": "Kathanayika Molla",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "S. P. Kodandapani",
-    "singers": [
-      "S. P. Kodandapani"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_pellikoothuru_777",
-    "title": "Pelli Koothuru (Original Soundtrack)",
-    "movie": "Pelli Koothuru",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Kabir Rafi",
-    "singers": [
-      "Kabir Rafi"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_satiansuya_1091",
-    "title": "Sati Ansuya (Original Soundtrack)",
-    "movie": "Sati Ansuya",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Sirpy",
-    "singers": [
-      "Sirpy"
-    ],
-    "mood": "Romantic",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_balamitrulakatha_109",
-    "title": "Bala Mitrula Katha (Original Soundtrack)",
-    "movie": "Bala Mitrula Katha",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_bharyabiddalu_189",
-    "title": "Bharya Biddalu (Original Soundtrack)",
-    "movie": "Bharya Biddalu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_nayudubava_647",
-    "title": "Nayudu Bava (Original Soundtrack)",
-    "movie": "Nayudu Bava",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_sabhashbaby_798",
-    "title": "Sabhash Baby? (Original Soundtrack)",
-    "movie": "Sabhash Baby?",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "S. Hanumantha Rao",
-    "singers": [
-      "S. Hanumantha Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_srivarumaavaru_819",
-    "title": "Srivaru Maavaru (Original Soundtrack)",
-    "movie": "Srivaru Maavaru",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Sirpy",
-    "singers": [
-      "Sirpy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_kannavarikalalu_832",
-    "title": "Kannavari Kalalu (Original Soundtrack)",
-    "movie": "Kannavari Kalalu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Vidyasagar",
-    "singers": [
-      "Vidyasagar"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_uthamaillalu_840",
-    "title": "Uthama Illalu (Original Soundtrack)",
-    "movie": "Uthama Illalu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Adithyan",
-    "singers": [
-      "Adithyan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_mallelamanasulu_861",
-    "title": "Mallela Manasulu (Original Soundtrack)",
-    "movie": "Mallela Manasulu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Susarla Dakshinamurthi",
-    "singers": [
-      "Susarla Dakshinamurthi"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_kathanayakunikatha_1077",
-    "title": "Kathanayakuni Katha (Original Soundtrack)",
-    "movie": "Kathanayakuni Katha",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Vivek Sagar",
-    "singers": [
-      "Vivek Sagar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_mahatmudu_289",
-    "title": "Mahatmudu (Original Soundtrack)",
-    "movie": "Mahatmudu",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_pogarubothu_951",
-    "title": "Pogarubothu (Original Soundtrack)",
-    "movie": "Pogarubothu",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Leon James",
-    "singers": [
-      "Leon James"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_panthulamma_331",
-    "title": "Panthulamma (Original Soundtrack)",
-    "movie": "Panthulamma",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Rajan-Nagendra",
-    "singers": [
-      "Rajan-Nagendra"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_swargamnarakam_537",
-    "title": "Swargam Narakam (Original Soundtrack)",
-    "movie": "Swargam Narakam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Sankar Ganesh",
-    "singers": [
-      "Sankar Ganesh"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_gadusupillodu_640",
-    "title": "Gadusu Pillodu (Original Soundtrack)",
-    "movie": "Gadusu Pillodu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Baba Sehgal",
-    "singers": [
-      "Baba Sehgal"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_seetharamavanavasam_1098",
-    "title": "Seetha Rama Vanavasam (Original Soundtrack)",
-    "movie": "Seetha Rama Vanavasam",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "K. S. Ravikumar",
-    "singers": [
-      "K. S. Ravikumar"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_karunamayudu_078",
-    "title": "Karunamayudu (Original Soundtrack)",
-    "movie": "Karunamayudu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ghantasala",
-    "singers": [
       "Ghantasala"
     ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
+    "mood": "Classical / Devotional",
+    "popularity": 97,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/11/Katha-2009jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
   },
   {
-    "id": "tel_1978_simhabaludu_502",
-    "title": "Simha Baludu (Original Soundtrack)",
-    "movie": "Simha Baludu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_premachesinapelli_972",
-    "title": "Prema Chesina Pelli (Original Soundtrack)",
-    "movie": "Prema Chesina Pelli",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "V. Nagayya",
-    "singers": [
-      "V. Nagayya"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_kothalaraayudu_048",
-    "title": "Kothala Raayudu (Original Soundtrack)",
-    "movie": "Kothala Raayudu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "J. V. Raghavulu",
-    "singers": [
-      "J. V. Raghavulu"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_idikathakaadu_560",
-    "title": "Idi Katha Kaadu (Original Soundtrack)",
-    "movie": "Idi Katha Kaadu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_bangaruchellelu_1113",
-    "title": "Bangaru Chellelu (Original Soundtrack)",
-    "movie": "Bangaru Chellelu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Girishh Gopalakrishnan",
-    "singers": [
-      "Girishh Gopalakrishnan"
-    ],
-    "mood": "Melody",
-    "popularity": 64,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_bommaborusa_065",
-    "title": "Bomma Borusa (Original Soundtrack)",
-    "movie": "Bomma Borusa",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Ramajogayya Sastry",
-    "singers": [
-      "Ramajogayya Sastry"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_jatakaratnamidathamb_643",
-    "title": "Jatakaratna Midathambhotlu (Original Soundtrack)",
-    "movie": "Jatakaratna Midathambhotlu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Chandan Shetty",
-    "singers": [
-      "Chandan Shetty"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_gudachari003_783",
-    "title": "Gudachari 003 (Original Soundtrack)",
-    "movie": "Gudachari 003",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Rahul Raj",
-    "singers": [
-      "Rahul Raj"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_iddaruammayilu_605",
-    "title": "Iddaru Ammayilu (Original Soundtrack)",
-    "movie": "Iddaru Ammayilu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_voorikivupakari_804",
-    "title": "Vooriki Vupakari (Original Soundtrack)",
-    "movie": "Vooriki Vupakari",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Anup Rubens",
-    "singers": [
-      "Anup Rubens"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_neramusiksha_601",
-    "title": "Neramu Siksha (Original Soundtrack)",
-    "movie": "Neramu Siksha",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_mayadarimalligadu_1083",
-    "title": "Mayadari Malligadu (Original Soundtrack)",
-    "movie": "Mayadari Malligadu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "V. Selvaganesh",
-    "singers": [
-      "V. Selvaganesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_krishnaveni_050",
-    "title": "Krishnaveni (Original Soundtrack)",
-    "movie": "Krishnaveni",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_nippulantimanishi_122",
-    "title": "Nippulanti Manishi (Original Soundtrack)",
-    "movie": "Nippulanti Manishi",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_palleturichinnodu_317",
-    "title": "Palleturi Chinnodu (Original Soundtrack)",
-    "movie": "Palleturi Chinnodu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_anaganagaokathandri_825",
-    "title": "Anaganaga Oka Thandri (Original Soundtrack)",
-    "movie": "Anaganaga Oka Thandri",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Gopi Sundar",
-    "singers": [
-      "Gopi Sundar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_mayamaschindra_519",
-    "title": "Maya Maschindra (Original Soundtrack)",
-    "movie": "Maya Maschindra",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_mutyalamuggu_563",
-    "title": "Mutyala Muggu (Original Soundtrack)",
-    "movie": "Mutyala Muggu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_rakthasambandham_867",
-    "title": "Raktha Sambandham (Original Soundtrack)",
-    "movie": "Raktha Sambandham",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Jassie Gift",
-    "singers": [
-      "Jassie Gift"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_rajaramesh_173",
-    "title": "Raja Ramesh (Original Soundtrack)",
-    "movie": "Raja Ramesh",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_premalekhalu_956",
-    "title": "Premalekhalu (Original Soundtrack)",
-    "movie": "Premalekhalu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Sunil Kashyap",
-    "singers": [
-      "Sunil Kashyap"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_jeevithanouka_1096",
-    "title": "Jeevitha Nouka (Original Soundtrack)",
-    "movie": "Jeevitha Nouka",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "R. Sudarsanam",
-    "singers": [
-      "R. Sudarsanam"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_melukolupu_400",
-    "title": "Melu Kolupu (Original Soundtrack)",
-    "movie": "Melu Kolupu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Master Venu",
-    "singers": [
-      "Master Venu"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_agentgopi_957",
-    "title": "Agent Gopi (Original Soundtrack)",
-    "movie": "Agent Gopi",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Munna Kasi",
-    "singers": [
-      "Munna Kasi"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_rowdyrangamma_978",
-    "title": "Rowdy Rangamma (Original Soundtrack)",
-    "movie": "Rowdy Rangamma",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Justin Prabhakaran",
-    "singers": [
-      "Justin Prabhakaran"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_marocharitra_1103",
-    "title": "Maro Charitra (Original Soundtrack)",
+    "id": "tel_1978_marocharitra_034",
+    "title": "Kalisi Unte Kaladu Sukhamu",
     "movie": "Maro Charitra",
     "year": 1978,
     "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_nayudubava_1104",
-    "title": "Nayudu Bava (Original Soundtrack)",
-    "movie": "Nayudu Bava",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Vidyasagar",
-    "singers": [
-      "Vidyasagar"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_akbarsalimanarkali_489",
-    "title": "Akbar Salim Anarkali (Original Soundtrack)",
-    "movie": "Akbar Salim Anarkali",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "C. Ramchandra",
-    "singers": [
-      "C. Ramchandra"
-    ],
-    "mood": "Melody",
-    "popularity": 63,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_okekutumbham_403",
-    "title": "Oke Kutumbham (Original Soundtrack)",
-    "movie": "Oke Kutumbham",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "S. P. Kodandapani",
-    "singers": [
-      "S. P. Kodandapani"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_chittichellelu_404",
-    "title": "Chitti Chellelu (Original Soundtrack)",
-    "movie": "Chitti Chellelu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_srikrishnasatya_381",
-    "title": "Sri Krishna Satya (Original Soundtrack)",
-    "movie": "Sri Krishna Satya",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Pendyala Nageswara Rao",
-    "singers": [
-      "Pendyala Nageswara Rao"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_sisindrichittibabu_789",
-    "title": "Sisindri Chittibabu (Original Soundtrack)",
-    "movie": "Sisindri Chittibabu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "T. V. Raju",
-    "singers": [
-      "T. V. Raju"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_premanagar_1089",
-    "title": "Prema Nagar (Original Soundtrack)",
-    "movie": "Prema Nagar",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Bobo Shashi",
-    "singers": [
-      "Bobo Shashi"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_manchirojuluvachchaa_667",
-    "title": "Manchi Rojulu Vachchaayi (Original Soundtrack)",
-    "movie": "Manchi Rojulu Vachchaayi",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_akkathamudu_992",
-    "title": "Akka Thamudu (Original Soundtrack)",
-    "movie": "Akka Thamudu",
-    "year": 1972,
-    "decade": "1970s",
     "composer": "M. S. Viswanathan",
     "singers": [
-      "M. S. Viswanathan"
+      "S. P. Balasubrahmanyam",
+      "Ramola"
     ],
-    "mood": "Melody",
-    "popularity": 62,
+    "mood": "Romantic Melody",
+    "popularity": 97,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Maro-Charitra-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1972_srikrishnanjaneyayud_1068",
-    "title": "Sri Krishnanjaneya Yuddham (Original Soundtrack)",
-    "movie": "Sri Krishnanjaneya Yuddham",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Ogirala Ramachandra Rao",
-    "singers": [
-      "Ogirala Ramachandra Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_palletooribava_297",
-    "title": "Palletoori Bava (Original Soundtrack)",
-    "movie": "Palletoori Bava",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_dhanamadaivama_323",
-    "title": "Dhanama ? Daivama ? (Original Soundtrack)",
-    "movie": "Dhanama ? Daivama ?",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Thotakura Venkata Raju",
-    "singers": [
-      "Thotakura Venkata Raju"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_lokammaralidubnaangu_810",
-    "title": "Lokam Marali Dub Naangu Suvargal) (Original Soundtrack)",
-    "movie": "Lokam Marali Dub Naangu Suvargal)",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Baba Sehgal",
-    "singers": [
-      "Baba Sehgal"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_ammayipelli_421",
-    "title": "Ammayi Pelli (Original Soundtrack)",
-    "movie": "Ammayi Pelli",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_manshulumatibommalu_831",
-    "title": "Manshulu Mati Bommalu (Original Soundtrack)",
-    "movie": "Manshulu Mati Bommalu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_annadammulaanubandha_198",
-    "title": "Annadammula Anubandham (Original Soundtrack)",
-    "movie": "Annadammula Anubandham",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_sriramanjaneyayuddha_384",
-    "title": "Sri Ramanjaneya Yuddham (Original Soundtrack)",
-    "movie": "Sri Ramanjaneya Yuddham",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_cinemavaibhavam_852",
-    "title": "Cinema Vaibhavam (Original Soundtrack)",
-    "movie": "Cinema Vaibhavam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Chirrantan Bhatt",
-    "singers": [
-      "Chirrantan Bhatt"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_chittammachilakamma_853",
-    "title": "Chittamma Chilakamma (Original Soundtrack)",
-    "movie": "Chittamma Chilakamma",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Vijai Bulganin",
-    "singers": [
-      "Vijai Bulganin"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_vayasochinapilla_942",
-    "title": "Vayasochina Pilla (Original Soundtrack)",
-    "movie": "Vayasochina Pilla",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Ghibran Vaibodha",
-    "singers": [
-      "Ghibran Vaibodha"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_mahakavikshetrayya_028",
-    "title": "Mahakavi Kshetrayya (Original Soundtrack)",
-    "movie": "Mahakavi Kshetrayya",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "P. Adinarayana Rao",
-    "singers": [
-      "P. Adinarayana Rao"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_americaammayi_106",
-    "title": "America Ammayi (Original Soundtrack)",
-    "movie": "America Ammayi",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_seetamalakshmi_237",
-    "title": "Seetamalakshmi (Original Soundtrack)",
-    "movie": "Seetamalakshmi",
+    "id": "tel_1978_marocharitra_012",
+    "title": "Kanne Pillavani",
+    "movie": "Maro Charitra",
     "year": 1978,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_vichitrajeevitham_284",
-    "title": "Vichitra Jeevitham (Original Soundtrack)",
-    "movie": "Vichitra Jeevitham",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_vayasupilichindi_391",
-    "title": "Vayasu Pilichindi (Original Soundtrack)",
-    "movie": "Vayasu Pilichindi",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_doodoobasavanna_963",
-    "title": "Doo Doo Basavanna (Original Soundtrack)",
-    "movie": "Doo Doo Basavanna",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Raghu Kunche",
-    "singers": [
-      "Raghu Kunche"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_dongaladopidi_964",
-    "title": "Dongala Dopidi (Original Soundtrack)",
-    "movie": "Dongala Dopidi",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Bappi Lahiri",
-    "singers": [
-      "Bappi Lahiri"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_ammaevarikainaamma_107",
-    "title": "Amma Evarikaina Amma (Original Soundtrack)",
-    "movie": "Amma Evarikaina Amma",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ilaiyaraaja",
-    "singers": [
-      "Ilaiyaraaja"
-    ],
-    "mood": "Romantic",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_needa_984",
-    "title": "Needa (Original Soundtrack)",
-    "movie": "Needa",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Ganesh Raghavendra",
-    "singers": [
-      "Ganesh Raghavendra"
-    ],
-    "mood": "Melody",
-    "popularity": 62,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_sambaralarambabu_349",
-    "title": "Sambarala Rambabu (Original Soundtrack)",
-    "movie": "Sambarala Rambabu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "V. Kumar",
-    "singers": [
-      "V. Kumar"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_alibaba40dongalu_570",
-    "title": "Ali Baba 40 Dongalu (Original Soundtrack)",
-    "movie": "Ali Baba 40 Dongalu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Ghantasala Venkateswara Rao",
-    "singers": [
-      "Ghantasala Venkateswara Rao"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_tahsildargariammayi_044",
-    "title": "Tahsildar Gari Ammayi (Original Soundtrack)",
-    "movie": "Tahsildar Gari Ammayi",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_shrikrishnavijayam_171",
-    "title": "Shri Krishna Vijayam (Original Soundtrack)",
-    "movie": "Shri Krishna Vijayam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Pendyala Nageswara Rao",
-    "singers": [
-      "Pendyala Nageswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_naathammudu_646",
-    "title": "Naa Thammudu (Original Soundtrack)",
-    "movie": "Naa Thammudu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Mahati Swara Sagar",
-    "singers": [
-      "Mahati Swara Sagar"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_hantakuludevantakulu_795",
-    "title": "Hantakulu Devantakulu (Original Soundtrack)",
-    "movie": "Hantakulu Devantakulu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "M. Ranga Rao",
-    "singers": [
-      "M. Ranga Rao"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_pasihrudayalu_816",
-    "title": "Pasi Hrudayalu (Original Soundtrack)",
-    "movie": "Pasi Hrudayalu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Mani Sharma",
-    "singers": [
-      "Mani Sharma"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_premalupellillu_096",
-    "title": "Premalu Pellillu (Original Soundtrack)",
-    "movie": "Premalu Pellillu",
-    "year": 1974,
     "decade": "1970s",
     "composer": "M. S. Viswanathan",
-    "singers": [
-      "M. S. Viswanathan"
-    ],
-    "mood": "Romantic",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_aadhaniadrustam_837",
-    "title": "Aadhani Adrustam (Original Soundtrack)",
-    "movie": "Aadhani Adrustam",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Varikuppala Yadagiri",
-    "singers": [
-      "Varikuppala Yadagiri"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_kothakapuram_858",
-    "title": "Kothakapuram (Original Soundtrack)",
-    "movie": "Kothakapuram",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Chakri",
-    "singers": [
-      "Chakri"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_naakuswatantramvachi_866",
-    "title": "Naaku Swatantram Vachindi (Original Soundtrack)",
-    "movie": "Naaku Swatantram Vachindi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Ghibran Vaibodha",
-    "singers": [
-      "Ghibran Vaibodha"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_anuragalu_1074",
-    "title": "Anuragalu (Original Soundtrack)",
-    "movie": "Anuragalu",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Ravi",
-    "singers": [
-      "Ravi"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_bangarumanishi_329",
-    "title": "Bangaru Manishi (Original Soundtrack)",
-    "movie": "Bangaru Manishi",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_pichimaaraju_948",
-    "title": "Pichi Maaraju (Original Soundtrack)",
-    "movie": "Pichi Maaraju",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Hamsalekha",
-    "singers": [
-      "Hamsalekha"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_sitakalyanam_1110",
-    "title": "Sita Kalyanam (Original Soundtrack)",
-    "movie": "Sita Kalyanam",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Ravi Kumar",
-    "singers": [
-      "Ravi Kumar"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_jeevanateeralu_1095",
-    "title": "Jeevana Teeralu (Original Soundtrack)",
-    "movie": "Jeevana Teeralu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "C. R. Subbaraman",
-    "singers": [
-      "C. R. Subbaraman"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_yugapurushudu_427",
-    "title": "Yuga Purushudu (Original Soundtrack)",
-    "movie": "Yuga Purushudu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_pranamkhareedu_440",
-    "title": "Pranam Khareedu (Original Soundtrack)",
-    "movie": "Pranam Khareedu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. Chakravarthy",
-    "singers": [
-      "K. Chakravarthy"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_rickshawraji_977",
-    "title": "Rickshaw Raji (Original Soundtrack)",
-    "movie": "Rickshaw Raji",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "John Peter",
-    "singers": [
-      "John Peter"
-    ],
-    "mood": "Romantic",
-    "popularity": 61,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_toorpuvellerailu_306",
-    "title": "Toorpu Velle Railu (Original Soundtrack)",
-    "movie": "Toorpu Velle Railu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "S. P. Balasubrahmanyam",
     "singers": [
       "S. P. Balasubrahmanyam"
     ],
-    "mood": "Mass / Folk",
-    "popularity": 61,
+    "mood": "Romantic Melody",
+    "popularity": 97,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Maro-Charitra-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1971_mattilomanikyam_163",
-    "title": "Mattilo Manikyam (Original Soundtrack)",
-    "movie": "Mattilo Manikyam",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_vintadampatulu_801",
-    "title": "Vinta Dampatulu (Original Soundtrack)",
-    "movie": "Vinta Dampatulu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "R. Rathnam",
-    "singers": [
-      "R. Rathnam"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_bhaktatukaram_056",
-    "title": "Bhakta Tukaram (Original Soundtrack)",
-    "movie": "Bhakta Tukaram",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "P. Adinarayana Rao",
-    "singers": [
-      "P. Adinarayana Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_andalaramudu_195",
-    "title": "Andala Ramudu (Original Soundtrack)",
-    "movie": "Andala Ramudu",
-    "year": 1973,
+    "id": "tel_1976_sirisirimuvva_007",
+    "title": "Jhummandi Naadam",
+    "movie": "Siri Siri Muvva",
+    "year": 1976,
     "decade": "1970s",
     "composer": "K. V. Mahadevan",
     "singers": [
-      "K. V. Mahadevan"
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
     ],
-    "mood": "Melody",
-    "popularity": 60,
+    "mood": "Classical / Devotional",
+    "popularity": 97,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/01/Siri-Siri-Muvva-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
   },
   {
-    "id": "tel_1973_gandhiputtinadesam_1080",
-    "title": "Gandhi Puttina Desam (Original Soundtrack)",
-    "movie": "Gandhi Puttina Desam",
-    "year": 1973,
+    "id": "tel_1977_yamagola_041",
+    "title": "Aadave Andala Sura Bhamini",
+    "movie": "Yamagola",
+    "year": 1977,
     "decade": "1970s",
-    "composer": "Ramajogayya Sastry",
+    "composer": "K. Chakravarthy",
     "singers": [
-      "Ramajogayya Sastry"
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
     ],
-    "mood": "Melody",
-    "popularity": 60,
+    "mood": "Romantic Melody",
+    "popularity": 97,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Yamagola-1977jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1974_oseetakatha_124",
-    "title": "O Seeta Katha (Original Soundtrack)",
-    "movie": "O Seeta Katha",
-    "year": 1974,
+    "id": "tel_1977_yamagola_026",
+    "title": "Olammi Thikka Regindha",
+    "movie": "Yamagola",
+    "year": 1977,
     "decade": "1970s",
-    "composer": "K. V. Mahadevan",
+    "composer": "K. Chakravarthy",
     "singers": [
-      "K. V. Mahadevan"
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
     ],
     "mood": "Mass / Folk",
-    "popularity": 60,
+    "popularity": 97,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Yamagola-1977jpeg.jpg",
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
   },
   {
-    "id": "tel_1974_adapillalatandri_822",
-    "title": "Adapillala Tandri (Original Soundtrack)",
-    "movie": "Adapillala Tandri",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "M. M. Srilekha",
-    "singers": [
-      "M. M. Srilekha"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_kodenagu_1007",
-    "title": "Kode Nagu (Original Soundtrack)",
-    "movie": "Kode Nagu",
-    "year": 1974,
+    "id": "tel_1977_daanaveerasoorak_019",
+    "title": "Ee Raathiri Vihari",
+    "movie": "Daana Veera Soora Karna",
+    "year": 1977,
     "decade": "1970s",
     "composer": "Pendyala Nageswara Rao",
     "singers": [
-      "Pendyala Nageswara Rao"
+      "S. P. Balasubrahmanyam",
+      "S. Janaki"
     ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
+    "mood": "Romantic Melody",
+    "popularity": 96,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/07/Veera-jpeg-300x300.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1975_ammayilujagratha_843",
-    "title": "Ammayilu Jagratha (Original Soundtrack)",
-    "movie": "Ammayilu Jagratha",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Anand–Milind",
-    "singers": [
-      "Anand–Milind"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_pichodipelli_864",
-    "title": "Pichodi Pelli (Original Soundtrack)",
-    "movie": "Pichodi Pelli",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Gifton Elias",
-    "singers": [
-      "Gifton Elias"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_vinthaillusanthagola_954",
-    "title": "Vintha Illu Santha Gola (Original Soundtrack)",
-    "movie": "Vintha Illu Santha Gola",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Manikanth Kadri",
-    "singers": [
-      "Manikanth Kadri"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_aatmiyudu_262",
-    "title": "Aatmiyudu (Original Soundtrack)",
-    "movie": "Aatmiyudu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "J. V. Raghavulu",
-    "singers": [
-      "J. V. Raghavulu"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_rajaputrarahasyam_505",
-    "title": "Rajaputra Rahasyam (Original Soundtrack)",
-    "movie": "Rajaputra Rahasyam",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_pottelupunnamma_975",
-    "title": "Pottelu Punnamma (Original Soundtrack)",
-    "movie": "Pottelu Punnamma",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "R. P. Patnaik",
-    "singers": [
-      "R. P. Patnaik"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_iddaruasadhyule_068",
-    "title": "Iddaru Asadhyule (Original Soundtrack)",
-    "movie": "Iddaru Asadhyule",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_nimajjanam_121",
-    "title": "Nimajjanam (Original Soundtrack)",
-    "movie": "Nimajjanam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "M. B. Sreenivasan",
-    "singers": [
-      "M. B. Sreenivasan"
-    ],
-    "mood": "Romantic",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_maabhoomi_190",
-    "title": "Maa Bhoomi (Original Soundtrack)",
-    "movie": "Maa Bhoomi",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Vinjamuri Seetha Devi",
-    "singers": [
-      "Vinjamuri Seetha Devi"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_naaillunaavallu_985",
-    "title": "Naa Illu Naa Vallu (Original Soundtrack)",
-    "movie": "Naa Illu Naa Vallu",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "J. V. Raghavulu",
-    "singers": [
-      "J. V. Raghavulu"
-    ],
-    "mood": "Romantic",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_ramabanam_1116",
-    "title": "Rama Banam (Original Soundtrack)",
-    "movie": "Rama Banam",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "R. Govardhanam",
-    "singers": [
-      "R. Govardhanam"
-    ],
-    "mood": "Mass / Folk",
-    "popularity": 60,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_maroprapancham_296",
-    "title": "Maro Prapancham (Original Soundtrack)",
-    "movie": "Maro Prapancham",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_geetaanjali_806",
-    "title": "Geetaanjali (Original Soundtrack)",
-    "movie": "Geetaanjali",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Judah Sandhy",
-    "singers": [
-      "Judah Sandhy"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_bharatamlookaammayi_844",
-    "title": "Bharatamlo Oka Ammayi (Original Soundtrack)",
-    "movie": "Bharatamlo Oka Ammayi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "S. P. Balasubrahmanyam",
-    "singers": [
-      "S. P. Balasubrahmanyam"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_lakshmanarekha_1078",
-    "title": "Lakshmana Rekha (Original Soundtrack)",
-    "movie": "Lakshmana Rekha",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Judah Sandhy",
-    "singers": [
-      "Judah Sandhy"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_bhaktakannappa_208",
-    "title": "Bhakta Kannappa (Original Soundtrack)",
-    "movie": "Bhakta Kannappa",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_athanikanteghanudu_1099",
-    "title": "Athani Kante Ghanudu (Original Soundtrack)",
-    "movie": "Athani Kante Ghanudu",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Madhavapeddi Suresh",
-    "singers": [
-      "Madhavapeddi Suresh"
-    ],
-    "mood": "Romantic",
-    "popularity": 59,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_ravanuderamudayithe_281",
-    "title": "Ravanude Ramudayithe? (Original Soundtrack)",
-    "movie": "Ravanude Ramudayithe?",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Melody",
-    "popularity": 59,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_sampoornaramayanam_174",
-    "title": "Sampoorna Ramayanam (Original Soundtrack)",
-    "movie": "Sampoorna Ramayanam",
+    "id": "tel_1971_dasarabullodu_020",
+    "title": "Pachagaddi Koseti",
+    "movie": "Dasara Bullodu",
     "year": 1971,
     "decade": "1970s",
     "composer": "K. V. Mahadevan",
     "singers": [
-      "K. V. Mahadevan"
+      "Ghantasala",
+      "P. Susheela"
     ],
-    "mood": "Romantic",
-    "popularity": 58,
+    "mood": "Romantic Melody",
+    "popularity": 96,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Dasara-Bullodu-1971jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1977_okaoorikatha_013",
-    "title": "Oka Oori Katha (Original Soundtrack)",
-    "movie": "Oka Oori Katha",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Vijay Raghav Rao",
-    "singers": [
-      "Vijay Raghav Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 58,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_sriramaraksha_665",
-    "title": "Sri Rama Raksha (Original Soundtrack)",
-    "movie": "Sri Rama Raksha",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "T. Chalapathi Rao",
-    "singers": [
-      "T. Chalapathi Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 58,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_desoddharakulu_324",
-    "title": "Desoddharakulu (Original Soundtrack)",
-    "movie": "Desoddharakulu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 57,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_gundeluteesinamonaga_827",
-    "title": "Gundelu Teesina Monagaadu (Original Soundtrack)",
-    "movie": "Gundelu Teesina Monagaadu",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Madhavapeddi Suresh",
-    "singers": [
-      "Madhavapeddi Suresh"
-    ],
-    "mood": "Romantic",
-    "popularity": 57,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_akkachellelu_102",
-    "title": "Akka Chellelu (Original Soundtrack)",
-    "movie": "Akka Chellelu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Melody",
-    "popularity": 56,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_neetinijayiti_170",
-    "title": "Neeti-Nijayiti (Original Soundtrack)",
-    "movie": "Neeti-Nijayiti",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Melody",
-    "popularity": 56,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_sabhashvadina_802",
-    "title": "Sabhash Vadina (Original Soundtrack)",
-    "movie": "Sabhash Vadina",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Ravi",
-    "singers": [
-      "Ravi"
-    ],
-    "mood": "Melody",
-    "popularity": 56,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_doctorbabu_991",
-    "title": "Doctor Babu (Original Soundtrack)",
-    "movie": "Doctor Babu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Simon K. King",
-    "singers": [
-      "Simon K. King"
-    ],
-    "mood": "Romantic",
-    "popularity": 56,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_jebudonga_603",
-    "title": "Jebu Donga (Original Soundtrack)",
-    "movie": "Jebu Donga",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "J. V. Raghavulu",
-    "singers": [
-      "J. V. Raghavulu"
-    ],
-    "mood": "Romantic",
-    "popularity": 56,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_challanithalli_848",
-    "title": "Challani Thalli (Original Soundtrack)",
-    "movie": "Challani Thalli",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "J. K. Bharavi",
-    "singers": [
-      "J. K. Bharavi"
-    ],
-    "mood": "Melody",
-    "popularity": 55,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_kodaludiddinakapuram_183",
-    "title": "Kodalu Diddina Kapuram (Original Soundtrack)",
-    "movie": "Kodalu Diddina Kapuram",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Thotakura Venkata Raju",
-    "singers": [
-      "Thotakura Venkata Raju"
-    ],
-    "mood": "Melody",
-    "popularity": 54,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_premnagar_341",
-    "title": "Prem Nagar (Original Soundtrack)",
-    "movie": "Prem Nagar",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 54,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_bhagyavantudu_785",
-    "title": "Bhagyavantudu (Original Soundtrack)",
-    "movie": "Bhagyavantudu",
-    "year": 1971,
-    "decade": "1970s",
-    "composer": "P.V.R. Raja",
-    "singers": [
-      "P.V.R. Raja"
-    ],
-    "mood": "Romantic",
-    "popularity": 54,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_marapuranimanishi_298",
-    "title": "Marapurani Manishi (Original Soundtrack)",
-    "movie": "Marapurani Manishi",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 54,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_visali_823",
-    "title": "Visali (Original Soundtrack)",
-    "movie": "Visali",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "C. R. Subbaraman",
-    "singers": [
-      "C. R. Subbaraman"
-    ],
-    "mood": "Romantic",
-    "popularity": 54,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_hanumanvijay_217",
-    "title": "Hanuman Vijay (Original Soundtrack)",
-    "movie": "Hanuman Vijay",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "B. Gopalam",
-    "singers": [
-      "B. Gopalam"
-    ],
-    "mood": "Melody",
-    "popularity": 54,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_neramnadikaduakalidi_425",
-    "title": "Neram Nadi Kadu Akalidi (Original Soundtrack)",
-    "movie": "Neram Nadi Kadu Akalidi",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 54,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_radhakrishna_1106",
-    "title": "Radha Krishna (Original Soundtrack)",
-    "movie": "Radha Krishna",
-    "year": 1978,
-    "decade": "1970s",
-    "composer": "Ramesh Vinayakam",
-    "singers": [
-      "Ramesh Vinayakam"
-    ],
-    "mood": "Melody",
-    "popularity": 54,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_kottaalludu_049",
-    "title": "Kotta Alludu (Original Soundtrack)",
-    "movie": "Kotta Alludu",
+    "id": "tel_1979_driverramudu_025",
+    "title": "Vangathota Kaada",
+    "movie": "Driver Ramudu",
     "year": 1979,
     "decade": "1970s",
+    "composer": "K. Chakravarthy",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 96,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Driver-Ramudu-1979jpeg.jpg",
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tel_1978_goranthadeepam_015",
+    "title": "Gorantha Deepam",
+    "movie": "Gorantha Deepam",
+    "year": 1978,
+    "decade": "1970s",
     "composer": "K. V. Mahadevan",
     "singers": [
-      "K. V. Mahadevan"
+      "P. Susheela"
     ],
-    "mood": "Romantic",
-    "popularity": 54,
+    "mood": "Romantic Melody",
+    "popularity": 96,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Gorantha-Deepam-1978.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1972_balabharatam_108",
-    "title": "Bala Bharatam (Original Soundtrack)",
-    "movie": "Bala Bharatam",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "S. Rajeswara Rao",
-    "singers": [
-      "S. Rajeswara Rao"
-    ],
-    "mood": "Romantic",
-    "popularity": 53,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1972_papampasivadu_332",
-    "title": "Papam Pasivadu (Original Soundtrack)",
-    "movie": "Papam Pasivadu",
-    "year": 1972,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 53,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_lokammarali_1082",
-    "title": "Lokam Marali (Original Soundtrack)",
-    "movie": "Lokam Marali",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Baba Sehgal",
-    "singers": [
-      "Baba Sehgal"
-    ],
-    "mood": "Melody",
-    "popularity": 53,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_naalaagaendaro_084",
-    "title": "Naalaaga Endaro (Original Soundtrack)",
-    "movie": "Naalaaga Endaro",
+    "id": "tel_1978_marocharitra_038",
+    "title": "Ey Teega Poovuno (pathos)",
+    "movie": "Maro Charitra",
     "year": 1978,
     "decade": "1970s",
     "composer": "M. S. Viswanathan",
     "singers": [
-      "M. S. Viswanathan"
+      "S. P. Balasubrahmanyam"
     ],
-    "mood": "Romantic",
-    "popularity": 53,
+    "mood": "Pathos / Soulful",
+    "popularity": 96,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Maro-Charitra-1978jpeg.jpg",
+    "tempoBucket": "Slow (<85 BPM)",
+    "vibeCategory": "Deep Pathos / Heartbreak",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 74,
+    "energyLevel": 0.28
   },
   {
-    "id": "tel_1972_shrikrishnanjaneyayu_243",
-    "title": "Shri Krishnanjaneya Yuddham (Original Soundtrack)",
-    "movie": "Shri Krishnanjaneya Yuddham",
-    "year": 1972,
+    "id": "tel_1978_marocharitra_035",
+    "title": "Padaharellaku Neelo Naalo",
+    "movie": "Maro Charitra",
+    "year": 1978,
     "decade": "1970s",
-    "composer": "Thotakura Venkata Raju",
+    "composer": "M. S. Viswanathan",
     "singers": [
-      "Thotakura Venkata Raju"
+      "S. Janaki"
     ],
-    "mood": "Melody",
-    "popularity": 52,
+    "mood": "Romantic Melody",
+    "popularity": 96,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Maro-Charitra-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1977_bhalealludu_955",
-    "title": "Bhale Alludu (Original Soundtrack)",
-    "movie": "Bhale Alludu",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Sai Karthik",
-    "singers": [
-      "Sai Karthik"
-    ],
-    "mood": "Romantic",
-    "popularity": 52,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1970_alludemenalludu_610",
-    "title": "Allude Menalludu (Original Soundtrack)",
-    "movie": "Allude Menalludu",
-    "year": 1970,
-    "decade": "1970s",
-    "composer": "Sricharan Pakala",
-    "singers": [
-      "Sricharan Pakala"
-    ],
-    "mood": "Romantic",
-    "popularity": 51,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1971_raitukutumbam_1090",
-    "title": "Raitu Kutumbam (Original Soundtrack)",
-    "movie": "Raitu Kutumbam",
+    "id": "tel_1971_missamma_011",
+    "title": "RaaVoyi Chandamama",
+    "movie": "Missamma",
     "year": 1971,
     "decade": "1970s",
-    "composer": "Chandan Shetty",
+    "composer": "S. Rajeswara Rao",
     "singers": [
-      "Chandan Shetty"
+      "Ghantasala",
+      "P. Susheela"
     ],
-    "mood": "Melody",
-    "popularity": 51,
+    "mood": "Romantic Melody",
+    "popularity": 96,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Missamma-2003jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1973_devudamma_616",
-    "title": "Devudamma (Original Soundtrack)",
-    "movie": "Devudamma",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "C. N. Pandurangan",
-    "singers": [
-      "C. N. Pandurangan"
-    ],
-    "mood": "Melody",
-    "popularity": 51,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_poolamala_814",
-    "title": "Poola Mala (Original Soundtrack)",
-    "movie": "Poola Mala",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "Shankar–Ehsaan–Loy",
-    "singers": [
-      "Shankar–Ehsaan–Loy"
-    ],
-    "mood": "Melody",
-    "popularity": 51,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_chakravakam_002",
-    "title": "Chakravakam (Original Soundtrack)",
-    "movie": "Chakravakam",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 51,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1974_bhoomikosam_130",
-    "title": "Bhoomi Kosam (Original Soundtrack)",
-    "movie": "Bhoomi Kosam",
-    "year": 1974,
-    "decade": "1970s",
-    "composer": "Ghantasala",
-    "singers": [
-      "Ghantasala"
-    ],
-    "mood": "Romantic",
-    "popularity": 51,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1976_bhaledongalu_446",
-    "title": "Bhale Dongalu (Original Soundtrack)",
-    "movie": "Bhale Dongalu",
-    "year": 1976,
-    "decade": "1970s",
-    "composer": "Vijaya Bhaskar",
-    "singers": [
-      "Vijaya Bhaskar"
-    ],
-    "mood": "Romantic",
-    "popularity": 51,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1977_tholireyigadichindi_303",
-    "title": "Tholireyi Gadichindi (Original Soundtrack)",
-    "movie": "Tholireyi Gadichindi",
-    "year": 1977,
-    "decade": "1970s",
-    "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Melody",
-    "popularity": 51,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_hemahemeelu_286",
-    "title": "Hema Hemeelu (Original Soundtrack)",
-    "movie": "Hema Hemeelu",
+    "id": "tel_1979_sommokadidisokok_028",
+    "title": "Aakasamlo Haayiga",
+    "movie": "Sommokadidi Sokokadidi",
     "year": 1979,
     "decade": "1970s",
-    "composer": "Pasupuleti Ramesh Naidu",
+    "composer": "Rajan-Nagendra",
     "singers": [
-      "Pasupuleti Ramesh Naidu"
+      "S. P. Balasubrahmanyam",
+      "S. Janaki"
     ],
-    "mood": "Melody",
-    "popularity": 51,
+    "mood": "Romantic Melody",
+    "popularity": 96,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1973_bangarubabu_544",
-    "title": "Bangaru Babu (Original Soundtrack)",
-    "movie": "Bangaru Babu",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "K. V. Mahadevan",
-    "singers": [
-      "K. V. Mahadevan"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1973_gangamanga_1009",
-    "title": "Ganga Manga (Original Soundtrack)",
-    "movie": "Ganga Manga",
-    "year": 1973,
-    "decade": "1970s",
-    "composer": "G. K. Venkatesh",
-    "singers": [
-      "G. K. Venkatesh"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_mogudapellama_865",
-    "title": "Moguda? Pellama? (Original Soundtrack)",
-    "movie": "Moguda? Pellama?",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Ghantasala",
-    "singers": [
-      "Ghantasala"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1975_zamindarugariammayi_943",
-    "title": "Zamindarugari Ammayi (Original Soundtrack)",
-    "movie": "Zamindarugari Ammayi",
-    "year": 1975,
-    "decade": "1970s",
-    "composer": "Jassie Gift",
-    "singers": [
-      "Jassie Gift"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1978_mallepoovu_030",
-    "title": "Mallepoovu (Original Soundtrack)",
-    "movie": "Mallepoovu",
-    "year": 1978,
+    "id": "tel_1979_vetagadu_024",
+    "title": "Bangaru Baathuguddu",
+    "movie": "Vetagadu",
+    "year": 1979,
     "decade": "1970s",
     "composer": "K. Chakravarthy",
     "singers": [
-      "K. Chakravarthy"
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
     ],
-    "mood": "Melody",
-    "popularity": 50,
+    "mood": "Mass / Folk",
+    "popularity": 96,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Vetagadu-1979jpeg.jpg",
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
   },
   {
-    "id": "tel_1978_amaraprema_604",
-    "title": "Amara Prema (Original Soundtrack)",
-    "movie": "Amara Prema",
+    "id": "tel_1971_dasarabullodu_022",
+    "title": "Nallavade",
+    "movie": "Dasara Bullodu",
+    "year": 1971,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "Ghantasala",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 95,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Dasara-Bullodu-1971jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_meghasandesam_031",
+    "title": "Aakulo Aakunai",
+    "movie": "Megha Sandesam",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Ramesh Naidu",
+    "singers": [
+      "K. J. Yesudas",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 95,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/01/Megha-Sandesam-1983jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1976_sirisirimuvva_010",
+    "title": "Ghaallu Ghaalluna",
+    "movie": "Siri Siri Muvva",
+    "year": 1976,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "P. Susheela"
+    ],
+    "mood": "Classical / Devotional",
+    "popularity": 95,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/01/Siri-Siri-Muvva-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Classical / Soulful",
+    "instrumentation": "Acoustic / Flute / Strings",
+    "bpm": 96,
+    "energyLevel": 0.48
+  },
+  {
+    "id": "tel_1976_sirisirimuvva_008",
+    "title": "Raadhaa Krishna",
+    "movie": "Siri Siri Muvva",
+    "year": 1976,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 95,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/01/Siri-Siri-Muvva-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_yamagola_027",
+    "title": "Chilaka Kottoodu",
+    "movie": "Yamagola",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "K. Chakravarthy",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
+    ],
+    "mood": "Mass / Folk",
+    "popularity": 95,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Yamagola-1977jpeg.jpg",
+    "tempoBucket": "High-Tempo/Mass (>135 BPM)",
+    "vibeCategory": "High-Energy Mass / Folk",
+    "instrumentation": "Heavy Bass / Percussion",
+    "bpm": 142,
+    "energyLevel": 0.94
+  },
+  {
+    "id": "tel_1977_yamagola_044",
+    "title": "Vayasu Musurukosthunnadi",
+    "movie": "Yamagola",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "K. Chakravarthy",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 95,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Yamagola-1977jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1978_marocharitra_014",
+    "title": "Bhama Maata",
+    "movie": "Maro Charitra",
     "year": 1978,
     "decade": "1970s",
-    "composer": "Salil Chowdhury",
+    "composer": "M. S. Viswanathan",
     "singers": [
-      "Salil Chowdhury"
+      "S. P. Balasubrahmanyam",
+      "L. R. Eswari"
     ],
-    "mood": "Melody",
-    "popularity": 50,
+    "mood": "Romantic Melody",
+    "popularity": 94,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Maro-Charitra-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1978_simhagarjana_976",
-    "title": "Simha Garjana (Original Soundtrack)",
-    "movie": "Simha Garjana",
+    "id": "tel_1978_marocharitra_036",
+    "title": "Vidhi Cheyu Vinthalanni",
+    "movie": "Maro Charitra",
     "year": 1978,
     "decade": "1970s",
-    "composer": "Pendyala",
+    "composer": "M. S. Viswanathan",
     "singers": [
-      "Pendyala"
+      "Vani Jairam"
     ],
-    "mood": "Melody",
-    "popularity": 50,
+    "mood": "Romantic Melody",
+    "popularity": 94,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Maro-Charitra-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1979_iloveyou_067",
-    "title": "I Love You (Original Soundtrack)",
+    "id": "tel_1976_sirisirimuvva_009",
+    "title": "Andhave Andhava",
+    "movie": "Siri Siri Muvva",
+    "year": 1976,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 94,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/01/Siri-Siri-Muvva-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_yamagola_040",
+    "title": "Chilaka Kottudu Kodithe",
+    "movie": "Yamagola",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "K. Chakravarthy",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 94,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Yamagola-1977jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1978_marocharitra_033",
+    "title": "Bhale Bhale Mogadivoi",
+    "movie": "Maro Charitra",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "L. R. Eswari"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 92,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Maro-Charitra-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_yamagola_039",
+    "title": "Olammi Tikka Reginda",
+    "movie": "Yamagola",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "K. Chakravarthy",
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 91,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Yamagola-1977jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_yamagola_042",
+    "title": "Gudivada Ellanu Gunturu Poyyanu",
+    "movie": "Yamagola",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "K. Chakravarthy",
+    "singers": [
+      "P. Susheela"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 88,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Yamagola-1977jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1978_marocharitra_037",
+    "title": "Ey Teega Poovuno",
+    "movie": "Maro Charitra",
+    "year": 1978,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [
+      "P. Susheela",
+      "Kamal Haasan"
+    ],
+    "mood": "Romantic Melody",
+    "popularity": 87,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2018/11/Maro-Charitra-1978jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977__chanakyacha",
+    "title": "ఏయన్నార్‌ వద్దన్నా ఎన్టీఆర్‌ వదల్లేదు",
+    "movie": "Chanakya Chandragupta",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Pendyala Nageswara Rao",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/06/Chanakya-jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_daanaveeraso",
+    "title": "Daana Veera Soora Karna - Retrospective",
+    "movie": "Chanakya Chandragupta",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Pendyala Nageswara Rao",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/06/Chanakya-jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_chanakyachan",
+    "title": "Chanakya Chandragupta (1977) - Song Booklet",
+    "movie": "Chanakya Chandragupta",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Pendyala Nageswara Rao",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/06/Chanakya-jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_chirunavvula",
+    "title": "Chirunavvula Tholakarilo",
+    "movie": "Chanakya Chandragupta",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Pendyala Nageswara Rao",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/06/Chanakya-jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_evaroaachand",
+    "title": "Evaro Aa Chandrudevaro",
+    "movie": "Chanakya Chandragupta",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Pendyala Nageswara Rao",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/06/Chanakya-jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_idhetholirey",
+    "title": "Idhe Tholireyi",
+    "movie": "Chanakya Chandragupta",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Pendyala Nageswara Rao",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/06/Chanakya-jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_okatarendath",
+    "title": "Okata Renda Thommidi",
+    "movie": "Chanakya Chandragupta",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Pendyala Nageswara Rao",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/06/Chanakya-jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_sikandartoon",
+    "title": "Sikandar Toone",
+    "movie": "Chanakya Chandragupta",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Pendyala Nageswara Rao",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/06/Chanakya-jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1977_sirisirichin",
+    "title": "Siri Siri Chinnoda",
+    "movie": "Chanakya Chandragupta",
+    "year": 1977,
+    "decade": "1970s",
+    "composer": "Pendyala Nageswara Rao",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2019/06/Chanakya-jpeg.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_gorintaku197",
+    "title": "Gorintaku (1979)",
+    "movie": "Gorintaku",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "K. V. Mahadevan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": null,
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979__guppedumana",
+    "title": "படிக்கவிடாமல் செய்தவர்!",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_noolveli_gup",
+    "title": "Noolveli",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_noolvelitami",
+    "title": "Noolveli Tamil Film EP Vinyl Record by M S Viswanathan",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_guppedumanas",
+    "title": "Guppedu Manasu (1979)-Song_Booklet",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_naanapaadhuv",
+    "title": "Naana Paadhuvadhu Naana",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_therottamana",
+    "title": "Therottam Anandha Shenbaga Poovvattam",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_veenaisiripp",
+    "title": "Veenai Sirippil Asai Anaippil",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_mounathilvil",
+    "title": "Mounathil Vilaiyadum Manasakshiye",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_kannevalapuk",
+    "title": "Kanne Valapu Kannela Pilupu",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_mounameneeba",
+    "title": "Mouname Nee Basha O Mooga Manasa",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_nenaapaadana",
+    "title": "Nenaa Paadanaa Paata Meera Annadi Maata",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_nuvvenasampa",
+    "title": "Nuvvena Sampangi Puvvuna Nuvvena",
+    "movie": "Guppedu Manasu",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "M. S. Viswanathan",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/08/Guppedu-Manasu-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_iloveyou_ilo",
+    "title": "I Love You (ಐ ಲವ್ ಯು)",
     "movie": "I Love You",
     "year": 1979,
     "decade": "1970s",
     "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/12/I-Love-You-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
   },
   {
-    "id": "tel_1979_kalyani_291",
-    "title": "Kalyani (Original Soundtrack)",
-    "movie": "Kalyani",
-    "year": 1979,
-    "decade": "1970s",
-    "composer": "Pasupuleti Ramesh Naidu",
-    "singers": [
-      "Pasupuleti Ramesh Naidu"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
-    "language": "telugu",
-    "bannerUrl": null
-  },
-  {
-    "id": "tel_1979_tiger_304",
-    "title": "Tiger (Original Soundtrack)",
-    "movie": "Tiger",
+    "id": "tel_1979_iloveyou1979",
+    "title": "I Love You (1979) - Satyam",
+    "movie": "I Love You",
     "year": 1979,
     "decade": "1970s",
     "composer": "Chellapilla Satyam",
-    "singers": [
-      "Chellapilla Satyam"
-    ],
-    "mood": "Romantic",
-    "popularity": 50,
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
     "language": "telugu",
-    "bannerUrl": null
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/12/I-Love-You-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_telugu_ilove",
+    "title": "Telugu",
+    "movie": "I Love You",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Chellapilla Satyam",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/12/I-Love-You-1979.jpg",
+    "tempoBucket": "Mid-Groove (85–115 BPM)",
+    "vibeCategory": "Breezy Melody",
+    "instrumentation": "Orchestral",
+    "bpm": 104,
+    "energyLevel": 0.62
+  },
+  {
+    "id": "tel_1979_biographytri",
+    "title": "Biography & Trivia",
+    "movie": "I Love You",
+    "year": 1979,
+    "decade": "1970s",
+    "composer": "Chellapilla Satyam",
+    "singers": [],
+    "mood": "Romantic Melody",
+    "popularity": 85,
+    "language": "telugu",
+    "bannerUrl": "https://naasongs.com.co/wp-content/uploads/2024/12/I-Love-You-1979.jpg",
+    "tempoBucket": "Upbeat (115–135 BPM)",
+    "vibeCategory": "Upbeat / Groove",
+    "instrumentation": "Electronic / Synth",
+    "bpm": 126,
+    "energyLevel": 0.86
   }
 ]

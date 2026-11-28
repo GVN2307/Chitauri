@@ -27,3 +27,4 @@ flutter:
   assets:
     - assets/logo.png
     - assets/catalog/
+    - assets/mix_covers/
