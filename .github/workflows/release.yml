@@ -98,10 +98,14 @@ jobs:
           pyinstaller --noconfirm --clean --onefile --windowed `
             --name "chitauri" `
             --icon "desktop_app\logo.ico" `
+            --paths "desktop_app" `
             --add-data "desktop_app\index.html;desktop_app" `
             --add-data "desktop_app\index.html;." `
+            --add-data "desktop_app\recommendation_engine.py;desktop_app" `
             --add-data "desktop_app\logo.png;." `
             --add-data "desktop_app\logo.ico;." `
+            --add-data "chitauri_flutter\assets\mix_covers;mix_covers" `
+            --add-data "catalog;catalog" `
             desktop_app\app.py
 
       - name: Upload Windows EXE artifact
