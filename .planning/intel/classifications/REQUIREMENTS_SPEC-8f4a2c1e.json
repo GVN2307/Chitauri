@@ -1,0 +1,25 @@
+{
+  "source_path": "c:/Users/veera/Desktop/Codes for fun/Chitauri/REQUIREMENTS_SPEC.md",
+  "type": "SPEC",
+  "confidence": "high",
+  "manifest_override": false,
+  "title": "Chitauri Audio Suite - Master Requirements Specification (v2.5)",
+  "summary": "Authoritative master specification defining zero-backend invariants, .nomedia storage isolation, deterministic audio state machine, platform targets, and 100k-song catalog architecture.",
+  "scope": [
+    "Chitauri Audio Suite",
+    "Windows Desktop",
+    "Android Client",
+    "Rust Reference Core",
+    "Zero-Backend Architecture",
+    "Local Storage Isolation",
+    "Audio State Machine",
+    "Dual-Branch ML Engine",
+    "YouTube Audio Extraction"
+  ],
+  "cross_refs": [
+    "android/app/build.gradle"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

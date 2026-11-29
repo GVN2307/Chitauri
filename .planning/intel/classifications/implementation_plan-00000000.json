@@ -1,0 +1,30 @@
+{
+  "source_path": "c:/Users/veera/Desktop/Codes for fun/Chitauri/implementation_plan.md",
+  "type": "SPEC",
+  "confidence": "medium",
+  "manifest_override": false,
+  "title": "Implementation Plan: Chitauri Audio Suite v4 Upgrade",
+  "summary": "Technical specification for Chitauri v4 covering sub-7s downloads, unified queue routing, banner caching, repeat playback fix, and UI state persistence.",
+  "scope": [
+    "Chitauri Audio Suite",
+    "Flutter UI",
+    "InnerTube Pre-Resolver",
+    "DownloadQueueManager",
+    "AudioPlayerService",
+    "Android MainActivity",
+    "yt-dlp",
+    "FFmpeg",
+    "Rhythm-DNA"
+  ],
+  "cross_refs": [
+    "youtube_service.dart",
+    "main.dart",
+    "queue_view.dart",
+    "MainActivity.kt",
+    "telugu_recommendations_view.dart",
+    "audio_player_service.dart"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": "Classified as SPEC based on technical architecture diagram, detailed fix specifications, and component-level implementation details; no frontmatter present."
+}

@@ -1,0 +1,26 @@
+{
+  "source_path": "c:/Users/veera/Desktop/Codes for fun/Chitauri/INSTRUCTIONS.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": false,
+  "title": "Chitauri Project - Developer Instructions",
+  "summary": "Technical instructions, architectural directives, repository layout, and build procedures for developing and maintaining the Chitauri Audio Suite.",
+  "scope": [
+    "Chitauri Audio Suite",
+    "Windows Desktop",
+    "Android Mobile",
+    "Rust Core",
+    "storage isolation"
+  ],
+  "cross_refs": [
+    "ARCHITECTURE.md",
+    "README.md",
+    "AGENTS.md",
+    "SECURITY.md",
+    "SKILLS.md",
+    "LICENSE"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

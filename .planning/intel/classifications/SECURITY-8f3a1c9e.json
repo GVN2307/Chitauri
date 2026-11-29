@@ -1,0 +1,18 @@
+{
+  "source_path": "c:/Users/veera/Desktop/Codes for fun/Chitauri/SECURITY.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": false,
+  "title": "Chitauri Project - Security, Privacy & Storage Isolation Policy",
+  "summary": "Defines Chitauri's client-side threat model, .nomedia storage isolation protocol, and path sanitization defenses.",
+  "scope": [
+    "security",
+    "privacy",
+    "storage isolation",
+    "nomedia protocol",
+    "path sanitization"
+  ],
+  "cross_refs": [],
+  "locked": false,
+  "precedence": null
+}

@@ -1,0 +1,25 @@
+{
+  "source_path": "c:/Users/veera/Desktop/Codes for fun/Chitauri/ARCHITECTURE.md",
+  "type": "SPEC",
+  "confidence": "high",
+  "manifest_override": false,
+  "title": "Chitauri Audio Suite - Complete Architecture Specification",
+  "summary": "System architecture specification for the zero-backend Chitauri Audio Suite across Windows Desktop, Android Mobile, and Rust Core.",
+  "scope": [
+    "Windows Desktop Suite",
+    "Android Mobile Client",
+    "Native Rust Core",
+    "Localhost REST Server",
+    "Audio Engine",
+    "Storage Isolation"
+  ],
+  "cross_refs": [
+    "desktop_app/index.html",
+    "chitauri_flutter/",
+    "src/",
+    "Cargo.toml",
+    "tests/"
+  ],
+  "locked": false,
+  "precedence": null
+}
