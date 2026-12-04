@@ -13,7 +13,8 @@
         android:label="Chitauri"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
-        android:usesCleartextTraffic="true"
+        android:allowBackup="false"
+        android:usesCleartextTraffic="false"
         android:extractNativeLibs="true">
         <activity
             android:name="com.chitauri.audio.MainActivity"
