@@ -1,6 +1,7 @@
 import 'dart:math';
 import '../models/telugu_song.dart';
 import '../models/track.dart';
+import 'tune_dna_model_service.dart';
 
 /// Predefined core mood categories for the mood understanding engine
 enum MoodCategory {
@@ -242,6 +243,7 @@ class RecommendationMlEngine {
   static final RecommendationMlEngine instance = RecommendationMlEngine._internal();
   RecommendationMlEngine._internal() {
     _initializeRandomForest();
+    TuneDnaModelService.instance.ensureLoaded();
   }
 
   final List<_RandomDecisionTree> _forestTrees = [];
@@ -264,6 +266,19 @@ class RecommendationMlEngine {
   // ---------------------------------------------------------------------------
   // 1. K-NEAREST NEIGHBORS (KNN) MOOD CLUSTERING
   // ---------------------------------------------------------------------------
+
+  /// Recommends tracks across all genres using the Tune-DNA mini model.
+  List<TeluguSong> recommendByTune(
+    List<TeluguSong> seeds,
+    List<TeluguSong> pool, {
+    int k = 18,
+  }) {
+    return TuneDnaModelService.instance.recommendByTune(
+      seeds: seeds,
+      pool: pool,
+      limit: k,
+    );
+  }
 
   /// Connects and retrieves the K nearest songs to a seed track in acoustic space.
   List<TeluguSong> findKNearestNeighbors(
