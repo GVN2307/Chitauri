@@ -1,4 +1,6 @@
+import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:chitauri_flutter/services/secure_asset_vault.dart';
 import 'package:chitauri_flutter/services/storage_service.dart';
 import 'package:chitauri_flutter/services/taste_profiler.dart';
 import 'package:chitauri_flutter/models/track.dart';
@@ -37,6 +39,14 @@ void main() {
 
       await profiler.purgeProfile();
       expect(profiler.getComposerWeight('Test Composer'), 0.0);
+    });
+
+    test('Hardening Layer 2: SecureAssetVault decodes obfuscated vault.bin', () {
+      final vaultFile = File('assets/vault.bin');
+      expect(vaultFile.existsSync(), isTrue);
+      final entries = SecureAssetVault.decodeVaultBytes(vaultFile.readAsBytesSync());
+      expect(entries.containsKey('assets/models/tune_dna_audio_model.json'), isTrue);
+      expect(entries.containsKey('assets/models/tune_dna_weights.json'), isTrue);
     });
   });
 }

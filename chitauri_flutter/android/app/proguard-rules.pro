@@ -1,3 +1,4 @@
+-repackageclasses 'o'
 -keep class com.yausername.** { *; }
 -keep interface com.yausername.** { *; }
 -keep class com.fasterxml.jackson.** { *; }

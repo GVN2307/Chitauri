@@ -3,6 +3,7 @@ import 'dart:math';
 import 'dart:typed_data';
 import 'package:flutter/services.dart' show MethodChannel, rootBundle;
 import '../models/telugu_song.dart';
+import 'secure_asset_vault.dart';
 
 /// Hybrid Tune-DNA Mini Model Service
 ///
@@ -63,7 +64,8 @@ class TuneDnaModelService {
   Future<void> ensureLoaded() async {
     if (!_loaded) {
       try {
-        final raw = await rootBundle.loadString('assets/models/tune_dna_weights.json');
+        final raw = await SecureAssetVault.instance.loadString('assets/models/tune_dna_weights.json') ??
+            await rootBundle.loadString('assets/models/tune_dna_weights.json');
         final data = jsonDecode(raw) as Map<String, dynamic>;
         _archetypes = List<String>.from(data['archetypes'] as List);
         final protos = data['prototypes'] as Map<String, dynamic>;
@@ -85,7 +87,8 @@ class TuneDnaModelService {
 
     if (!_audioModelLoaded) {
       try {
-        final raw = await rootBundle.loadString('assets/models/tune_dna_audio_model.json');
+        final raw = await SecureAssetVault.instance.loadString('assets/models/tune_dna_audio_model.json') ??
+            await rootBundle.loadString('assets/models/tune_dna_audio_model.json');
         loadAudioModelFromJsonString(raw);
       } catch (_) {
         // Optional when running in unit tests without rootBundle; tests can call loadAudioModelFromJsonString directly.

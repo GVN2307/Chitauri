@@ -632,7 +632,8 @@ def compute_storage_stats() -> dict:
 # 6. HTTP REST & Range Server
 class ChitauriDesktopServer(SimpleHTTPRequestHandler):
     def end_headers(self):
-        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Origin", f"http://127.0.0.1:{ACTIVE_SERVER_PORT}")
+        self.send_header("Vary", "Origin")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
         self.send_header("Access-Control-Allow-Headers", "Range, Content-Type")
         super().end_headers()

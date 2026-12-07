@@ -5,7 +5,7 @@ if (-not (Get-Command flutter -ErrorAction SilentlyContinue)) {
 }
 Write-Host "Building Chitauri Android Split-per-ABI Release APKs (arm64-v8a, armeabi-v7a, x86_64)..."
 Push-Location "$PSScriptRoot\chitauri_flutter"
-flutter build apk --release --split-per-abi
+flutter build apk --release --split-per-abi --obfuscate --split-debug-info=build/debug-info
 if ($LASTEXITCODE -eq 0) {
     Pop-Location
     New-Item -ItemType Directory -Force -Path "$PSScriptRoot\dist" | Out-Null
