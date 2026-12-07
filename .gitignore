@@ -52,6 +52,7 @@ venv/
 env/
 __pycache__/
 *.pyc
+ml/audio_cache/
 
 # Rust / Dart / Java / IDE
 target/

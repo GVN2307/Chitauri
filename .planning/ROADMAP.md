@@ -2,11 +2,11 @@
 
 ## Phases
 
-- [ ] **Phase 1: Core Invariants, Storage Isolation & Privacy** - Enforce zero-backend execution, `.nomedia` vault isolation, path sanitization, and zero-telemetry on-device storage.
-- [ ] **Phase 2: Deterministic Audio Engine & Rust Core** - Deliver dual-queue playback, pinned Fisher-Yates shuffle, 3-state repeat, and verified Rust reference core.
-- [ ] **Phase 3: Authentic Catalog & Rhythm-DNA Engine** - Enforce zero-placeholder raw metadata, multi-regional sharded catalogs, and CRNN Rhythm-DNA scoring.
-- [ ] **Phase 4: Android Mobile Client** - Deliver sub-7s native AAC/M4A downloads, unified queue/banner persistence, Foreground Services, and 16 KB page-aligned APK.
-- [ ] **Phase 5: Windows Desktop Client** - Deliver localhost REST API with HTTP 206 streaming, 320 kbps MP3 + ID3v2 tagging, WebView2 visualizer UI, and standalone `chitauri.exe`.
+- [x] **Phase 1: Core Invariants, Storage Isolation & Privacy** - Enforce zero-backend execution, `.nomedia` vault isolation, path sanitization, and zero-telemetry on-device storage.
+- [x] **Phase 2: Deterministic Audio Engine & Rust Core** - Deliver dual-queue playback, pinned Fisher-Yates shuffle, 3-state repeat, and verified Rust reference core.
+- [x] **Phase 3: Authentic Catalog & Rhythm-DNA Engine** - Enforce zero-placeholder raw metadata, multi-regional sharded catalogs, and CRNN Rhythm-DNA scoring.
+- [x] **Phase 4: Android Mobile Client** - Deliver sub-7s native AAC/M4A downloads, unified queue/banner persistence, Foreground Services, and 16 KB page-aligned APK.
+- [x] **Phase 5: Windows Desktop Client** - Deliver localhost REST API with HTTP 206 streaming, 320 kbps MP3 + ID3v2 tagging, WebView2 visualizer UI, and standalone `chitauri.exe`.
 
 ## Phase Details
 

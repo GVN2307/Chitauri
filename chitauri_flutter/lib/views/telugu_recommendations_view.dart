@@ -8,6 +8,7 @@ import '../services/audio_player_service.dart';
 import '../services/storage_service.dart';
 import '../services/taste_profiler.dart';
 import '../services/telugu_catalog_service.dart';
+import '../services/song_genuinity_verifier.dart';
 import '../services/youtube_service.dart';
 import '../theme/pulse_theme.dart';
 import '../widgets/cached_banner_image.dart';
@@ -185,6 +186,9 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
           .where((s) => s.language.toLowerCase() == _selectedLanguage.toLowerCase())
           .toList();
     }
+
+    // Verify genuinity & auto-correct song titles before Home feed ranking
+    rawPool = SongGenuinityVerifier.instance.filterAndCorrectForHome(rawPool);
 
     // 2. Filter Pool based on Category Filter Chips
     List<TeluguSong> filteredPool = [];

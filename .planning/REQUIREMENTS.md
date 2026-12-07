@@ -32,19 +32,19 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CORE-01 | Phase 1 | Pending |
-| CORE-02 | Phase 1 | Pending |
-| CORE-03 | Phase 1 | Pending |
-| CORE-04 | Phase 1 | Pending |
-| AUD-01 | Phase 2 | Pending |
-| AUD-02 | Phase 2 | Pending |
-| AUD-03 | Phase 2 | Pending |
-| CAT-01 | Phase 3 | Pending |
-| CAT-02 | Phase 3 | Pending |
-| CAT-03 | Phase 3 | Pending |
-| AND-01 | Phase 4 | Pending |
-| AND-02 | Phase 4 | Pending |
-| AND-03 | Phase 4 | Pending |
-| WIN-01 | Phase 5 | Pending |
-| WIN-02 | Phase 5 | Pending |
-| WIN-03 | Phase 5 | Pending |
+| CORE-01 | Phase 1 | Complete |
+| CORE-02 | Phase 1 | Complete |
+| CORE-03 | Phase 1 | Complete |
+| CORE-04 | Phase 1 | Complete |
+| AUD-01 | Phase 2 | Complete |
+| AUD-02 | Phase 2 | Complete |
+| AUD-03 | Phase 2 | Complete |
+| CAT-01 | Phase 3 | Complete |
+| CAT-02 | Phase 3 | Complete |
+| CAT-03 | Phase 3 | Complete |
+| AND-01 | Phase 4 | Complete |
+| AND-02 | Phase 4 | Complete |
+| AND-03 | Phase 4 | Complete |
+| WIN-01 | Phase 5 | Complete |
+| WIN-02 | Phase 5 | Complete |
+| WIN-03 | Phase 5 | Complete |

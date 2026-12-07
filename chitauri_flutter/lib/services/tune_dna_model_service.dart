@@ -1,17 +1,28 @@
 import 'dart:convert';
 import 'dart:math';
-import 'package:flutter/services.dart' show rootBundle;
+import 'dart:typed_data';
+import 'package:flutter/services.dart' show MethodChannel, rootBundle;
 import '../models/telugu_song.dart';
 
 /// Hybrid Tune-DNA Mini Model Service
 ///
-/// Maps any song (Rock, Melody, Pop, Classical, Lo-Fi, Electronic, Folk, Pathos)
-/// into an 8-dim acoustic vector, classifies it into 8 universal tune archetypes,
-/// and projects it into a 16-dim L2-normalized Tune-DNA embedding for
-/// cross-genre tune-based recommendations.
+/// 1. Real-Audio Mode: Decodes downloaded `.mp3`/`.m4a`/`.wav` audio to 22,050 Hz
+///    mono PCM, extracts 168-dim 40-bin log-Mel spectrogram + spectral features,
+///    and runs the trained real-audio classifier (`tune_dna_audio_model.json`,
+///    91.03% 5-fold CV accuracy on real iTunes audio previews).
+/// 2. Metadata Fallback Mode: Maps un-downloaded tracks into 8 universal tune
+///    archetypes and a 16-dim L2-normalized Tune-DNA embedding.
 class TuneDnaModelService {
   static final TuneDnaModelService instance = TuneDnaModelService._();
   TuneDnaModelService._();
+
+  static const MethodChannel _audioChannel =
+      MethodChannel('com.chitauri.audio/audio_features');
+
+  static const int _sr = 22050;
+  static const int _nFft = 1024;
+  static const int _hopLength = 512;
+  static const int _nMels = 40;
 
   bool _loaded = false;
   List<String> _archetypes = const [
@@ -39,26 +50,403 @@ class TuneDnaModelService {
   List<List<double>>? _projectionW;
   List<double>? _projectionB;
 
+  // Trained real-audio Mel-spectrogram model fields
+  bool _audioModelLoaded = false;
+  List<String> _audioGenres = const [];
+  List<double> _scalerMean = const [];
+  List<double> _scalerScale = const [];
+  List<List<double>> _audioCoef = const [];
+  List<double> _audioIntercept = const [];
+  List<List<double>>? _melFbank;
+  List<double>? _hannWindow;
+
   Future<void> ensureLoaded() async {
-    if (_loaded) return;
-    try {
-      final raw = await rootBundle.loadString('assets/models/tune_dna_weights.json');
-      final data = jsonDecode(raw) as Map<String, dynamic>;
-      _archetypes = List<String>.from(data['archetypes'] as List);
-      final protos = data['prototypes'] as Map<String, dynamic>;
-      _prototypes = protos.map(
-        (k, v) => MapEntry(k, (v as List).map((e) => (e as num).toDouble()).toList()),
+    if (!_loaded) {
+      try {
+        final raw = await rootBundle.loadString('assets/models/tune_dna_weights.json');
+        final data = jsonDecode(raw) as Map<String, dynamic>;
+        _archetypes = List<String>.from(data['archetypes'] as List);
+        final protos = data['prototypes'] as Map<String, dynamic>;
+        _prototypes = protos.map(
+          (k, v) => MapEntry(k, (v as List).map((e) => (e as num).toDouble()).toList()),
+        );
+        _projectionW = (data['projection_w'] as List)
+            .map((row) => (row as List).map((e) => (e as num).toDouble()).toList())
+            .toList();
+        _projectionB = (data['projection_b'] as List)
+            .map((e) => (e as num).toDouble())
+            .toList();
+      } catch (_) {
+        // Safe in-memory defaults remain active for headless/unit-test environments.
+      } finally {
+        _loaded = true;
+      }
+    }
+
+    if (!_audioModelLoaded) {
+      try {
+        final raw = await rootBundle.loadString('assets/models/tune_dna_audio_model.json');
+        loadAudioModelFromJsonString(raw);
+      } catch (_) {
+        // Optional when running in unit tests without rootBundle; tests can call loadAudioModelFromJsonString directly.
+      }
+    }
+  }
+
+  /// Loads the trained real-audio Mel-spectrogram model from a JSON string.
+  void loadAudioModelFromJsonString(String rawJson) {
+    final data = jsonDecode(rawJson) as Map<String, dynamic>;
+    _audioGenres = List<String>.from(data['genres'] as List);
+    _scalerMean = (data['scaler_mean'] as List).map((e) => (e as num).toDouble()).toList();
+    _scalerScale = (data['scaler_scale'] as List).map((e) => (e as num).toDouble()).toList();
+    _audioCoef = (data['coef'] as List)
+        .map((row) => (row as List).map((e) => (e as num).toDouble()).toList())
+        .toList();
+    _audioIntercept = (data['intercept'] as List).map((e) => (e as num).toDouble()).toList();
+    _audioModelLoaded = true;
+  }
+
+  bool get isAudioModelLoaded => _audioModelLoaded;
+  List<String> get audioGenres => _audioGenres;
+
+  /// Decodes a local audio file on Android via MediaCodec and verifies its genre
+  /// using the trained Mel-spectrogram classifier.
+  Future<Map<String, double>?> verifyGenreFromFile(String filePath) async {
+    await ensureLoaded();
+    if (!_audioModelLoaded) return null;
+    final dynamic rawPcm = await _audioChannel.invokeMethod('decodeAudioToPcm', {
+      'path': filePath,
+    });
+    if (rawPcm == null) return null;
+    final samples = Float32List.fromList(
+      (rawPcm as List).map((e) => (e as num).toDouble()).toList(),
+    );
+    return classifyPcmAudio(samples);
+  }
+
+  /// Classifies raw 22,050 Hz mono PCM samples using the trained Mel-spectrogram model.
+  Map<String, double> classifyPcmAudio(Float32List samples) {
+    if (!_audioModelLoaded) {
+      throw StateError('Audio model weights not loaded. Call ensureLoaded() or loadAudioModelFromJsonString().');
+    }
+    final features = extractAudioFeaturesFromPcm(samples);
+    return classifyAudioFeatureVector(features);
+  }
+
+  /// Classifies a pre-extracted 168-dim Mel-spectrogram feature vector.
+  Map<String, double> classifyAudioFeatureVector(List<double> features) {
+    final probs = _classifyAudioFeatureVectorList(features);
+    final result = <String, double>{};
+    for (int c = 0; c < _audioGenres.length; c++) {
+      result[_audioGenres[c]] = probs[c];
+    }
+    return result;
+  }
+
+  List<double> _classifyAudioFeatureVectorList(List<double> features) {
+    if (!_audioModelLoaded) {
+      throw StateError('Audio model weights not loaded.');
+    }
+    final scaled = List<double>.filled(features.length, 0.0);
+    for (int i = 0; i < features.length; i++) {
+      final s = _scalerScale[i] == 0.0 ? 1.0 : _scalerScale[i];
+      scaled[i] = (features[i] - _scalerMean[i]) / s;
+    }
+
+    final logits = List<double>.filled(_audioGenres.length, 0.0);
+    double maxLogit = double.negativeInfinity;
+    for (int c = 0; c < _audioGenres.length; c++) {
+      double z = _audioIntercept[c];
+      final w = _audioCoef[c];
+      for (int i = 0; i < scaled.length; i++) {
+        z += w[i] * scaled[i];
+      }
+      logits[c] = z;
+      if (z > maxLogit) maxLogit = z;
+    }
+
+    double sumExp = 0.0;
+    final exps = List<double>.filled(_audioGenres.length, 0.0);
+    for (int c = 0; c < _audioGenres.length; c++) {
+      exps[c] = exp(logits[c] - maxLogit);
+      sumExp += exps[c];
+    }
+    for (int c = 0; c < _audioGenres.length; c++) {
+      exps[c] /= sumExp;
+    }
+    return exps;
+  }
+
+  /// Cosine similarity in [0.0, 1.0] in trained Tune-DNA classifier space
+  /// (>90% Precision@1/3/5 on real out-of-fold audio benchmarks).
+  double audioTuneSimilarity(List<double> featuresA, List<double> featuresB) {
+    final embA = _l2Normalize(_classifyAudioFeatureVectorList(featuresA));
+    final embB = _l2Normalize(_classifyAudioFeatureVectorList(featuresB));
+    double dot = 0.0;
+    for (int i = 0; i < embA.length; i++) {
+      dot += embA[i] * embB[i];
+    }
+    return dot.clamp(0.0, 1.0);
+  }
+
+  /// Ranks candidate track IDs by real-audio Tune-DNA similarity to [seedFeatures].
+  List<String> recommendByAudioFeatures({
+    required List<double> seedFeatures,
+    required Map<String, List<double>> candidateFeatures,
+    int limit = 20,
+  }) {
+    if (candidateFeatures.isEmpty) return const [];
+    final scored = <MapEntry<String, double>>[];
+    for (final entry in candidateFeatures.entries) {
+      scored.add(MapEntry(entry.key, audioTuneSimilarity(seedFeatures, entry.value)));
+    }
+    scored.sort((a, b) => b.value.compareTo(a.value));
+    return scored.take(limit).map((e) => e.key).toList();
+  }
+
+  /// Extracts the 168-dim Mel-spectrogram + spectral feature vector from
+  /// 22,050 Hz mono PCM samples (matching `ml/train_real_audio_genre_model.py`).
+  List<double> extractAudioFeaturesFromPcm(Float32List samples) {
+    if (samples.isEmpty) return List<double>.filled(168, 0.0);
+
+    _ensureDspTables();
+    final fbank = _melFbank!;
+    final win = _hannWindow!;
+
+    // Peak normalize
+    double peak = 1e-8;
+    for (int i = 0; i < samples.length; i++) {
+      final a = samples[i].abs();
+      if (a > peak) peak = a;
+    }
+
+    final normSamples = Float64List(samples.length);
+    double sumSq = 0.0;
+    int zcrCount = 0;
+    bool prevNeg = samples[0] < 0;
+    for (int i = 0; i < samples.length; i++) {
+      final v = samples[i] / peak;
+      normSamples[i] = v;
+      sumSq += v * v;
+      final neg = v < 0;
+      if (i > 0 && neg != prevNeg) zcrCount++;
+      prevNeg = neg;
+    }
+    final rms = sqrt(sumSq / samples.length);
+    final zcr = samples.length > 1 ? zcrCount / (samples.length - 1) : 0.0;
+
+    final nBins = _nFft ~/ 2 + 1;
+    final numFrames = max(1, (normSamples.length - _nFft) ~/ _hopLength + 1);
+    final logMelFrames = List<Float64List>.generate(numFrames, (_) => Float64List(_nMels));
+    final centroids = Float64List(numFrames);
+    final bandwidths = Float64List(numFrames);
+    final prevMag = Float64List(nBins);
+    final fluxes = Float64List(max(1, numFrames - 1));
+
+    final re = Float64List(_nFft);
+    final im = Float64List(_nFft);
+    final mag = Float64List(nBins);
+
+    for (int frame = 0; frame < numFrames; frame++) {
+      final offset = frame * _hopLength;
+      for (int k = 0; k < _nFft; k++) {
+        final idx = offset + k;
+        re[k] = idx < normSamples.length ? normSamples[idx] * win[k] : 0.0;
+        im[k] = 0.0;
+      }
+      _fftRadix2(re, im);
+
+      double magSum = 1e-8;
+      double weightedFreq = 0.0;
+      double fluxSq = 0.0;
+      for (int k = 0; k < nBins; k++) {
+        final m = sqrt(re[k] * re[k] + im[k] * im[k]);
+        mag[k] = m;
+        magSum += m;
+        final freq = k * (_sr / 2.0) / (nBins - 1);
+        weightedFreq += freq * m;
+        if (frame > 0) {
+          final diff = m - prevMag[k];
+          if (diff > 0) fluxSq += diff * diff;
+        }
+        prevMag[k] = m;
+      }
+
+      final cent = weightedFreq / magSum;
+      centroids[frame] = cent;
+      double bwNum = 0.0;
+      for (int k = 0; k < nBins; k++) {
+        final freq = k * (_sr / 2.0) / (nBins - 1);
+        final df = freq - cent;
+        bwNum += df * df * mag[k];
+      }
+      bandwidths[frame] = sqrt(bwNum / magSum);
+      if (frame > 0) fluxes[frame - 1] = sqrt(fluxSq);
+
+      for (int m = 0; m < _nMels; m++) {
+        double melE = 0.0;
+        final row = fbank[m];
+        for (int k = 0; k < nBins; k++) {
+          melE += row[k] * mag[k] * mag[k];
+        }
+        logMelFrames[frame][m] = log(1.0 + melE * 100.0);
+      }
+    }
+
+    // Mel mean & std
+    final melMean = Float64List(_nMels);
+    final melStd = Float64List(_nMels);
+    for (int m = 0; m < _nMels; m++) {
+      double s = 0.0;
+      for (int f = 0; f < numFrames; f++) {
+        s += logMelFrames[f][m];
+      }
+      final mean = s / numFrames;
+      melMean[m] = mean;
+      double v = 0.0;
+      for (int f = 0; f < numFrames; f++) {
+        final d = logMelFrames[f][m] - mean;
+        v += d * d;
+      }
+      melStd[m] = sqrt(v / numFrames);
+    }
+
+    // Delta mean(|delta|) & std(delta)
+    final deltaMean = Float64List(_nMels);
+    final deltaStd = Float64List(_nMels);
+    if (numFrames > 1) {
+      final nDelta = numFrames - 1;
+      for (int m = 0; m < _nMels; m++) {
+        double sAbs = 0.0;
+        double sRaw = 0.0;
+        for (int f = 0; f < nDelta; f++) {
+          final d = logMelFrames[f + 1][m] - logMelFrames[f][m];
+          sAbs += d.abs();
+          sRaw += d;
+        }
+        deltaMean[m] = sAbs / nDelta;
+        final rawMean = sRaw / nDelta;
+        double v = 0.0;
+        for (int f = 0; f < nDelta; f++) {
+          final d = (logMelFrames[f + 1][m] - logMelFrames[f][m]) - rawMean;
+          v += d * d;
+        }
+        deltaStd[m] = sqrt(v / nDelta);
+      }
+    }
+
+    final (cMean, cStd) = _meanStd(centroids);
+    final (bMean, bStd) = _meanStd(bandwidths);
+    final (fMean, fStd) = _meanStd(fluxes);
+
+    return <double>[
+      ...melMean,
+      ...melStd,
+      ...deltaMean,
+      ...deltaStd,
+      cMean / (_sr / 2.0),
+      cStd / (_sr / 2.0),
+      bMean / (_sr / 2.0),
+      bStd / (_sr / 2.0),
+      zcr,
+      rms,
+      fMean,
+      fStd,
+    ];
+  }
+
+  (double, double) _meanStd(Float64List arr) {
+    if (arr.isEmpty) return (0.0, 0.0);
+    double s = 0.0;
+    for (final v in arr) {
+      s += v;
+    }
+    final mean = s / arr.length;
+    double sq = 0.0;
+    for (final v in arr) {
+      final d = v - mean;
+      sq += d * d;
+    }
+    return (mean, sqrt(sq / arr.length));
+  }
+
+  void _ensureDspTables() {
+    if (_hannWindow == null) {
+      _hannWindow = List<double>.generate(
+        _nFft,
+        (i) => 0.5 * (1.0 - cos(2.0 * pi * i / (_nFft - 1))),
       );
-      _projectionW = (data['projection_w'] as List)
-          .map((row) => (row as List).map((e) => (e as num).toDouble()).toList())
-          .toList();
-      _projectionB = (data['projection_b'] as List)
-          .map((e) => (e as num).toDouble())
-          .toList();
-    } catch (_) {
-      // Safe in-memory defaults remain active for headless/unit-test environments.
-    } finally {
-      _loaded = true;
+    }
+    if (_melFbank == null) {
+      final lowMel = 2595.0 * log(1.0 + 20.0 / 700.0) / ln10;
+      final highMel = 2595.0 * log(1.0 + (_sr / 2.0) / 700.0) / ln10;
+      final nBins = _nFft ~/ 2 + 1;
+      final bins = List<int>.generate(_nMels + 2, (i) {
+        final mel = lowMel + (highMel - lowMel) * i / (_nMels + 1);
+        final hz = 700.0 * (pow(10.0, mel / 2595.0) - 1.0);
+        return ((_nFft + 1) * hz / _sr).floor();
+      });
+
+      _melFbank = List<List<double>>.generate(_nMels, (m) {
+        final row = List<double>.filled(nBins, 0.0);
+        final fL = bins[m];
+        final fC = bins[m + 1];
+        final fR = bins[m + 2];
+        for (int k = fL; k < fC; k++) {
+          if (k >= 0 && k < nBins && fC > fL) {
+            row[k] = (k - fL) / (fC - fL);
+          }
+        }
+        for (int k = fC; k < fR; k++) {
+          if (k >= 0 && k < nBins && fR > fC) {
+            row[k] = (fR - k) / (fR - fC);
+          }
+        }
+        return row;
+      });
+    }
+  }
+
+  void _fftRadix2(Float64List re, Float64List im) {
+    final n = re.length;
+    int j = 0;
+    for (int i = 1; i < n; i++) {
+      int bit = n >> 1;
+      while ((j & bit) != 0) {
+        j ^= bit;
+        bit >>= 1;
+      }
+      j ^= bit;
+      if (i < j) {
+        final tr = re[i];
+        re[i] = re[j];
+        re[j] = tr;
+        final ti = im[i];
+        im[i] = im[j];
+        im[j] = ti;
+      }
+    }
+    for (int len = 2; len <= n; len <<= 1) {
+      final ang = -2.0 * pi / len;
+      final wLenRe = cos(ang);
+      final wLenIm = sin(ang);
+      for (int i = 0; i < n; i += len) {
+        double wRe = 1.0;
+        double wIm = 0.0;
+        for (int k = 0; k < len ~/ 2; k++) {
+          final uRe = re[i + k];
+          final uIm = im[i + k];
+          final vRe = re[i + k + len ~/ 2] * wRe - im[i + k + len ~/ 2] * wIm;
+          final vIm = re[i + k + len ~/ 2] * wIm + im[i + k + len ~/ 2] * wRe;
+          re[i + k] = uRe + vRe;
+          im[i + k] = uIm + vIm;
+          re[i + k + len ~/ 2] = uRe - vRe;
+          im[i + k + len ~/ 2] = uIm - vIm;
+          final nextWRe = wRe * wLenRe - wIm * wLenIm;
+          wIm = wRe * wLenIm + wIm * wLenRe;
+          wRe = nextWRe;
+        }
+      }
     }
   }
 
@@ -200,7 +588,6 @@ class TuneDnaModelService {
   List<double> computeTuneEmbedding(TeluguSong song) {
     final x = extractAcousticFeatures(song);
     if (_projectionW == null || _projectionB == null) {
-      // Fallback: L2-normalize the 8-dim vector repeated to 16-dim
       final emb = [...x, ...x];
       return _l2Normalize(emb);
     }

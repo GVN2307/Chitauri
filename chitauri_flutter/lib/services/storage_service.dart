@@ -16,6 +16,33 @@ class StorageService {
 
   List<Track> getCachedTracks() => _cachedTracks ?? [];
 
+  /// CORE-03: Sanitizes filenames (strips `< > : " / \ | ? * \0`, removes `..`,
+  /// and caps at 120 characters) to prevent path traversal and OS illegal chars.
+  static String sanitizeFilename(String raw) {
+    var clean = raw.replaceAll('\x00', '');
+    clean = clean.replaceAll('..', '_');
+    clean = clean.replaceAll(RegExp(r'[<>:"/\\|?*]'), '_');
+    clean = clean.trim();
+    if (clean.isEmpty) clean = 'chitauri_track';
+    if (clean.length > 120) {
+      clean = clean.substring(0, 120).trim();
+    }
+    return clean;
+  }
+
+  /// CORE-03: Resolves a file path guaranteed to stay strictly inside [ChitauriMusic].
+  Future<File> resolveSafeMusicFile(String rawFilename) async {
+    final dir = await getMusicDir();
+    final safeName = sanitizeFilename(rawFilename);
+    final candidate = File('${dir.path}${Platform.pathSeparator}$safeName');
+    final canonicalDir = dir.absolute.path;
+    final canonicalFile = candidate.absolute.path;
+    if (!canonicalFile.startsWith(canonicalDir)) {
+      throw const FileSystemException('Path traversal blocked outside ChitauriMusic');
+    }
+    return candidate;
+  }
+
   Future<Directory> getMusicDir() async {
     if (_musicDir != null && await _musicDir!.exists()) {
       return _musicDir!;

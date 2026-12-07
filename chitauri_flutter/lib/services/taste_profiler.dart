@@ -328,6 +328,29 @@ class TasteProfiler {
     _sessionImpressions.clear();
   }
 
+  /// CORE-04: One-tap privacy purge wiping all on-device taste weights,
+  /// counters, ring buffers, and `user_taste_profile.json`.
+  Future<void> purgeProfile() async {
+    _rawComposerCounts.clear();
+    _rawSingerCounts.clear();
+    _rawDecadeCounts.clear();
+    _rawVibeCounts.clear();
+    _composerWeights.clear();
+    _singerWeights.clear();
+    _decadeWeights.clear();
+    _vibeWeights.clear();
+    _downloadedSongIds.clear();
+    _downloadedTitleKeys.clear();
+    _downloadedFingerprints.clear();
+    _sessionImpressions.clear();
+    try {
+      final file = await _getProfileFile();
+      if (await file.exists()) {
+        await file.delete();
+      }
+    } catch (_) {}
+  }
+
   /// Get Composer weight in range [0.0, 1.0]
   double getComposerWeight(String composer) {
     if (composer.isEmpty) return 0.0;

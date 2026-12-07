@@ -10,6 +10,9 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.media.MediaCodec
+import android.media.MediaExtractor
+import android.media.MediaFormat
 import android.media.audiofx.BassBoost
 import android.media.audiofx.Equalizer
 import android.media.audiofx.Virtualizer
@@ -45,6 +48,7 @@ class MainActivity: FlutterActivity() {
     private val CHANNEL_FX = "com.chitauri.audio/hardware_fx"
     private val CHANNEL_YTDLP = "com.chitauri.audio/ytdlp"
     private val CHANNEL_MEDIA = "com.chitauri.audio/media_session"
+    private val CHANNEL_AUDIO_FEATURES = "com.chitauri.audio/audio_features"
 
     private val NOTIFICATION_CHANNEL_ID = "chitauri_playback_channel"
     private val NOTIFICATION_ID = 1001
@@ -70,6 +74,7 @@ class MainActivity: FlutterActivity() {
         initAudioEffects()
         initYoutubeDLAudioEngine()
         initMediaSession(flutterEngine)
+        initAudioFeaturesChannel(flutterEngine)
 
         // 1. Hardware FX Channel
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, CHANNEL_FX).setMethodCallHandler { call, result ->
@@ -809,6 +814,122 @@ class MainActivity: FlutterActivity() {
         } catch (e: Exception) {
             Log.w("ChitauriAudio", "Virtualizer init notice: ${e.message}")
         }
+    }
+
+    private fun initAudioFeaturesChannel(flutterEngine: FlutterEngine) {
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, CHANNEL_AUDIO_FEATURES)
+            .setMethodCallHandler { call, result ->
+                if (call.method == "decodeAudioToPcm") {
+                    val path = call.argument<String>("path")
+                    if (path.isNullOrEmpty()) {
+                        result.error("INVALID_PATH", "Audio file path is required", null)
+                        return@setMethodCallHandler
+                    }
+                    CoroutineScope(Dispatchers.IO).launch {
+                        try {
+                            val pcm = decodeAudioFileToMono22k(path)
+                            withContext(Dispatchers.Main) {
+                                result.success(pcm)
+                            }
+                        } catch (e: Exception) {
+                            withContext(Dispatchers.Main) {
+                                result.error("DECODE_ERROR", e.message, null)
+                            }
+                        }
+                    }
+                } else {
+                    result.notImplemented()
+                }
+            }
+    }
+
+    private fun decodeAudioFileToMono22k(path: String): FloatArray {
+        val extractor = MediaExtractor()
+        extractor.setDataSource(path)
+        var trackIndex = -1
+        var format: MediaFormat? = null
+        for (i in 0 until extractor.trackCount) {
+            val f = extractor.getTrackFormat(i)
+            val mime = f.getString(MediaFormat.KEY_MIME) ?: ""
+            if (mime.startsWith("audio/")) {
+                trackIndex = i
+                format = f
+                break
+            }
+        }
+        if (trackIndex < 0 || format == null) {
+            extractor.release()
+            throw IllegalStateException("No audio track found in $path")
+        }
+
+        extractor.selectTrack(trackIndex)
+        val mime = format.getString(MediaFormat.KEY_MIME)!!
+        val srcSampleRate = if (format.containsKey(MediaFormat.KEY_SAMPLE_RATE)) format.getInteger(MediaFormat.KEY_SAMPLE_RATE) else 44100
+        val srcChannels = if (format.containsKey(MediaFormat.KEY_CHANNEL_COUNT)) format.getInteger(MediaFormat.KEY_CHANNEL_COUNT) else 2
+
+        val codec = MediaCodec.createDecoderByType(mime)
+        codec.configure(format, null, null, 0)
+        codec.start()
+
+        val targetSr = 22050
+        val maxSamples = targetSr * 25
+        val outSamples = ArrayList<Float>(targetSr * 10)
+        val step = srcSampleRate.toDouble() / targetSr.toDouble()
+        var resamplePos = 0.0
+        var srcFrameIdx = 0L
+
+        val bufferInfo = MediaCodec.BufferInfo()
+        var inputDone = false
+        var outputDone = false
+
+        while (!outputDone && outSamples.size < maxSamples) {
+            if (!inputDone) {
+                val inIdx = codec.dequeueInputBuffer(5000)
+                if (inIdx >= 0) {
+                    val buf = codec.getInputBuffer(inIdx)!!
+                    val sampleSize = extractor.readSampleData(buf, 0)
+                    if (sampleSize < 0) {
+                        codec.queueInputBuffer(inIdx, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM)
+                        inputDone = true
+                    } else {
+                        codec.queueInputBuffer(inIdx, 0, sampleSize, extractor.sampleTime, 0)
+                        extractor.advance()
+                    }
+                }
+            }
+
+            val outIdx = codec.dequeueOutputBuffer(bufferInfo, 5000)
+            if (outIdx >= 0) {
+                val outBuf = codec.getOutputBuffer(outIdx)!!
+                if (bufferInfo.size > 0) {
+                    outBuf.position(bufferInfo.offset)
+                    outBuf.limit(bufferInfo.offset + bufferInfo.size)
+                    val shortBuf = outBuf.order(java.nio.ByteOrder.LITTLE_ENDIAN).asShortBuffer()
+                    val numFrames = shortBuf.remaining() / srcChannels
+                    for (f in 0 until numFrames) {
+                        var sum = 0f
+                        for (c in 0 until srcChannels) {
+                            sum += shortBuf.get(f * srcChannels + c) / 32768.0f
+                        }
+                        val mono = sum / srcChannels
+                        while (resamplePos <= srcFrameIdx && outSamples.size < maxSamples) {
+                            outSamples.add(mono)
+                            resamplePos += step
+                        }
+                        srcFrameIdx++
+                    }
+                }
+                codec.releaseOutputBuffer(outIdx, false)
+                if ((bufferInfo.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM) != 0) {
+                    outputDone = true
+                }
+            }
+        }
+
+        codec.stop()
+        codec.release()
+        extractor.release()
+        return outSamples.toFloatArray()
     }
 
     override fun onDestroy() {

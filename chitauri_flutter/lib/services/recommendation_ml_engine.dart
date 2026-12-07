@@ -280,6 +280,19 @@ class RecommendationMlEngine {
     );
   }
 
+  /// Recommends track IDs by real-audio Mel-spectrogram Tune-DNA similarity.
+  List<String> recommendByAudioFeatures({
+    required List<double> seedFeatures,
+    required Map<String, List<double>> candidateFeatures,
+    int k = 18,
+  }) {
+    return TuneDnaModelService.instance.recommendByAudioFeatures(
+      seedFeatures: seedFeatures,
+      candidateFeatures: candidateFeatures,
+      limit: k,
+    );
+  }
+
   /// Connects and retrieves the K nearest songs to a seed track in acoustic space.
   List<TeluguSong> findKNearestNeighbors(
     TeluguSong seedSong,
