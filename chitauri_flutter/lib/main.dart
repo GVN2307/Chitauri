@@ -7,6 +7,7 @@ import 'models/track.dart';
 import 'services/storage_service.dart';
 import 'services/taste_profiler.dart';
 import 'services/telugu_catalog_service.dart';
+import 'services/update_checker_service.dart';
 import 'services/youtube_service.dart';
 import 'theme/pulse_theme.dart';
 import 'views/library_view.dart';
@@ -14,6 +15,7 @@ import 'views/profile_view.dart';
 import 'views/queue_view.dart';
 import 'views/telugu_recommendations_view.dart';
 import 'views/youtube_webview.dart';
+import 'widgets/glassmorphic_update_dialog.dart';
 import 'widgets/language_onboarding_dialog.dart';
 import 'widgets/mini_player.dart';
 import 'widgets/vinyl_player_sheet.dart';
@@ -90,6 +92,14 @@ class _MainScreenState extends State<MainScreen> {
           await YouTubeService.instance.upgradeLegacyTrackNames();
           await prefs.setBool('legacy_track_names_upgraded_v4', true);
           if (mounted) _loadTracks();
+        }
+      } catch (_) {}
+
+      // Daily non-compulsory update suggestion check
+      try {
+        final updateInfo = await UpdateCheckerService.instance.checkForUpdate();
+        if (updateInfo != null && mounted) {
+          await showGlassmorphicUpdateDialog(context, updateInfo);
         }
       } catch (_) {}
     });
