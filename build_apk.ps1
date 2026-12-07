@@ -3,6 +3,8 @@ if (-not (Get-Command flutter -ErrorAction SilentlyContinue)) {
         $env:PATH = "C:\Projects\flutter\bin;$env:PATH"
     }
 }
+Write-Host "Packing obfuscated asset vault (vault.bin)..."
+python "$PSScriptRoot\scripts\pack_assets_vault.py"
 Write-Host "Building Chitauri Android Split-per-ABI Release APKs (arm64-v8a, armeabi-v7a, x86_64)..."
 Push-Location "$PSScriptRoot\chitauri_flutter"
 flutter build apk --release --split-per-abi --obfuscate --split-debug-info=build/debug-info

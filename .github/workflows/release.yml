@@ -55,13 +55,16 @@ jobs:
             echo "No ANDROID_KEYSTORE_BASE64 secret configured; using default debug signing."
           fi
 
+      - name: Pack obfuscated asset vault
+        run: python3 scripts/pack_assets_vault.py
+
       - name: Run Flutter tests
         working-directory: chitauri_flutter
         run: flutter test
 
       - name: Build split-per-ABI release APKs
         working-directory: chitauri_flutter
-        run: flutter build apk --release --split-per-abi
+        run: flutter build apk --release --split-per-abi --obfuscate --split-debug-info=build/debug-info
 
       - name: Stage APK release assets
         run: |

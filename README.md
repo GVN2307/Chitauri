@@ -31,24 +31,19 @@ The suite provides three operational components:
 
 ### Windows Desktop Suite (`chitauri.exe`)
 
-| Explore and Search Grid | Offline Vault and Data Table |
-| :---: | :---: |
-| ![Desktop Search](screenshot_desktop_search.png) | ![Desktop Library](screenshot_desktop_library.png) |
-| *Widescreen search feed with responsive cards, quick genre pills, and instant streaming/downloading triggers.* | *Offline library table displaying track titles, artists, durations, file sizes, format badges, and delete actions.* |
-
 <p align="center">
-  <b>Vinyl Turntable Studio and Live Spectrum Visualizer</b><br>
-  <img alt="Desktop Turntable" src="screenshot_desktop_player.png" width="900">
+  <b>Widescreen Desktop Studio, Rhythm-DNA & Real-Time Spectrum Visualizer (v2.1.0)</b><br>
+  <img alt="Desktop Showcase v2.1.0" src="docs/images/desktop_showcase.jpg" width="900">
   <br>
-  <i>High-fidelity turntable with rotating vinyl record at 33 RPM, animated mechanical tonearm, real-time 36-band Web Audio API frequency visualizer, and persistent bottom player controls.</i>
+  <i>Obsidian glassmorphic desktop studio with spinning vinyl turntable, real-time frequency visualizer, Rhythm-DNA genre tags, and local library search.</i>
 </p>
 
 ### Android Mobile Client (`com.chitauri.audio`)
 
-| 1. Explore Feed | 2. Offline Library | 3. Turntable Player | 4. Storage Vault |
-| :---: | :---: | :---: | :---: |
-| ![Mobile Search](screenshot_1_search.png) | ![Mobile Library](screenshot_2_library.png) | ![Mobile Player](screenshot_3_player.png) | ![Mobile Profile](screenshot_4_profile.png) |
-| *YouTube search feed with card art.* | *Local track list with durations and actions.* | *Vinyl player with glowing equalizer.* | *Storage isolation and track metrics.* |
+| 1. Home & Rhythm-DNA | 2. Vinyl Turntable Player | 3. Glassmorphic Update Prompt |
+| :---: | :---: | :---: |
+| ![Mobile Home Rhythm-DNA](docs/images/mobile_home_dna.jpg) | ![Mobile Vinyl Player](docs/images/mobile_player_vinyl.jpg) | ![Mobile Glassmorphic Update](docs/images/mobile_update_glass.jpg) |
+| *Verified song feed, Rhythm-DNA profile & mood chips.* | *Vinyl turntable with Hardware EQ & Rhythm-DNA.* | *Daily non-compulsory frosted glassmorphic update dialog.* |
 
 ---
 
@@ -319,13 +314,12 @@ Chitauri/
 |   |       |-- mini_player.dart                # Docked persistent bottom player
 |   |       +-- vinyl_player_sheet.dart         # Fullscreen turntable player sheet
 |   +-- pubspec.yaml
-|-- screenshot_desktop_search.png       # Desktop search & explore grid screenshot
-|-- screenshot_desktop_library.png      # Desktop offline vault table screenshot
-|-- screenshot_desktop_player.png       # Desktop vinyl turntable & spectrum screenshot
-|-- screenshot_1_search.png             # Android search & feed screenshot
-|-- screenshot_2_library.png            # Android offline library screenshot
-|-- screenshot_3_player.png             # Android vinyl player screenshot
-+-- screenshot_4_profile.png            # Android device profile & storage screenshot
++-- docs/
+    +-- images/
+        |-- desktop_showcase.jpg          # Desktop v2.1.0 turntable & spectrum showcase
+        |-- mobile_home_dna.jpg           # Android v2.1.0 Home & Rhythm-DNA showcase
+        |-- mobile_player_vinyl.jpg       # Android v2.1.0 vinyl player showcase
+        +-- mobile_update_glass.jpg       # Android v2.1.0 glassmorphic update prompt
 ```
 
 ---

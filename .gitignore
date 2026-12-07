@@ -22,6 +22,7 @@ app/build/
 *.gz
 *.iso
 *.bin
+!chitauri_flutter/assets/vault.bin
 *.onnx
 *.pt
 *.safetensors
