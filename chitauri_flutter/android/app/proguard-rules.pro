@@ -1,10 +1,16 @@
--repackageclasses 'o'
+-keep class com.chitauri.audio.** { *; }
+-keep class xyz.luan.audioplayers.** { *; }
+-keep class androidx.media.** { *; }
+-keep class androidx.webkit.** { *; }
+-keep class kotlinx.coroutines.** { *; }
 -keep class com.yausername.** { *; }
 -keep interface com.yausername.** { *; }
 -keep class com.fasterxml.jackson.** { *; }
 -keep interface com.fasterxml.jackson.** { *; }
 -keep class io.github.junkfood02.** { *; }
 -keepattributes *Annotation*,EnclosingMethod,Signature,InnerClasses
+-dontwarn com.google.android.play.core.**
 -dontwarn com.yausername.**
 -dontwarn com.fasterxml.jackson.**
 -dontwarn io.github.junkfood02.**
+-dontwarn kotlinx.coroutines.**

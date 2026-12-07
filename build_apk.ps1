@@ -30,4 +30,5 @@ if ($LASTEXITCODE -eq 0) {
 } else {
     Pop-Location
     Write-Error "Flutter APK build failed with exit code $LASTEXITCODE"
+    exit 1
 }
