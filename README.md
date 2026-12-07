@@ -32,18 +32,18 @@ The suite provides three operational components:
 ### Windows Desktop Suite (`chitauri.exe`)
 
 <p align="center">
-  <b>Widescreen Desktop Studio, Rhythm-DNA & Real-Time Spectrum Visualizer (v2.1.0)</b><br>
-  <img alt="Desktop Showcase v2.1.0" src="docs/images/desktop_showcase.jpg" width="900">
+  <b>Widescreen Desktop Studio, Rhythm-DNA &amp; Real-Time Spectrum Visualizer (v2.1.0)</b><br>
+  <img alt="Desktop Showcase v2.1.0" src="docs/images/desktop_showcase.png" width="900">
   <br>
   <i>Obsidian glassmorphic desktop studio with spinning vinyl turntable, real-time frequency visualizer, Rhythm-DNA genre tags, and local library search.</i>
 </p>
 
 ### Android Mobile Client (`com.chitauri.audio`)
 
-| 1. Home & Rhythm-DNA | 2. Vinyl Turntable Player | 3. Glassmorphic Update Prompt |
-| :---: | :---: | :---: |
-| ![Mobile Home Rhythm-DNA](docs/images/mobile_home_dna.jpg) | ![Mobile Vinyl Player](docs/images/mobile_player_vinyl.jpg) | ![Mobile Glassmorphic Update](docs/images/mobile_update_glass.jpg) |
-| *Verified song feed, Rhythm-DNA profile & mood chips.* | *Vinyl turntable with Hardware EQ & Rhythm-DNA.* | *Daily non-compulsory frosted glassmorphic update dialog.* |
+| 1. Home &amp; Rhythm-DNA | 2. Offline Library | 3. Now Playing &amp; Queue | 4. Profile &amp; Vault |
+| :---: | :---: | :---: | :---: |
+| ![Mobile Home Rhythm-DNA](docs/images/mobile_home_dna.png) | ![Mobile Library](docs/images/mobile_library.png) | ![Mobile Player](docs/images/mobile_player_vinyl.png) | ![Mobile Profile](docs/images/mobile_profile.png) |
+| *Mood AI, Daily Mixes &amp; Rhythm-DNA feed.* | *Offline `.nomedia` library with cover art.* | *Live waveform player &amp; playlist queue.* | *On-device taste profile &amp; storage metrics.* |
 
 ---
 
@@ -316,10 +316,11 @@ Chitauri/
 |   +-- pubspec.yaml
 +-- docs/
     +-- images/
-        |-- desktop_showcase.jpg          # Desktop v2.1.0 turntable & spectrum showcase
-        |-- mobile_home_dna.jpg           # Android v2.1.0 Home & Rhythm-DNA showcase
-        |-- mobile_player_vinyl.jpg       # Android v2.1.0 vinyl player showcase
-        +-- mobile_update_glass.jpg       # Android v2.1.0 glassmorphic update prompt
+        |-- desktop_showcase.png          # Real Desktop v2.1.0 UI screenshot
+        |-- mobile_home_dna.png           # Real Android v2.1.0 Home & Rhythm-DNA screenshot
+        |-- mobile_library.png            # Real Android v2.1.0 Offline Library screenshot
+        |-- mobile_player_vinyl.png       # Real Android v2.1.0 Player screenshot
+        +-- mobile_profile.png            # Real Android v2.1.0 Profile & Vault screenshot
 ```
 
 ---
