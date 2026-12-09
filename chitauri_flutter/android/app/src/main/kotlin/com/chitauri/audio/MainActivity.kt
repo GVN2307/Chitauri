@@ -382,9 +382,10 @@ class MainActivity: FlutterActivity() {
                                     addOption("--fragment-retries", "10")
                                     addOption("--concurrent-fragments", "4")
                                     if (!isYtSearch) {
-                                        addOption("--user-agent", userAgent)
+                                        // Do not override User-Agent when using android_vr/tv_simply clients,
+                                        // otherwise googlevideo.com rejects the mismatched User-Agent with HTTP 403.
                                     }
-                                    addOption("--extractor-args", "youtube:player_client=android_vr,ios,android")
+                                    addOption("--extractor-args", "youtube:player_client=android_vr,tv_simply,default")
 
                                     if (isYtSearch) {
                                         addOption("--max-downloads", "1")
