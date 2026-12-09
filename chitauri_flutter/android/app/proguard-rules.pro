@@ -3,6 +3,9 @@
 -keep class androidx.media.** { *; }
 -keep class androidx.webkit.** { *; }
 -keep class kotlinx.coroutines.** { *; }
+-keep class org.apache.commons.compress.** { *; }
+-keep interface org.apache.commons.compress.** { *; }
+-keep class org.tukaani.xz.** { *; }
 -keep class com.yausername.** { *; }
 -keep interface com.yausername.** { *; }
 -keep class com.fasterxml.jackson.** { *; }
@@ -10,6 +13,8 @@
 -keep class io.github.junkfood02.** { *; }
 -keepattributes *Annotation*,EnclosingMethod,Signature,InnerClasses
 -dontwarn com.google.android.play.core.**
+-dontwarn org.apache.commons.compress.**
+-dontwarn org.tukaani.xz.**
 -dontwarn com.yausername.**
 -dontwarn com.fasterxml.jackson.**
 -dontwarn io.github.junkfood02.**
