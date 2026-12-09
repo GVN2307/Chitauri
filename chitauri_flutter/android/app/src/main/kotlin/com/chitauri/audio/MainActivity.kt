@@ -381,11 +381,8 @@ class MainActivity: FlutterActivity() {
                                     addOption("--retries", "10")
                                     addOption("--fragment-retries", "10")
                                     addOption("--concurrent-fragments", "4")
-                                    if (!isYtSearch) {
-                                        // Do not override User-Agent when using android_vr/tv_simply clients,
-                                        // otherwise googlevideo.com rejects the mismatched User-Agent with HTTP 403.
-                                    }
-                                    addOption("--extractor-args", "youtube:player_client=android_vr,tv_simply,default")
+                                    // Let latest updated yt-dlp choose its optimal default clients (android_vr/tv/web)
+                                    // without forcing mismatched User-Agent headers.
 
                                     if (isYtSearch) {
                                         addOption("--max-downloads", "1")
@@ -782,6 +779,12 @@ class MainActivity: FlutterActivity() {
                 FFmpeg.getInstance().init(applicationContext)
                 isYtDlpInitialized = true
                 Log.i("ChitauriAudio", "YoutubeDL + Python + FFmpeg successfully initialized")
+                try {
+                    val status = YoutubeDL.getInstance().updateYoutubeDL(applicationContext, YoutubeDL.UpdateChannel._STABLE)
+                    Log.i("ChitauriAudio", "YoutubeDL update status: $status")
+                } catch (ue: Exception) {
+                    Log.w("ChitauriAudio", "YoutubeDL update skipped: ${ue.message}")
+                }
             } catch (e: Exception) {
                 Log.e("ChitauriAudio", "Failed to init YoutubeDL: ${e.message}", e)
             } finally {

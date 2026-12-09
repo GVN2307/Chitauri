@@ -981,7 +981,7 @@ class YouTubeService {
                 }
               }
               await sink!.flush();
-            }).timeout(const Duration(seconds: 60));
+            }).timeout(const Duration(seconds: 18));
           } finally {
             await sink?.close();
           }
