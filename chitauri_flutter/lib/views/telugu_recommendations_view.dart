@@ -266,9 +266,55 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
     }
 
     setState(() {
-      _allRankedSongs = ranked;
+      _allRankedSongs = _diversifyAdjacentSongs(ranked);
+      _spotlightSongs = _diversifyMovies(_spotlightSongs);
       _displayedCount = 24.clamp(0, _allRankedSongs.length);
     });
+  }
+
+  /// Ensures adjacent Home cards do not show the same movie/thumbnail side-by-side.
+  List<ScoredTeluguSong> _diversifyAdjacentSongs(List<ScoredTeluguSong> items) {
+    if (items.length <= 2) return items;
+    final remaining = List<ScoredTeluguSong>.from(items);
+    final result = <ScoredTeluguSong>[];
+    String? lastMovie;
+    String? lastBanner;
+    while (remaining.isNotEmpty) {
+      int pickIdx = 0;
+      for (int i = 0; i < remaining.length; i++) {
+        final m = remaining[i].song.movie.toLowerCase().trim();
+        final b = remaining[i].song.bannerUrl?.trim() ?? '';
+        if (m != lastMovie && (b.isEmpty || b != lastBanner)) {
+          pickIdx = i;
+          break;
+        }
+      }
+      final picked = remaining.removeAt(pickIdx);
+      result.add(picked);
+      lastMovie = picked.song.movie.toLowerCase().trim();
+      lastBanner = picked.song.bannerUrl?.trim() ?? '';
+    }
+    return result;
+  }
+
+  List<TeluguSong> _diversifyMovies(List<TeluguSong> items) {
+    if (items.length <= 2) return items;
+    final remaining = List<TeluguSong>.from(items);
+    final result = <TeluguSong>[];
+    String? lastMovie;
+    while (remaining.isNotEmpty) {
+      int pickIdx = 0;
+      for (int i = 0; i < remaining.length; i++) {
+        if (remaining[i].movie.toLowerCase().trim() != lastMovie) {
+          pickIdx = i;
+          break;
+        }
+      }
+      final picked = remaining.removeAt(pickIdx);
+      result.add(picked);
+      lastMovie = picked.movie.toLowerCase().trim();
+    }
+    return result;
   }
 
   Future<void> _openLanguagePreferences() async {

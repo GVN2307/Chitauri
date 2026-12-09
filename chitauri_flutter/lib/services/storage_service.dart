@@ -192,7 +192,11 @@ class StorageService {
   }
 
   Future<String?> resolveThumbnailPath(Directory dir, String id, String? candidateThumb, [String? filePath]) async {
-    // 0. Check local .covers cache
+    final path11 = filePath != null
+        ? RegExp(r'_([a-zA-Z0-9_-]{11})\.(mp3|m4a|aac|opus)$', caseSensitive: false).firstMatch(filePath)?.group(1)
+        : null;
+
+    // 0. Check local .covers cache by id or extracted 11-char YouTube ID
     final coversDir = Directory('${dir.path}/.covers');
     if (await coversDir.exists()) {
       final safeId = id.replaceAll(RegExp(r'[^a-zA-Z0-9_-]'), '_');
@@ -200,10 +204,24 @@ class StorageService {
       if (await cFile.exists() && await cFile.length() > 500) {
         return cFile.path;
       }
+      if (path11 != null) {
+        final cFile11 = File('${coversDir.path}/$path11.jpg');
+        if (await cFile11.exists() && await cFile11.length() > 500) {
+          return cFile11.path;
+        }
+      }
     }
 
     final thumbsDir = Directory('${dir.path}/thumbnails');
-    if (!await thumbsDir.exists()) return candidateThumb;
+    if (!await thumbsDir.exists()) {
+      if (candidateThumb != null && candidateThumb.trim().isNotEmpty) {
+        return candidateThumb;
+      }
+      if (path11 != null) {
+        return 'https://i.ytimg.com/vi/$path11/hqdefault.jpg';
+      }
+      return null;
+    }
 
     // 1. Direct candidateThumb if it is an existing local file
     if (candidateThumb != null && !candidateThumb.startsWith('http')) {

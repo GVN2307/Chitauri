@@ -232,7 +232,7 @@ class MainActivity: FlutterActivity() {
                                     addOption("-J")
                                     addOption("--no-check-certificates")
                                     addOption("--user-agent", userAgent)
-                                    addOption("--extractor-args", "youtube:player_client=android,mweb")
+                                    addOption("--extractor-args", "youtube:player_client=android_vr,ios,android")
                                     if (cookies.isNotEmpty()) {
                                         addOption("--add-header", "Cookie: $cookies")
                                     }
@@ -384,7 +384,7 @@ class MainActivity: FlutterActivity() {
                                     if (!isYtSearch) {
                                         addOption("--user-agent", userAgent)
                                     }
-                                    addOption("--extractor-args", "youtube:player_client=android,mweb")
+                                    addOption("--extractor-args", "youtube:player_client=android_vr,ios,android")
 
                                     if (isYtSearch) {
                                         addOption("--max-downloads", "1")
@@ -406,7 +406,7 @@ class MainActivity: FlutterActivity() {
                                         addOption("--audio-format", "mp3")
                                         addOption("--postprocessor-args", "ffmpeg:-threads 4 -b:a 128k -compression_level 9 -write_xing 1")
                                     } else {
-                                        addOption("-f", "140/ba[ext=m4a]/ba/b")
+                                        addOption("-f", "ba[ext=m4a]/140/ba/bestaudio/best")
                                         addOption("-x")
                                         addOption("--audio-format", "m4a")
                                     }
