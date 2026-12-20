@@ -396,7 +396,27 @@ class AudioPlayerService {
         _currentIndex = _playbackQueue.indexWhere((t) => t.id == cur.id);
       }
     }
-    _queueController.add(_playbackQueue);
+    _queueController.add(List.unmodifiable(_playbackQueue));
+  }
+
+  /// Drag-and-drop reordering of the active playback queue.
+  void reorderQueue(int oldIndex, int newIndex) {
+    if (oldIndex < 0 || oldIndex >= _playbackQueue.length) return;
+    if (newIndex > oldIndex) newIndex -= 1;
+    if (newIndex < 0 || newIndex >= _playbackQueue.length || oldIndex == newIndex) return;
+
+    final curId = currentTrack?.id;
+    final moved = _playbackQueue.removeAt(oldIndex);
+    _playbackQueue.insert(newIndex, moved);
+
+    if (curId != null) {
+      final idx = _playbackQueue.indexWhere((t) => t.id == curId);
+      if (idx >= 0) _currentIndex = idx;
+    }
+    if (!_isShuffled) {
+      _originalQueue = List.from(_playbackQueue);
+    }
+    _queueController.add(List.unmodifiable(_playbackQueue));
   }
 
   void _applyShuffle() {

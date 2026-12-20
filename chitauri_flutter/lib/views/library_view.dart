@@ -6,7 +6,7 @@ import '../services/storage_service.dart';
 import '../theme/pulse_theme.dart';
 import '../widgets/track_artwork.dart';
 
-enum LibraryViewMode { list, grid }
+enum LibraryViewMode { list, grid, details }
 
 enum LibrarySortOption {
   dateNewest,
@@ -37,6 +37,7 @@ class LibraryView extends StatefulWidget {
 class _LibraryViewState extends State<LibraryView> with SingleTickerProviderStateMixin {
   late TabController _tabController;
   final TextEditingController _searchFilter = TextEditingController();
+  final ScrollController _detailsHScrollController = ScrollController();
   List<Playlist> _playlists = [];
   List<Track> _favoriteTracks = [];
   Playlist? _selectedPlaylist;
@@ -59,6 +60,8 @@ class _LibraryViewState extends State<LibraryView> with SingleTickerProviderStat
       final mode = prefs.getString('library_view_mode');
       if (mode == 'list') {
         if (mounted) setState(() => _viewMode = LibraryViewMode.list);
+      } else if (mode == 'details') {
+        if (mounted) setState(() => _viewMode = LibraryViewMode.details);
       } else if (mode == 'grid') {
         if (mounted) setState(() => _viewMode = LibraryViewMode.grid);
       }
@@ -92,6 +95,7 @@ class _LibraryViewState extends State<LibraryView> with SingleTickerProviderStat
   void dispose() {
     _tabController.dispose();
     _searchFilter.dispose();
+    _detailsHScrollController.dispose();
     super.dispose();
   }
 
@@ -529,17 +533,34 @@ class _LibraryViewState extends State<LibraryView> with SingleTickerProviderStat
                   const SizedBox(width: 4),
                   IconButton(
                     icon: Icon(
-                      _viewMode == LibraryViewMode.grid ? Icons.view_list_rounded : Icons.grid_view_rounded,
+                      _viewMode == LibraryViewMode.grid
+                          ? Icons.view_list_rounded
+                          : (_viewMode == LibraryViewMode.list
+                              ? Icons.table_rows_rounded
+                              : Icons.grid_view_rounded),
                       color: PulseColors.primaryMint,
                       size: 22,
                     ),
-                    tooltip: _viewMode == LibraryViewMode.grid ? 'Switch to List View' : 'Switch to Square Grid',
+                    tooltip: _viewMode == LibraryViewMode.grid
+                        ? 'Switch to List View'
+                        : (_viewMode == LibraryViewMode.list
+                            ? 'Switch to Details View'
+                            : 'Switch to Square Grid'),
                     onPressed: () {
                       setState(() {
-                        _viewMode = _viewMode == LibraryViewMode.grid ? LibraryViewMode.list : LibraryViewMode.grid;
+                        if (_viewMode == LibraryViewMode.grid) {
+                          _viewMode = LibraryViewMode.list;
+                        } else if (_viewMode == LibraryViewMode.list) {
+                          _viewMode = LibraryViewMode.details;
+                        } else {
+                          _viewMode = LibraryViewMode.grid;
+                        }
                       });
+                      final modeKey = _viewMode == LibraryViewMode.grid
+                          ? 'grid'
+                          : (_viewMode == LibraryViewMode.list ? 'list' : 'details');
                       SharedPreferences.getInstance().then(
-                        (p) => p.setString('library_view_mode', _viewMode == LibraryViewMode.grid ? 'grid' : 'list'),
+                        (p) => p.setString('library_view_mode', modeKey),
                       );
                     },
                   ),
@@ -672,9 +693,234 @@ class _LibraryViewState extends State<LibraryView> with SingleTickerProviderStat
         if (_viewMode == LibraryViewMode.grid) {
           return _buildTracksGrid(tracks, currentTrack, player);
         }
+        if (_viewMode == LibraryViewMode.details) {
+          return _buildTracksDetailsView(tracks, currentTrack, player);
+        }
 
         return _buildTracksListView(tracks, currentTrack, player);
       },
+    );
+  }
+
+  Widget _buildTracksDetailsView(
+    List<Track> tracks,
+    Track? currentTrack,
+    AudioPlayerService player,
+  ) {
+    String extOf(String path) {
+      final dot = path.lastIndexOf('.');
+      if (dot < 0 || dot == path.length - 1) return 'AUDIO';
+      return path.substring(dot + 1).toUpperCase();
+    }
+
+    String sizeOf(int bytes) {
+      if (bytes <= 0) return '—';
+      if (bytes >= 1024 * 1024) {
+        return '${(bytes / (1024 * 1024)).toStringAsFixed(2)} MB';
+      }
+      return '${(bytes / 1024).toStringAsFixed(0)} KB';
+    }
+
+    String bitrateOf(Track t) {
+      if (t.fileSize <= 0 || t.durationSecs <= 0) return '—';
+      final kbps = ((t.fileSize * 8) / t.durationSecs / 1000).round();
+      return '$kbps kbps';
+    }
+
+    void showProperties(Track t) {
+      showDialog<void>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+          backgroundColor: PulseColors.surfaceContainerHigh,
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+          title: Row(
+            children: [
+              const Icon(Icons.info_outline_rounded, color: PulseColors.primaryMint, size: 20),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  t.title,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(color: PulseColors.textWhite, fontSize: 15, fontWeight: FontWeight.bold),
+                ),
+              ),
+            ],
+          ),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _detailPropRow('Artist', t.artist),
+              _detailPropRow('Type', '${extOf(t.filePath)} Audio File'),
+              _detailPropRow('Size', '${sizeOf(t.fileSize)} (${t.fileSize} bytes)'),
+              _detailPropRow('Duration', t.durationFormatted),
+              _detailPropRow('Bitrate', bitrateOf(t)),
+              _detailPropRow('Location', t.filePath),
+            ],
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(ctx),
+              child: const Text('Close', style: TextStyle(color: PulseColors.primaryMint, fontWeight: FontWeight.bold)),
+            ),
+          ],
+        ),
+      );
+    }
+
+    return Scrollbar(
+      controller: _detailsHScrollController,
+      thumbVisibility: true,
+      scrollbarOrientation: ScrollbarOrientation.bottom,
+      child: SingleChildScrollView(
+        controller: _detailsHScrollController,
+        scrollDirection: Axis.horizontal,
+        child: SizedBox(
+          width: 630,
+          child: Column(
+            children: [
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+                decoration: BoxDecoration(
+                  color: PulseColors.surfaceContainerHigh,
+                  border: Border(bottom: BorderSide(color: PulseColors.cardBorder)),
+                ),
+                child: const Row(
+                  children: [
+                    SizedBox(width: 175, child: Text('Name', style: TextStyle(color: PulseColors.primaryMint, fontSize: 11.5, fontWeight: FontWeight.bold))),
+                    SizedBox(width: 125, child: Text('Artist', style: TextStyle(color: PulseColors.textMuted, fontSize: 11.5, fontWeight: FontWeight.bold))),
+                    SizedBox(width: 54, child: Text('Type', style: TextStyle(color: PulseColors.textMuted, fontSize: 11.5, fontWeight: FontWeight.bold))),
+                    SizedBox(width: 74, child: Text('Size', style: TextStyle(color: PulseColors.textMuted, fontSize: 11.5, fontWeight: FontWeight.bold))),
+                    SizedBox(width: 64, child: Text('Length', style: TextStyle(color: PulseColors.textMuted, fontSize: 11.5, fontWeight: FontWeight.bold))),
+                    SizedBox(width: 72, child: Text('Bitrate', style: TextStyle(color: PulseColors.textMuted, fontSize: 11.5, fontWeight: FontWeight.bold))),
+                    SizedBox(width: 42, child: Text('Info', style: TextStyle(color: PulseColors.textMuted, fontSize: 11.5, fontWeight: FontWeight.bold), textAlign: TextAlign.center)),
+                  ],
+                ),
+              ),
+              Expanded(
+                child: RefreshIndicator(
+                  onRefresh: () async {
+                    widget.onRefresh();
+                    await _loadPlaylistsAndFavorites();
+                  },
+                  color: PulseColors.primaryMint,
+                  child: ListView.builder(
+                    itemCount: tracks.length,
+                    itemBuilder: (context, index) {
+                      final track = tracks[index];
+                      final isCurrent = currentTrack?.id == track.id;
+                      return InkWell(
+                        onTap: () => player.playTrack(track, tracks),
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+                          color: isCurrent
+                              ? PulseColors.primaryMint.withOpacity(0.12)
+                              : (index.isEven ? Colors.transparent : Colors.white.withOpacity(0.02)),
+                          child: Row(
+                            children: [
+                              SizedBox(
+                                width: 175,
+                                child: Row(
+                                  children: [
+                                    Icon(
+                                      isCurrent ? Icons.play_arrow_rounded : Icons.audio_file_outlined,
+                                      color: isCurrent ? PulseColors.primaryMint : PulseColors.textMuted,
+                                      size: 16,
+                                    ),
+                                    const SizedBox(width: 6),
+                                    Expanded(
+                                      child: Text(
+                                        track.title,
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: TextStyle(
+                                          color: isCurrent ? PulseColors.primaryMint : PulseColors.textWhite,
+                                          fontSize: 12.5,
+                                          fontWeight: isCurrent ? FontWeight.bold : FontWeight.w500,
+                                        ),
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                              SizedBox(
+                                width: 125,
+                                child: Text(
+                                  track.artist,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(color: PulseColors.textMuted, fontSize: 11.5),
+                                ),
+                              ),
+                              SizedBox(
+                                width: 54,
+                                child: Text(
+                                  extOf(track.filePath),
+                                  style: const TextStyle(color: PulseColors.textMuted, fontSize: 11),
+                                ),
+                              ),
+                              SizedBox(
+                                width: 74,
+                                child: Text(
+                                  sizeOf(track.fileSize),
+                                  style: const TextStyle(color: PulseColors.textMuted, fontSize: 11),
+                                ),
+                              ),
+                              SizedBox(
+                                width: 64,
+                                child: Text(
+                                  track.durationFormatted,
+                                  style: const TextStyle(color: PulseColors.textMuted, fontSize: 11),
+                                ),
+                              ),
+                              SizedBox(
+                                width: 72,
+                                child: Text(
+                                  bitrateOf(track),
+                                  style: const TextStyle(color: PulseColors.textMuted, fontSize: 11),
+                                ),
+                              ),
+                              SizedBox(
+                                width: 42,
+                                child: IconButton(
+                                  padding: EdgeInsets.zero,
+                                  constraints: const BoxConstraints(),
+                                  icon: const Icon(Icons.info_outline_rounded, color: PulseColors.primaryMint, size: 17),
+                                  tooltip: 'Properties',
+                                  onPressed: () => showProperties(track),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      );
+                    },
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _detailPropRow(String label, String value) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 3),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          SizedBox(
+            width: 72,
+            child: Text(label, style: const TextStyle(color: PulseColors.textMuted, fontSize: 12, fontWeight: FontWeight.w600)),
+          ),
+          Expanded(
+            child: SelectableText(value, style: const TextStyle(color: PulseColors.textWhite, fontSize: 12)),
+          ),
+        ],
+      ),
     );
   }
 

@@ -126,30 +126,30 @@ object NewPipeAudioDownloader {
     ): DownloadResult {
         ensureInitialized()
         Log.i(TAG, "NewPipe Pass 0: extracting stream info for $url")
-        val info = StreamInfo.getInfo(ServiceList.YouTube, url)
+        val info = try {
+            StreamInfo.getInfo(ServiceList.YouTube, url)
+        } catch (firstErr: Exception) {
+            Log.w(TAG, "NewPipe getInfo attempt 1 failed (${firstErr.message}), retrying once...")
+            Thread.sleep(600)
+            StreamInfo.getInfo(ServiceList.YouTube, url)
+        }
         val audioStreams = info.audioStreams
         if (audioStreams.isNullOrEmpty()) {
             throw IOException("NewPipe returned no audio streams for $url")
         }
 
-        // Prefer M4A (itag 140 / ~128kbps AAC) for universal Android playback, else highest bitrate
-        val selected: AudioStream = audioStreams
-            .filter { it.format?.suffix.equals("m4a", ignoreCase = true) }
+        // Prioritize up to 3 distinct audio streams:
+        // 1st: M4A closest to 128kbps (itag 140), 2nd: other M4A, 3rd: highest-bitrate WebM/Opus.
+        val m4aCandidates = audioStreams
+            .filter { it.format?.suffix.equals("m4a", ignoreCase = true) && !it.content.isNullOrBlank() }
             .sortedBy { kotlin.math.abs(it.averageBitrate - 128) }
-            .firstOrNull()
-            ?: audioStreams.maxByOrNull { it.averageBitrate }
-            ?: audioStreams.first()
-
-        val streamUrl = selected.content
-        if (streamUrl.isNullOrBlank()) {
-            throw IOException("NewPipe audio stream URL is empty")
+        val otherCandidates = audioStreams
+            .filter { !it.format?.suffix.equals("m4a", ignoreCase = true) && !it.content.isNullOrBlank() }
+            .sortedByDescending { it.averageBitrate }
+        val candidates: List<AudioStream> = (m4aCandidates + otherCandidates).distinctBy { it.itag }.take(3)
+        if (candidates.isEmpty()) {
+            throw IOException("NewPipe returned no usable audio stream URLs for $url")
         }
-        val ext = selected.format?.suffix?.lowercase()?.ifBlank { "m4a" } ?: "m4a"
-        val outFile = File(stagingDir, "$processId.$ext")
-        Log.i(
-            TAG,
-            "NewPipe selected stream: itag=${selected.itag} ext=$ext bitrate=${selected.averageBitrate}kbps dur=${info.duration}s"
-        )
 
         onProgress(0.15, "15%")
 
@@ -163,43 +163,54 @@ object NewPipeAudioDownloader {
             ""
         }
 
-        // Download audio bytes safely; always delete partial file on failure so caller never
-        // mistakes a truncated file for a completed track.
-        try {
-            // Strategy A (FASTEST): Explicit &range=0-104857600 query param (NewPipe/ExoPlayer style).
-            // Bypasses YouTube's single-GET ~35 KB/s throttle while avoiding HTTP Range-header 403s.
-            val separator = if (streamUrl.contains("?")) "&" else "?"
-            val rangedUrl = "$streamUrl${separator}range=0-104857600"
-            val rangedDownloaded = downloadDirect(rangedUrl, outFile, ytCookie, onProgress)
-            if (rangedDownloaded) {
-                Log.i(TAG, "NewPipe query-range download complete: ${outFile.name} (${outFile.length()} bytes)")
-                return DownloadResult(
-                    file = outFile,
-                    durationSecs = info.duration.toInt().coerceAtLeast(0),
-                    fileSize = outFile.length(),
-                    extension = ext
-                )
-            }
-
-            // Strategy B: Fallback direct single GET
-            val directDownloaded = downloadDirect(streamUrl, outFile, ytCookie, onProgress)
-            if (directDownloaded) {
-                Log.i(TAG, "NewPipe direct download complete: ${outFile.name} (${outFile.length()} bytes)")
-                return DownloadResult(
-                    file = outFile,
-                    durationSecs = info.duration.toInt().coerceAtLeast(0),
-                    fileSize = outFile.length(),
-                    extension = ext
-                )
-            }
-
-            throw IOException("NewPipe could not download full audio stream (size=${outFile.length()})")
-        } catch (e: Exception) {
+        var lastErr: Exception? = null
+        for ((idx, selected) in candidates.withIndex()) {
+            val streamUrl = selected.content
+            if (streamUrl.isNullOrBlank()) continue
+            val ext = selected.format?.suffix?.lowercase()?.ifBlank { "m4a" } ?: "m4a"
+            val outFile = File(stagingDir, "$processId.$ext")
+            Log.i(
+                TAG,
+                "NewPipe trying stream ${idx + 1}/${candidates.size}: itag=${selected.itag} ext=$ext bitrate=${selected.averageBitrate}kbps dur=${info.duration}s"
+            )
             try {
-                if (outFile.exists()) outFile.delete()
-            } catch (_: Exception) {}
-            throw e
+                // Strategy A (FASTEST): Explicit &range=0-104857600 query param (NewPipe/ExoPlayer style).
+                val separator = if (streamUrl.contains("?")) "&" else "?"
+                val rangedUrl = "$streamUrl${separator}range=0-104857600"
+                if (downloadDirect(rangedUrl, outFile, ytCookie, onProgress)) {
+                    Log.i(TAG, "NewPipe query-range download complete: ${outFile.name} (${outFile.length()} bytes)")
+                    return DownloadResult(
+                        file = outFile,
+                        durationSecs = info.duration.toInt().coerceAtLeast(0),
+                        fileSize = outFile.length(),
+                        extension = ext
+                    )
+                }
+
+                // Strategy B: Fallback direct single GET
+                if (downloadDirect(streamUrl, outFile, ytCookie, onProgress)) {
+                    Log.i(TAG, "NewPipe direct download complete: ${outFile.name} (${outFile.length()} bytes)")
+                    return DownloadResult(
+                        file = outFile,
+                        durationSecs = info.duration.toInt().coerceAtLeast(0),
+                        fileSize = outFile.length(),
+                        extension = ext
+                    )
+                }
+            } catch (e: Exception) {
+                lastErr = e
+                Log.w(TAG, "NewPipe stream itag=${selected.itag} failed: ${e.message}")
+            } finally {
+                if (outFile.exists() && outFile.length() < 50_000L) {
+                    try { outFile.delete() } catch (_: Exception) {}
+                }
+            }
+            if (outFile.exists()) {
+                try { outFile.delete() } catch (_: Exception) {}
+            }
         }
+
+        throw IOException("NewPipe could not download any of ${candidates.size} audio streams: ${lastErr?.message ?: "unknown"}")
     }
 
     private fun downloadDirect(

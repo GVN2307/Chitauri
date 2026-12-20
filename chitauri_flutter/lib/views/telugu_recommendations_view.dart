@@ -631,6 +631,8 @@ class _TeluguRecommendationsViewState extends State<TeluguRecommendationsView>
           status: DownloadStatus.queued,
           statusText: 'In Queue',
           progress: 0.0,
+          songItem: song,
+          artworkUrl: song.bannerUrl,
         );
         widget.onStartDownload?.call(task);
         count++;

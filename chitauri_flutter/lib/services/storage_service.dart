@@ -138,7 +138,14 @@ class StorageService {
       if (await targetFile.exists() && await targetFile.length() > 500) {
         return targetFile.path;
       }
-      final res = await http.get(Uri.parse(imageUrl)).timeout(const Duration(seconds: 6));
+      final res = await http.get(
+        Uri.parse(imageUrl),
+        headers: const {
+          'User-Agent':
+              'Mozilla/5.0 (Linux; Android 14; Pixel 8 Pro) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36',
+          'Accept': 'image/*,*/*;q=0.8',
+        },
+      ).timeout(const Duration(seconds: 10));
       if (res.statusCode == 200 && res.bodyBytes.length > 500) {
         await targetFile.writeAsBytes(res.bodyBytes, flush: true);
         return targetFile.path;
@@ -152,8 +159,20 @@ class StorageService {
     final copyMatch = RegExp(r'\s*\((\d+)\)$').firstMatch(track.title);
     final copySuffix = copyMatch != null ? '_copy${copyMatch.group(1)}' : '';
 
-    // 2. Extract genuine 11-char YouTube ID from id
-    final id11 = RegExp(r'([a-zA-Z0-9_-]{11})').firstMatch(track.id);
+    // 2. If this is an internal catalog ID (tel_*, tam_*, hin_*, mal_*, kan_*, itunes_*),
+    // never slice the first 11 characters as if it were a YouTube videoId.
+    final lowerId = track.id.toLowerCase();
+    if (lowerId.startsWith('itunes_') ||
+        lowerId.startsWith('tel_') ||
+        lowerId.startsWith('tam_') ||
+        lowerId.startsWith('hin_') ||
+        lowerId.startsWith('mal_') ||
+        lowerId.startsWith('kan_')) {
+      return 'cat_${track.id}$copySuffix';
+    }
+
+    // 3. Extract genuine 11-char YouTube ID from id (only when exact 11-char)
+    final id11 = RegExp(r'^([a-zA-Z0-9_-]{11})$').firstMatch(track.id);
     if (id11 != null) {
       return 'yt_${id11.group(1)}$copySuffix';
     }
@@ -367,6 +386,18 @@ class StorageService {
     }
 
     // 2. Discover newly downloaded tracks or external tracks on disk
+    // Load library metadata so disk-scanned files inherit real artist & cached cover art
+    final allMeta = await loadLibraryMetadata();
+    final metaByTitle = <String, Map<String, dynamic>>{};
+    for (final entry in allMeta.values) {
+      final t = (entry['title'] as String?)?.toLowerCase().trim() ?? '';
+      final m = (entry['movie'] as String?)?.toLowerCase().trim() ?? '';
+      if (t.isNotEmpty) {
+        metaByTitle[t] = entry;
+        if (m.isNotEmpty) metaByTitle['$t - $m'] = entry;
+      }
+    }
+
     try {
       final diskEntities = await dir.list().toList();
       for (final entity in diskEntities) {
@@ -413,7 +444,24 @@ class StorageService {
               .replaceAll('_', ' ')
               .trim();
 
-          final resolvedThumb = await resolveThumbnailPath(dir, vidId, 'https://img.youtube.com/vi/$vidId/hqdefault.jpg', entity.path);
+          final matchedMeta = metaByTitle[cleanTitle.toLowerCase()] ??
+              metaByTitle[cleanTitle.toLowerCase().split(' - ').first.trim()];
+          final metaThumb = (matchedMeta?['localCoverPath'] as String?) ??
+              (matchedMeta?['bannerUrl'] as String?);
+          final metaArtist = matchedMeta != null
+              ? [
+                  (matchedMeta['composer'] as String?) ?? '',
+                  (matchedMeta['singers'] is List
+                      ? (matchedMeta['singers'] as List).join(', ')
+                      : (matchedMeta['singers']?.toString() ?? '')),
+                ].where((s) => s.trim().isNotEmpty).join(' • ')
+              : '';
+          final ytFallback = RegExp(r'^[a-zA-Z0-9_-]{11}$').hasMatch(vidId)
+              ? 'https://img.youtube.com/vi/$vidId/hqdefault.jpg'
+              : null;
+          final resolvedThumb = (metaThumb != null && metaThumb.isNotEmpty)
+              ? metaThumb
+              : await resolveThumbnailPath(dir, vidId, ytFallback, entity.path);
 
           var diskDuration = 0;
           try {
@@ -425,9 +473,9 @@ class StorageService {
           } catch (_) {}
 
           allCandidates.add(Track(
-            id: vidId,
-            title: cleanTitle.isNotEmpty ? cleanTitle : 'Audio Track',
-            artist: 'Music Artist',
+            id: (matchedMeta?['id'] as String?) ?? vidId,
+            title: (matchedMeta?['title'] as String?) ?? (cleanTitle.isNotEmpty ? cleanTitle : 'Audio Track'),
+            artist: metaArtist.isNotEmpty ? metaArtist : 'Music Artist',
             filePath: entity.path,
             durationSecs: diskDuration,
             fileSize: len,

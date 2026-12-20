@@ -162,88 +162,96 @@ class YouTubeService {
     return YoutubeExplode(client);
   }
 
-  /// Fast (<400ms) InnerTube search pre-resolver in Dart.
-  /// Bypasses Python yt-dlp search scanning, extracts direct videoId & duration,
-  /// and guards against Shorts (<90s) and full movie jukeboxes (>540s).
-  Future<ResolvedYouTubeVideo?> preResolveYouTubeVideo(String rawQuery) async {
+  /// Fast (<400ms) InnerTube search pre-resolver in Dart returning up to [limit] candidates.
+  /// Guards against Shorts (<90s) and full movie jukeboxes (>540s).
+  Future<List<ResolvedYouTubeVideo>> preResolveYouTubeVideos(String rawQuery, {int limit = 3}) async {
     final query = rawQuery.replaceFirst(RegExp(r'^ytsearch\d*:'), '').trim();
-    if (query.isEmpty) return null;
+    if (query.isEmpty) return [];
+    final results = <ResolvedYouTubeVideo>[];
+    final seenIds = <String>{};
 
-    // 1. Try lightweight InnerTube search API in pure Dart (<400ms)
-    try {
-      final uri = Uri.parse('https://www.youtube.com/youtubei/v1/search');
-      final payload = jsonEncode({
-        'context': {
-          'client': {
-            'clientName': 'WEB',
-            'clientVersion': '2.20240101.00.00',
-            'hl': 'en',
-            'gl': 'IN',
-          }
-        },
-        'query': query,
-      });
+    // 1. Try lightweight InnerTube search API in pure Dart (8s timeout + 1 retry)
+    final uri = Uri.parse('https://www.youtube.com/youtubei/v1/search');
+    final payload = jsonEncode({
+      'context': {
+        'client': {
+          'clientName': 'WEB',
+          'clientVersion': '2.20240101.00.00',
+          'hl': 'en',
+          'gl': 'IN',
+        }
+      },
+      'query': query,
+    });
+    for (int attempt = 0; attempt < 2 && results.isEmpty; attempt++) {
+      try {
+        final resp = await http.post(
+          uri,
+          headers: {
+            'content-type': 'application/json',
+            'user-agent': modernUserAgent,
+            'accept': '*/*',
+          },
+          body: payload,
+        ).timeout(const Duration(seconds: 8));
 
-      final resp = await http.post(
-        uri,
-        headers: {
-          'content-type': 'application/json',
-          'user-agent': modernUserAgent,
-          'accept': '*/*',
-        },
-        body: payload,
-      ).timeout(const Duration(milliseconds: 3500));
+        if (resp.statusCode == 200 && resp.body.isNotEmpty) {
+          final decoded = jsonDecode(resp.body) as Map<String, dynamic>;
+          final contents = decoded['contents']?['twoColumnSearchResultsRenderer']?['primaryContents']?['sectionListRenderer']?['contents'];
+          if (contents is List) {
+            for (final section in contents) {
+              final itemSection = section['itemSectionRenderer']?['contents'];
+              if (itemSection is List) {
+                for (final item in itemSection) {
+                  final vid = item['videoRenderer'];
+                  if (vid is Map) {
+                    final vId = vid['videoId'] as String?;
+                    if (vId == null || vId.length != 11 || !seenIds.add(vId)) continue;
 
-      if (resp.statusCode == 200 && resp.body.isNotEmpty) {
-        final decoded = jsonDecode(resp.body) as Map<String, dynamic>;
-        final contents = decoded['contents']?['twoColumnSearchResultsRenderer']?['primaryContents']?['sectionListRenderer']?['contents'];
-        if (contents is List) {
-          for (final section in contents) {
-            final itemSection = section['itemSectionRenderer']?['contents'];
-            if (itemSection is List) {
-              for (final item in itemSection) {
-                final vid = item['videoRenderer'];
-                if (vid is Map) {
-                  final vId = vid['videoId'] as String?;
-                  if (vId == null || vId.length != 11) continue;
-
-                  int durSecs = 215;
-                  final lenSimple = vid['lengthText']?['simpleText'] as String?;
-                  if (lenSimple != null) {
-                    final parts = lenSimple.split(':');
-                    if (parts.length == 2) {
-                      durSecs = (int.tryParse(parts[0]) ?? 0) * 60 + (int.tryParse(parts[1]) ?? 0);
-                    } else if (parts.length == 3) {
-                      durSecs = (int.tryParse(parts[0]) ?? 0) * 3600 + (int.tryParse(parts[1]) ?? 0) * 60 + (int.tryParse(parts[2]) ?? 0);
+                    int durSecs = 215;
+                    final lenSimple = vid['lengthText']?['simpleText'] as String?;
+                    if (lenSimple != null) {
+                      final parts = lenSimple.split(':');
+                      if (parts.length == 2) {
+                        durSecs = (int.tryParse(parts[0]) ?? 0) * 60 + (int.tryParse(parts[1]) ?? 0);
+                      } else if (parts.length == 3) {
+                        durSecs = (int.tryParse(parts[0]) ?? 0) * 3600 + (int.tryParse(parts[1]) ?? 0) * 60 + (int.tryParse(parts[2]) ?? 0);
+                      }
                     }
+
+                    // Filter out shorts (<90s) and full movie jukeboxes (>540s)
+                    if (durSecs > 0 && (durSecs < 90 || durSecs > 540)) {
+                      continue;
+                    }
+
+                    final titleRun = (vid['title']?['runs'] as List?)?.firstOrNull?['text'] as String? ?? query;
+                    final channelRun = (vid['ownerText']?['runs'] as List?)?.firstOrNull?['text'] as String? ?? 'Artist';
+                    final thumbUrl = 'https://i.ytimg.com/vi/$vId/hqdefault.jpg';
+
+                    results.add(ResolvedYouTubeVideo(
+                      videoId: vId,
+                      watchUrl: 'https://www.youtube.com/watch?v=$vId',
+                      title: titleRun,
+                      channel: channelRun,
+                      durationSecs: durSecs,
+                      thumbnailUrl: thumbUrl,
+                    ));
+                    if (results.length >= limit) return results;
                   }
-
-                  // Filter out shorts (<90s) and full movie jukeboxes (>540s)
-                  if (durSecs > 0 && (durSecs < 90 || durSecs > 540)) {
-                    continue;
-                  }
-
-                  final titleRun = (vid['title']?['runs'] as List?)?.firstOrNull?['text'] as String? ?? query;
-                  final channelRun = (vid['ownerText']?['runs'] as List?)?.firstOrNull?['text'] as String? ?? 'Artist';
-                  final thumbUrl = 'https://i.ytimg.com/vi/$vId/hqdefault.jpg';
-
-                  return ResolvedYouTubeVideo(
-                    videoId: vId,
-                    watchUrl: 'https://www.youtube.com/watch?v=$vId',
-                    title: titleRun,
-                    channel: channelRun,
-                    durationSecs: durSecs,
-                    thumbnailUrl: thumbUrl,
-                  );
                 }
               }
             }
           }
         }
+      } catch (e) {
+        debugPrint('InnerTube pre-resolve attempt ${attempt + 1} exception: $e');
+        if (attempt == 0) {
+          await Future<void>.delayed(const Duration(milliseconds: 400));
+        }
       }
-    } catch (e) {
-      debugPrint('InnerTube pre-resolve exception: $e');
     }
+
+    if (results.isNotEmpty) return results;
 
     // 2. YoutubeExplode search fallback
     try {
@@ -255,21 +263,28 @@ class YouTubeService {
           if (dur > 0 && (dur < 90 || dur > 540)) {
             continue;
           }
-          return ResolvedYouTubeVideo(
+          if (!seenIds.add(v.id.value)) continue;
+          results.add(ResolvedYouTubeVideo(
             videoId: v.id.value,
             watchUrl: 'https://www.youtube.com/watch?v=${v.id.value}',
             title: v.title,
             channel: v.author,
             durationSecs: dur,
             thumbnailUrl: 'https://i.ytimg.com/vi/${v.id.value}/hqdefault.jpg',
-          );
+          ));
+          if (results.length >= limit) break;
         }
       } finally {
         ytClient.close();
       }
     } catch (_) {}
 
-    return null;
+    return results;
+  }
+
+  Future<ResolvedYouTubeVideo?> preResolveYouTubeVideo(String rawQuery) async {
+    final list = await preResolveYouTubeVideos(rawQuery, limit: 1);
+    return list.isNotEmpty ? list.first : null;
   }
   
   void Function(double progress, String statusText)? _activeNativeProgressCallback;
@@ -1196,103 +1211,125 @@ class YouTubeService {
 
     try {
       if (Platform.isAndroid) {
-        try {
-          reportProgress(0.08, 'Pre-resolving YouTube stream...');
-          final resolved = await preResolveYouTubeVideo(song.searchQuery);
-          final targetVideoId = resolved?.videoId ?? song.id;
-          final targetUrl = resolved?.watchUrl ?? (song.id.length == 11 ? 'https://www.youtube.com/watch?v=${song.id}' : song.searchQuery);
-          final resolvedThumb = resolved?.thumbnailUrl ?? song.bannerUrl ?? 'https://i.ytimg.com/vi/$targetVideoId/hqdefault.jpg';
+        reportProgress(0.08, 'Pre-resolving YouTube streams...');
+        final candidates = await preResolveYouTubeVideos(song.searchQuery, limit: 3);
+        final attempts = candidates.isNotEmpty
+            ? candidates
+            : [
+                ResolvedYouTubeVideo(
+                  videoId: song.id,
+                  watchUrl: song.id.length == 11 ? 'https://www.youtube.com/watch?v=${song.id}' : song.searchQuery,
+                  title: song.title,
+                  channel: song.subtitle,
+                  durationSecs: 240,
+                  thumbnailUrl: song.bannerUrl ?? 'https://i.ytimg.com/vi/${song.id}/hqdefault.jpg',
+                ),
+              ];
 
-          _activeNativeVideoId = targetVideoId;
-          _activeNativeProgressCallback = reportProgress;
+        for (int i = 0; i < attempts.length; i++) {
+          final candidate = attempts[i];
+          final attemptProcId = '${procId}_c$i';
+          final targetVideoId = candidate.videoId;
+          final targetUrl = candidate.watchUrl;
+          final resolvedThumb = candidate.thumbnailUrl.isNotEmpty
+              ? candidate.thumbnailUrl
+              : (song.bannerUrl ?? 'https://i.ytimg.com/vi/$targetVideoId/hqdefault.jpg');
 
-          reportProgress(0.15, 'Starting native audio stream...');
+          try {
+            _activeNativeVideoId = targetVideoId;
+            _activeNativeProgressCallback = reportProgress;
 
-          final res = await _nativeYtDlp.invokeMapMethod<String, dynamic>('downloadMp3', {
-            'processId': procId,
-            'videoId': targetVideoId,
-            'title': song.cleanTitle,
-            'outputFileName': song.outputFileName,
-            'url': targetUrl,
-            'outputDir': musicDir.path,
-            'convertToMp3': false,
-            'fastMode': true,
-            'matchFilter': 'duration > 90 & duration < 540',
-            'embedMetadata': false,
-          }).timeout(const Duration(seconds: 90));
-
-          if (res != null && res['success'] == true) {
-            final filePath = res['filePath'] as String;
-            final nativeDur = (res['durationSecs'] as num?)?.toInt() ?? (resolved?.durationSecs ?? 240);
-            final file = File(filePath);
-            final fileExists = await file.exists();
-            final fileLen = fileExists ? await file.length() : 0;
-
-            reportProgress(0.95, 'Saving cover & metadata...');
-
-            String? localCover;
-            try {
-              localCover = await storage.cacheCoverImageLocally(song.id, resolvedThumb);
-            } catch (coverErr) {
-              debugPrint('Cover cache skipped (song already downloaded): $coverErr');
-            }
-            try {
-              await storage.saveLibraryMetadataEntry(song.id, {
-                'id': song.id,
-                'title': song.title,
-                'movie': song.movie,
-                'composer': song.composer,
-                'singers': song.singers,
-                'year': song.year,
-                'decade': song.decade,
-                'mood': song.mood,
-                'language': song.language,
-                'bannerUrl': resolvedThumb,
-                'localCoverPath': localCover,
-              });
-            } catch (metaErr) {
-              debugPrint('Metadata save skipped (song already downloaded): $metaErr');
-            }
-
-            reportProgress(0.98, '98%');
-
-            final track = Track(
-              id: song.id,
-              title: song.title,
-              artist: song.subtitle,
-              filePath: file.path,
-              durationSecs: nativeDur > 0 ? nativeDur : 240,
-              fileSize: fileLen,
-              thumbnailUrl: localCover ?? resolvedThumb,
-              description: '${song.movie} (${song.year}) • Composer: ${song.composer} • Mood: ${song.mood}',
+            reportProgress(
+              0.12 + i * 0.02,
+              i == 0 ? 'Starting native audio stream...' : 'Trying alternate upload (${i + 1}/${attempts.length})...',
             );
 
-            await storage.addTrack(track);
-            try {
-              await TasteProfiler.instance.recordDownload(song);
-            } catch (profErr) {
-              debugPrint('TasteProfiler update skipped (song already downloaded): $profErr');
+            final res = await _nativeYtDlp.invokeMapMethod<String, dynamic>('downloadMp3', {
+              'processId': attemptProcId,
+              'videoId': targetVideoId,
+              'title': song.cleanTitle,
+              'outputFileName': song.outputFileName,
+              'url': targetUrl,
+              'outputDir': musicDir.path,
+              'convertToMp3': false,
+              'fastMode': true,
+              'matchFilter': 'duration > 90 & duration < 540',
+              'embedMetadata': false,
+            }).timeout(const Duration(seconds: 60));
+
+            if (res != null && res['success'] == true) {
+              final filePath = res['filePath'] as String;
+              final nativeDur = (res['durationSecs'] as num?)?.toInt() ?? candidate.durationSecs;
+              final file = File(filePath);
+              final fileExists = await file.exists();
+              final fileLen = fileExists ? await file.length() : 0;
+
+              reportProgress(0.95, 'Saving cover & metadata...');
+
+              String? localCover;
+              try {
+                localCover = await storage.cacheCoverImageLocally(song.id, resolvedThumb);
+              } catch (coverErr) {
+                debugPrint('Cover cache skipped (song already downloaded): $coverErr');
+              }
+              try {
+                await storage.saveLibraryMetadataEntry(song.id, {
+                  'id': song.id,
+                  'title': song.title,
+                  'movie': song.movie,
+                  'composer': song.composer,
+                  'singers': song.singers,
+                  'year': song.year,
+                  'decade': song.decade,
+                  'mood': song.mood,
+                  'language': song.language,
+                  'bannerUrl': resolvedThumb,
+                  'localCoverPath': localCover,
+                });
+              } catch (metaErr) {
+                debugPrint('Metadata save skipped (song already downloaded): $metaErr');
+              }
+
+              reportProgress(0.98, '98%');
+
+              final track = Track(
+                id: song.id,
+                title: song.title,
+                artist: song.subtitle,
+                filePath: file.path,
+                durationSecs: nativeDur > 0 ? nativeDur : 240,
+                fileSize: fileLen,
+                thumbnailUrl: localCover ?? resolvedThumb,
+                description: '${song.movie} (${song.year}) • Composer: ${song.composer} • Mood: ${song.mood}',
+              );
+
+              await storage.addTrack(track);
+              try {
+                await TasteProfiler.instance.recordDownload(song);
+              } catch (profErr) {
+                debugPrint('TasteProfiler update skipped (song already downloaded): $profErr');
+              }
+
+              reportProgress(1.0, '100%');
+              _emitDownloadProgress(DownloadProgressEvent(
+                songId: song.id,
+                title: '${song.title} - ${song.movie}',
+                progress: 1.0,
+                statusText: 'Saved',
+                isCompleted: true,
+              ));
+
+              return track;
             }
-
-            reportProgress(1.0, '100%');
-            _emitDownloadProgress(DownloadProgressEvent(
-              songId: song.id,
-              title: '${song.title} - ${song.movie}',
-              progress: 1.0,
-              statusText: 'Saved',
-              isCompleted: true,
-            ));
-
-            return track;
+          } on TimeoutException catch (nativeErr) {
+            debugPrint('Candidate ${i + 1}/${attempts.length} timed out: $nativeErr -> Killing $attemptProcId');
+            await killProcess(attemptProcId);
+          } catch (nativeErr) {
+            debugPrint('Candidate ${i + 1}/${attempts.length} failed: $nativeErr');
+          } finally {
+            _activeNativeVideoId = null;
+            _activeNativeProgressCallback = null;
           }
-        } on TimeoutException catch (nativeErr) {
-          debugPrint('Native yt-dlp timed out: $nativeErr -> Killing orphaned process $procId');
-          await killProcess(procId);
-        } catch (nativeErr) {
-          debugPrint('Native yt-dlp error: $nativeErr -> Falling back to pure audio stream pipeline');
-        } finally {
-          _activeNativeVideoId = null;
-          _activeNativeProgressCallback = null;
         }
       }
 

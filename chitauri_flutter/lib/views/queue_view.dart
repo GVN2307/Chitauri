@@ -28,88 +28,76 @@ class _QueueViewState extends State<QueueView> {
     final completed = widget.tasks.where((t) => t.status == DownloadStatus.completed).toList();
     final failed = widget.tasks.where((t) => t.status == DownloadStatus.failed || t.status == DownloadStatus.cancelled).toList();
 
-    return SingleChildScrollView(
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          // Download Manager Stats Card
-          Container(
-            padding: const EdgeInsets.all(16),
-            decoration: BoxDecoration(
-              color: PulseColors.surfaceContainer,
-              borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: const Color(0x1AFFFFFF)),
-            ),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceAround,
+    return CustomScrollView(
+      slivers: [
+        SliverPadding(
+          padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
+          sliver: SliverToBoxAdapter(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                _buildStatItem('DOWNLOADING', active.length.toString(), PulseColors.primaryMint),
-                Container(width: 1, height: 32, color: const Color(0x1AFFFFFF)),
-                _buildStatItem('IN QUEUE', queued.length.toString(), PulseColors.textWhite),
-                Container(width: 1, height: 32, color: const Color(0x1AFFFFFF)),
-                _buildStatItem('COMPLETED', completed.length.toString(), PulseColors.primaryMintBright),
+                // Download Manager Stats Card
+                Container(
+                  padding: const EdgeInsets.all(16),
+                  decoration: BoxDecoration(
+                    color: PulseColors.surfaceContainer,
+                    borderRadius: BorderRadius.circular(16),
+                    border: Border.all(color: const Color(0x1AFFFFFF)),
+                  ),
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceAround,
+                    children: [
+                      _buildStatItem('DOWNLOADING', active.length.toString(), PulseColors.primaryMint),
+                      Container(width: 1, height: 32, color: const Color(0x1AFFFFFF)),
+                      _buildStatItem('IN QUEUE', queued.length.toString(), PulseColors.textWhite),
+                      Container(width: 1, height: 32, color: const Color(0x1AFFFFFF)),
+                      _buildStatItem('COMPLETED', completed.length.toString(), PulseColors.primaryMintBright),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 20),
+                if (active.isNotEmpty) ...[
+                  const Row(
+                    children: [
+                      Icon(Icons.downloading, color: PulseColors.primaryMint, size: 20),
+                      SizedBox(width: 8),
+                      Text(
+                        'ACTIVE DOWNLOAD',
+                        style: TextStyle(
+                          color: PulseColors.primaryMint,
+                          fontSize: 12,
+                          fontWeight: FontWeight.bold,
+                          letterSpacing: 1.2,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 10),
+                ],
               ],
             ),
           ),
-          const SizedBox(height: 20),
-
-          // Active Download Section
-          if (active.isNotEmpty) ...[
-            const Row(
-              children: [
-                Icon(Icons.downloading, color: PulseColors.primaryMint, size: 20),
-                SizedBox(width: 8),
-                Text(
-                  'ACTIVE DOWNLOAD',
-                  style: TextStyle(
-                    color: PulseColors.primaryMint,
-                    fontSize: 12,
-                    fontWeight: FontWeight.bold,
-                    letterSpacing: 1.2,
-                  ),
-                ),
-              ],
+        ),
+        if (active.isNotEmpty)
+          SliverPadding(
+            padding: const EdgeInsets.symmetric(horizontal: 16),
+            sliver: SliverList.builder(
+              itemCount: active.length,
+              itemBuilder: (ctx, i) => _buildActiveTaskCard(active[i]),
             ),
-            const SizedBox(height: 10),
-            ...active.map((task) => _buildActiveTaskCard(task)),
-            const SizedBox(height: 20),
-          ],
-
-          // Queued Downloads Section (Multiple concurrent downloads)
-          if (queued.isNotEmpty) ...[
-            const Row(
-              children: [
-                Icon(Icons.queue_music, color: PulseColors.textMuted, size: 20),
-                SizedBox(width: 8),
-                Text(
-                  'WAITING IN QUEUE (FIFO)',
-                  style: TextStyle(
-                    color: PulseColors.textMuted,
-                    fontSize: 12,
-                    fontWeight: FontWeight.bold,
-                    letterSpacing: 1.2,
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 10),
-            ...queued.asMap().entries.map((entry) => _buildQueuedTaskCard(entry.value, position: entry.key + 1)),
-            const SizedBox(height: 20),
-          ],
-
-          // Completed Downloads Section
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Row(
+          ),
+        if (queued.isNotEmpty)
+          const SliverPadding(
+            padding: EdgeInsets.fromLTRB(16, 20, 16, 10),
+            sliver: SliverToBoxAdapter(
+              child: Row(
                 children: [
-                  const Icon(Icons.check_circle_outline, color: PulseColors.primaryMint, size: 20),
-                  const SizedBox(width: 8),
+                  Icon(Icons.queue_music, color: PulseColors.textMuted, size: 20),
+                  SizedBox(width: 8),
                   Text(
-                    'COMPLETED (${completed.length})',
-                    style: const TextStyle(
-                      color: PulseColors.textWhite,
+                    'WAITING IN QUEUE (FIFO)',
+                    style: TextStyle(
+                      color: PulseColors.textMuted,
                       fontSize: 12,
                       fontWeight: FontWeight.bold,
                       letterSpacing: 1.2,
@@ -117,19 +105,51 @@ class _QueueViewState extends State<QueueView> {
                   ),
                 ],
               ),
-              if (completed.isNotEmpty)
-                TextButton(
-                  onPressed: widget.onClearCompleted,
-                  child: const Text('Clear Finished', style: TextStyle(color: PulseColors.textMuted, fontSize: 12)),
-                ),
-            ],
+            ),
           ),
-          const SizedBox(height: 10),
-
-          if (completed.isEmpty && active.isEmpty && queued.isEmpty)
-            Center(
+        if (queued.isNotEmpty)
+          SliverPadding(
+            padding: const EdgeInsets.symmetric(horizontal: 16),
+            sliver: SliverList.builder(
+              itemCount: queued.length,
+              itemBuilder: (ctx, i) => _buildQueuedTaskCard(queued[i], position: i + 1),
+            ),
+          ),
+        SliverPadding(
+          padding: const EdgeInsets.fromLTRB(16, 20, 16, 10),
+          sliver: SliverToBoxAdapter(
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Row(
+                  children: [
+                    const Icon(Icons.check_circle_outline, color: PulseColors.primaryMint, size: 20),
+                    const SizedBox(width: 8),
+                    Text(
+                      'COMPLETED (${completed.length})',
+                      style: const TextStyle(
+                        color: PulseColors.textWhite,
+                        fontSize: 12,
+                        fontWeight: FontWeight.bold,
+                        letterSpacing: 1.2,
+                      ),
+                    ),
+                  ],
+                ),
+                if (completed.isNotEmpty)
+                  TextButton(
+                    onPressed: widget.onClearCompleted,
+                    child: const Text('Clear Finished', style: TextStyle(color: PulseColors.textMuted, fontSize: 12)),
+                  ),
+              ],
+            ),
+          ),
+        ),
+        if (completed.isEmpty && active.isEmpty && queued.isEmpty)
+          SliverToBoxAdapter(
+            child: Center(
               child: Padding(
-                padding: const EdgeInsets.symmetric(vertical: 40),
+                padding: const EdgeInsets.symmetric(vertical: 40, horizontal: 16),
                 child: Column(
                   children: [
                     Container(
@@ -154,22 +174,37 @@ class _QueueViewState extends State<QueueView> {
                   ],
                 ),
               ),
-            )
-          else
-            ...completed.map((task) => _buildCompletedTaskCard(task)),
-
-          // Cancelled / Failed Section
-          if (failed.isNotEmpty) ...[
-            const SizedBox(height: 20),
-            const Text(
-              'CANCELLED / FAILED',
-              style: TextStyle(color: Colors.redAccent, fontSize: 12, fontWeight: FontWeight.bold),
             ),
-            const SizedBox(height: 10),
-            ...failed.map((task) => _buildFailedTaskCard(task)),
-          ],
-        ],
-      ),
+          )
+        else if (completed.isNotEmpty)
+          SliverPadding(
+            padding: const EdgeInsets.symmetric(horizontal: 16),
+            sliver: SliverList.builder(
+              itemCount: completed.length,
+              itemBuilder: (ctx, i) => _buildCompletedTaskCard(completed[i]),
+            ),
+          ),
+        if (failed.isNotEmpty)
+          const SliverPadding(
+            padding: EdgeInsets.fromLTRB(16, 20, 16, 10),
+            sliver: SliverToBoxAdapter(
+              child: Text(
+                'CANCELLED / FAILED',
+                style: TextStyle(color: Colors.redAccent, fontSize: 12, fontWeight: FontWeight.bold),
+              ),
+            ),
+          ),
+        if (failed.isNotEmpty)
+          SliverPadding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
+            sliver: SliverList.builder(
+              itemCount: failed.length,
+              itemBuilder: (ctx, i) => _buildFailedTaskCard(failed[i]),
+            ),
+          )
+        else
+          const SliverToBoxAdapter(child: SizedBox(height: 24)),
+      ],
     );
   }
 

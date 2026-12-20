@@ -532,65 +532,100 @@ class _VinylPlayerSheetState extends State<VinylPlayerSheet> {
                                 ),
                               ],
                             ),
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Row(
-                                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                            child: StreamBuilder<List<Track>>(
+                              stream: player.queueStream,
+                              initialData: player.queue,
+                              builder: (context, queueSnap) {
+                                final qTracks = queueSnap.data ?? player.queue;
+                                return Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
-                                    const Row(
+                                    Row(
+                                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
                                       children: [
-                                        Icon(Icons.queue_music, color: PulseColors.primaryMint, size: 18),
-                                        SizedBox(width: 8),
+                                        const Row(
+                                          children: [
+                                            Icon(Icons.queue_music, color: PulseColors.primaryMint, size: 18),
+                                            SizedBox(width: 8),
+                                            Text(
+                                              'PLAYLIST QUEUE',
+                                              style: TextStyle(color: PulseColors.primaryMint, fontSize: 11, fontWeight: FontWeight.bold),
+                                            ),
+                                          ],
+                                        ),
                                         Text(
-                                          'PLAYLIST QUEUE',
-                                          style: TextStyle(color: PulseColors.primaryMint, fontSize: 11, fontWeight: FontWeight.bold),
+                                          '${qTracks.length} ${qTracks.length == 1 ? "Track" : "Tracks"} • Drag to reorder',
+                                          style: const TextStyle(color: PulseColors.textMuted, fontSize: 10.5),
                                         ),
                                       ],
                                     ),
-                                    Text(
-                                      '${player.queue.length} ${player.queue.length == 1 ? "Track" : "Tracks"}',
-                                      style: const TextStyle(color: PulseColors.textMuted, fontSize: 11),
+                                    const SizedBox(height: 8),
+                                    SizedBox(
+                                      height: qTracks.isEmpty ? 0 : (qTracks.length.clamp(1, 6) * 58.0),
+                                      child: ReorderableListView.builder(
+                                        buildDefaultDragHandles: false,
+                                        itemCount: qTracks.length,
+                                        onReorder: (oldIndex, newIndex) {
+                                          player.reorderQueue(oldIndex, newIndex);
+                                        },
+                                      itemBuilder: (context, index) {
+                                        final item = qTracks[index];
+                                        final isCurrent = item.id == track.id;
+                                        return ListTile(
+                                          key: ValueKey('queue_${item.id}'),
+                                          dense: true,
+                                          contentPadding: const EdgeInsets.symmetric(horizontal: 4, vertical: 0),
+                                          leading: ReorderableDragStartListener(
+                                            index: index,
+                                            child: Padding(
+                                              padding: const EdgeInsets.only(right: 4),
+                                              child: Icon(
+                                                Icons.drag_handle_rounded,
+                                                color: isCurrent ? PulseColors.primaryMint : PulseColors.textMuted,
+                                                size: 18,
+                                              ),
+                                            ),
+                                          ),
+                                          title: Text(
+                                            item.title,
+                                            maxLines: 1,
+                                            overflow: TextOverflow.ellipsis,
+                                            style: TextStyle(
+                                              color: isCurrent ? PulseColors.primaryMint : PulseColors.textWhite,
+                                              fontSize: 12.5,
+                                              fontWeight: isCurrent ? FontWeight.bold : FontWeight.normal,
+                                            ),
+                                          ),
+                                          subtitle: Text(
+                                            item.artist,
+                                            maxLines: 1,
+                                            overflow: TextOverflow.ellipsis,
+                                            style: const TextStyle(color: PulseColors.textMuted, fontSize: 10.5),
+                                          ),
+                                          trailing: Row(
+                                            mainAxisSize: MainAxisSize.min,
+                                            children: [
+                                              if (isCurrent)
+                                                const Padding(
+                                                  padding: EdgeInsets.only(right: 6),
+                                                  child: Icon(Icons.play_arrow, color: PulseColors.primaryMint, size: 16),
+                                                ),
+                                              Text(
+                                                item.durationFormatted,
+                                                style: const TextStyle(color: PulseColors.textMuted, fontSize: 11),
+                                              ),
+                                            ],
+                                          ),
+                                          onTap: () {
+                                            player.playTrack(item, qTracks);
+                                          },
+                                        );
+                                      },
+                                    ),
                                     ),
                                   ],
-                                ),
-                                const SizedBox(height: 8),
-                                ...player.queue.map((item) {
-                                  final isCurrent = item.id == track.id;
-                                  return ListTile(
-                                    dense: true,
-                                    contentPadding: const EdgeInsets.symmetric(horizontal: 4, vertical: 0),
-                                    leading: Icon(
-                                      isCurrent ? Icons.play_arrow : Icons.music_note,
-                                      color: isCurrent ? PulseColors.primaryMint : PulseColors.textMuted,
-                                      size: 18,
-                                    ),
-                                    title: Text(
-                                      item.title,
-                                      maxLines: 1,
-                                      overflow: TextOverflow.ellipsis,
-                                      style: TextStyle(
-                                        color: isCurrent ? PulseColors.primaryMint : PulseColors.textWhite,
-                                        fontSize: 12.5,
-                                        fontWeight: isCurrent ? FontWeight.bold : FontWeight.normal,
-                                      ),
-                                    ),
-                                    subtitle: Text(
-                                      item.artist,
-                                      maxLines: 1,
-                                      overflow: TextOverflow.ellipsis,
-                                      style: const TextStyle(color: PulseColors.textMuted, fontSize: 10.5),
-                                    ),
-                                    trailing: Text(
-                                      item.durationFormatted,
-                                      style: const TextStyle(color: PulseColors.textMuted, fontSize: 11),
-                                    ),
-                                    onTap: () {
-                                      player.playTrack(item, player.queue);
-                                    },
-                                  );
-                                }),
-                              ],
+                                );
+                              },
                             ),
                           ),
                           const SizedBox(height: 20),

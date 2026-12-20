@@ -78,6 +78,7 @@ class _MainScreenState extends State<MainScreen> {
   WebViewController? _webViewController;
   DateTime? _lastBackPressTime;
   bool _isDownloading = false;
+  int _activeQueueRunId = 0;
   int _lastProgressUpdateMs = 0;
 
   @override
@@ -205,83 +206,100 @@ class _MainScreenState extends State<MainScreen> {
 
     if (nextTask == null) return;
 
+    // Claim the queue lock synchronously BEFORE any await so rapid taps can never
+    // launch two overlapping queue runners or tangle progress callbacks.
+    _isDownloading = true;
+    final runId = ++_activeQueueRunId;
+    final currentTask = nextTask;
+
     // Ask once if the user wants to sign in to YouTube so downloads use cookies;
-    // if skipped, yt-dlp runs with the bundled QuickJS fallback.
+    // if skipped, downloads use native NewPipeExtractor + yt-dlp fallback.
     if (mounted) {
       await YouTubeLoginSheet.askAndSignInIfWanted(context);
     }
 
-    _isDownloading = true;
+    // If this task was cancelled while waiting on the dialog, release cleanly and advance.
+    if (currentTask.status == DownloadStatus.cancelled || runId != _activeQueueRunId) {
+      if (runId == _activeQueueRunId) {
+        _isDownloading = false;
+        _processDownloadQueue();
+      }
+      return;
+    }
+
     setState(() {
-      nextTask!.status = DownloadStatus.downloading;
-      if (nextTask.progress == 0.0) {
-        nextTask.statusText = '0%';
+      currentTask.status = DownloadStatus.downloading;
+      if (currentTask.progress == 0.0) {
+        currentTask.statusText = '0%';
       }
     });
 
     try {
       Track downloadedTrack;
-      if (nextTask.songItem != null) {
+      if (currentTask.songItem != null) {
         downloadedTrack = await YouTubeService.instance.downloadTeluguRecommendation(
-          nextTask.songItem!,
+          currentTask.songItem!,
           onProgress: (p, statusText) {
-            if (nextTask!.status == DownloadStatus.cancelled) return;
-            nextTask.progress = p;
-            nextTask.statusText = statusText;
+            if (currentTask.status == DownloadStatus.cancelled || runId != _activeQueueRunId) return;
+            currentTask.progress = p;
+            currentTask.statusText = statusText;
             final now = DateTime.now().millisecondsSinceEpoch;
-            if (mounted && (now - _lastProgressUpdateMs > 120 || p >= 1.0)) {
-              _lastProgressUpdateMs = now;
-              setState(() {});
-            }
-          },
-        );
-      } else {
-        downloadedTrack = await YouTubeService.instance.downloadAudio(
-          nextTask.videoId,
-          pid: nextTask.pid,
-          processId: nextTask.processIdentifier,
-          title: nextTask.title,
-          channel: nextTask.channel,
-          onMetadataResolved: (resolvedTitle, resolvedArtist) {
-            if (nextTask!.status != DownloadStatus.cancelled) {
-              nextTask.title = resolvedTitle;
-              nextTask.channel = resolvedArtist;
-              if (mounted) setState(() {});
-            }
-          },
-          onProgress: (p, statusText) {
-            if (nextTask!.status == DownloadStatus.cancelled) return;
-            nextTask.progress = p;
-            nextTask.statusText = statusText;
-            final now = DateTime.now().millisecondsSinceEpoch;
-            if (mounted && (now - _lastProgressUpdateMs > 120 || p >= 1.0)) {
+            if (mounted && (now - _lastProgressUpdateMs > 300 || p >= 1.0)) {
               _lastProgressUpdateMs = now;
               setState(() {});
             }
           },
         ).timeout(
-          const Duration(minutes: 4),
-          onTimeout: () => throw TimeoutException('Download exceeded maximum safety timeout (4 minutes)'),
+          const Duration(minutes: 2),
+          onTimeout: () => throw TimeoutException('Download exceeded safety timeout (2 minutes)'),
+        );
+      } else {
+        downloadedTrack = await YouTubeService.instance.downloadAudio(
+          currentTask.videoId,
+          pid: currentTask.pid,
+          processId: currentTask.processIdentifier,
+          title: currentTask.title,
+          channel: currentTask.channel,
+          onMetadataResolved: (resolvedTitle, resolvedArtist) {
+            if (currentTask.status != DownloadStatus.cancelled && runId == _activeQueueRunId) {
+              currentTask.title = resolvedTitle;
+              currentTask.channel = resolvedArtist;
+              if (mounted) setState(() {});
+            }
+          },
+          onProgress: (p, statusText) {
+            if (currentTask.status == DownloadStatus.cancelled || runId != _activeQueueRunId) return;
+            currentTask.progress = p;
+            currentTask.statusText = statusText;
+            final now = DateTime.now().millisecondsSinceEpoch;
+            if (mounted && (now - _lastProgressUpdateMs > 300 || p >= 1.0)) {
+              _lastProgressUpdateMs = now;
+              setState(() {});
+            }
+          },
+        ).timeout(
+          const Duration(minutes: 2),
+          onTimeout: () => throw TimeoutException('Download exceeded safety timeout (2 minutes)'),
         );
       }
 
-      if (nextTask.status != DownloadStatus.cancelled) {
-        nextTask.title = downloadedTrack.title;
-        nextTask.channel = downloadedTrack.artist;
-        nextTask.status = DownloadStatus.completed;
-        nextTask.statusText = '100%';
-        nextTask.progress = 1.0;
+      if (currentTask.status != DownloadStatus.cancelled && runId == _activeQueueRunId) {
+        currentTask.title = downloadedTrack.title;
+        currentTask.channel = downloadedTrack.artist;
+        currentTask.status = DownloadStatus.completed;
+        currentTask.statusText = '100%';
+        currentTask.progress = 1.0;
         if (mounted) setState(() {});
         await _loadTracks();
       }
     } catch (err) {
-      if (nextTask.status != DownloadStatus.cancelled) {
-        nextTask.status = DownloadStatus.failed;
-        nextTask.statusText = 'Failed';
-        nextTask.errorMessage = err.toString();
+      if (currentTask.status != DownloadStatus.cancelled && runId == _activeQueueRunId) {
+        currentTask.status = DownloadStatus.failed;
+        currentTask.statusText = 'Failed';
+        currentTask.errorMessage = err.toString();
         if (mounted) {
           setState(() {});
-          final failedTask = nextTask;
+          final failedTask = currentTask;
           final loggedIn = await YouTubeService.instance.isLoggedInToYouTube();
           if (mounted && !loggedIn) {
             ScaffoldMessenger.of(context).showSnackBar(
@@ -305,8 +323,10 @@ class _MainScreenState extends State<MainScreen> {
         }
       }
     } finally {
-      _isDownloading = false;
-      _processDownloadQueue(); // Process next queued song in FIFO order
+      if (runId == _activeQueueRunId) {
+        _isDownloading = false;
+        _processDownloadQueue(); // Always advance cleanly to the next queued song
+      }
     }
   }
 
@@ -316,13 +336,15 @@ class _MainScreenState extends State<MainScreen> {
     final task = _downloadTasks[idx];
 
     if (task.status == DownloadStatus.downloading) {
-      await YouTubeService.instance.killProcess(task.processIdentifier);
+      // Invalidate the current run token so the killed task's finally cannot race
+      _activeQueueRunId++;
       if (mounted) {
         setState(() {
           task.status = DownloadStatus.cancelled;
           task.statusText = 'Cancelled';
         });
       }
+      await YouTubeService.instance.killProcess(task.processIdentifier);
       _isDownloading = false;
       _processDownloadQueue();
     } else if (task.status == DownloadStatus.queued) {
