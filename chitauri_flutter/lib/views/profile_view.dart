@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../models/track.dart';
 import '../services/storage_service.dart';
+import '../services/youtube_service.dart';
 import '../theme/pulse_theme.dart';
 import '../widgets/language_onboarding_dialog.dart';
+import '../widgets/youtube_login_sheet.dart';
 
 class ProfileView extends StatefulWidget {
   final List<Track> tracks;
@@ -21,6 +23,7 @@ class _ProfileViewState extends State<ProfileView> {
   String _userName = 'Music Lover';
   String _favoriteGenre = 'Pop & Acoustic';
   List<String> _selectedLanguages = ['telugu'];
+  bool _isYouTubeSignedIn = false;
 
   int get _trackCount => widget.tracks.length;
   int get _totalBytes => widget.tracks.fold<int>(0, (sum, t) => sum + (t.fileSize > 0 ? t.fileSize : 0));
@@ -36,12 +39,14 @@ class _ProfileViewState extends State<ProfileView> {
     final name = prefs.getString('user_profile_name') ?? 'Music Lover';
     final genre = prefs.getString('user_favorite_genre') ?? 'All Genres';
     final langs = prefs.getStringList('selected_user_languages') ?? ['telugu'];
+    final ytSignedIn = await YouTubeService.instance.isLoggedInToYouTube();
 
     if (mounted) {
       setState(() {
         _userName = name;
         _favoriteGenre = genre;
         _selectedLanguages = langs;
+        _isYouTubeSignedIn = ytSignedIn;
       });
     }
   }
@@ -503,6 +508,47 @@ class _ProfileViewState extends State<ProfileView> {
                       setState(() {
                         _selectedLanguages = chosen;
                       });
+                    }
+                  },
+                ),
+                const Divider(color: Color(0x1AFFFFFF), height: 1),
+                ListTile(
+                  leading: Icon(
+                    _isYouTubeSignedIn ? Icons.verified_user_outlined : Icons.login_rounded,
+                    color: PulseColors.primaryMint,
+                  ),
+                  title: const Text('YouTube Account', style: TextStyle(color: PulseColors.textWhite, fontSize: 14)),
+                  subtitle: Text(
+                    _isYouTubeSignedIn
+                        ? 'Signed in • Using local cookies for downloads'
+                        : 'Optional • Using QuickJS yt-dlp fallback',
+                    style: const TextStyle(color: PulseColors.textMuted, fontSize: 12),
+                  ),
+                  trailing: Text(
+                    _isYouTubeSignedIn ? 'Sign Out' : 'Sign In',
+                    style: const TextStyle(
+                      color: PulseColors.primaryMint,
+                      fontSize: 12,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  onTap: () async {
+                    if (_isYouTubeSignedIn) {
+                      final messenger = ScaffoldMessenger.of(context);
+                      await YouTubeService.instance.clearYouTubeCookies();
+                      if (!mounted) return;
+                      setState(() => _isYouTubeSignedIn = false);
+                      messenger.showSnackBar(
+                        const SnackBar(
+                          content: Text('Signed out. Downloads will use QuickJS yt-dlp fallback.'),
+                          behavior: SnackBarBehavior.floating,
+                        ),
+                      );
+                    } else {
+                      final signedIn = await YouTubeLoginSheet.openLoginWebView(context);
+                      if (signedIn && mounted) {
+                        setState(() => _isYouTubeSignedIn = true);
+                      }
                     }
                   },
                 ),

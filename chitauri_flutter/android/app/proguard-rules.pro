@@ -11,6 +11,10 @@
 -keep class com.fasterxml.jackson.** { *; }
 -keep interface com.fasterxml.jackson.** { *; }
 -keep class io.github.junkfood02.** { *; }
+-keep class org.schabi.newpipe.** { *; }
+-keep interface org.schabi.newpipe.** { *; }
+-keep class org.mozilla.javascript.** { *; }
+-keep class org.jsoup.** { *; }
 -keepattributes *Annotation*,EnclosingMethod,Signature,InnerClasses
 -dontwarn com.google.android.play.core.**
 -dontwarn org.apache.commons.compress.**
@@ -19,3 +23,8 @@
 -dontwarn com.fasterxml.jackson.**
 -dontwarn io.github.junkfood02.**
 -dontwarn kotlinx.coroutines.**
+-dontwarn org.schabi.newpipe.**
+-dontwarn org.mozilla.javascript.**
+-dontwarn org.jsoup.**
+-dontwarn javax.annotation.**
+-dontwarn org.slf4j.**

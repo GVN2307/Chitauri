@@ -19,6 +19,7 @@ import 'widgets/glassmorphic_update_dialog.dart';
 import 'widgets/language_onboarding_dialog.dart';
 import 'widgets/mini_player.dart';
 import 'widgets/vinyl_player_sheet.dart';
+import 'widgets/youtube_login_sheet.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -204,6 +205,12 @@ class _MainScreenState extends State<MainScreen> {
 
     if (nextTask == null) return;
 
+    // Ask once if the user wants to sign in to YouTube so downloads use cookies;
+    // if skipped, yt-dlp runs with the bundled QuickJS fallback.
+    if (mounted) {
+      await YouTubeLoginSheet.askAndSignInIfWanted(context);
+    }
+
     _isDownloading = true;
     setState(() {
       nextTask!.status = DownloadStatus.downloading;
@@ -272,7 +279,30 @@ class _MainScreenState extends State<MainScreen> {
         nextTask.status = DownloadStatus.failed;
         nextTask.statusText = 'Failed';
         nextTask.errorMessage = err.toString();
-        if (mounted) setState(() {});
+        if (mounted) {
+          setState(() {});
+          final failedTask = nextTask;
+          final loggedIn = await YouTubeService.instance.isLoggedInToYouTube();
+          if (mounted && !loggedIn) {
+            ScaffoldMessenger.of(context).showSnackBar(
+              SnackBar(
+                content: const Text('Download failed. Sign in to YouTube to bypass blocks?'),
+                behavior: SnackBarBehavior.floating,
+                duration: const Duration(seconds: 6),
+                action: SnackBarAction(
+                  label: 'Sign In',
+                  textColor: PulseColors.primaryMint,
+                  onPressed: () async {
+                    final signedIn = await YouTubeLoginSheet.openLoginWebView(context);
+                    if (signedIn && mounted) {
+                      _startDownload(failedTask);
+                    }
+                  },
+                ),
+              ),
+            );
+          }
+        }
       }
     } finally {
       _isDownloading = false;

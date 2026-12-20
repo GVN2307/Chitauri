@@ -79,7 +79,40 @@ class YouTubeService {
       'Mozilla/5.0 (Linux; Android 14; Pixel 8 Pro Build/UD1A.230803.041) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36';
 
   String? _cachedCookies;
-  bool isFastMode = false;
+  bool isFastMode = true;
+
+  void invalidateCookieCache() {
+    _cachedCookies = null;
+  }
+
+  Future<bool> isLoggedInToYouTube() async {
+    if (!Platform.isAndroid) return false;
+    try {
+      final res = await _nativeYtDlp.invokeMethod<bool>('hasYoutubeAuthCookies');
+      return res ?? false;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  Future<bool> syncCookiesToNative() async {
+    if (!Platform.isAndroid) return false;
+    try {
+      final path = await _nativeYtDlp.invokeMethod<String>('writeYoutubeCookiesFile');
+      _cachedCookies = null;
+      return path != null && path.isNotEmpty;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  Future<void> clearYouTubeCookies() async {
+    _cachedCookies = null;
+    if (!Platform.isAndroid) return;
+    try {
+      await _nativeYtDlp.invokeMethod<bool>('clearYoutubeCookies');
+    } catch (_) {}
+  }
 
   Future<String> getSessionCookies([String? videoId]) async {
     if (_cachedCookies != null && _cachedCookies!.isNotEmpty) {
@@ -733,6 +766,7 @@ class YouTubeService {
     String? processId,
     String? title,
     String? channel,
+    bool skipNativeYtDlp = false,
     void Function(String title, String artist)? onMetadataResolved,
     required void Function(double progress, String statusText) onProgress,
   }) async {
@@ -886,9 +920,9 @@ class YouTubeService {
 
       // =========================================================================
       // METHOD 1 (FIRST): Native yt-dlp Audio Engine (Ultra-Fast 4–7s Native Stream)
-      // Executes immediately on Android with 4 concurrent fragments & zero re-encoding
+      // Uses WebView cookies.txt when signed in + bundled QuickJS runtime fallback
       // =========================================================================
-      if (Platform.isAndroid) {
+      if (Platform.isAndroid && !skipNativeYtDlp) {
         try {
           _activeNativeVideoId = videoId;
           _activeNativeProgressCallback = reportProgress;
@@ -901,7 +935,7 @@ class YouTubeService {
             'outputDir': musicDir.path,
             'convertToMp3': !isFastMode,
             'fastMode': isFastMode,
-          }).timeout(const Duration(seconds: 120));
+          }).timeout(const Duration(seconds: 60));
 
           if (res1 != null && res1['success'] == true) {
             final filePath = res1['filePath'] as String;
@@ -912,6 +946,9 @@ class YouTubeService {
             final track = await verifyAndRegister(filePath, isFastMode ? 'Fast Native M4A' : 'FFmpeg MP3');
             if (track != null) return track;
           }
+        } on TimeoutException catch (e1) {
+          debugPrint('Method 1 (Native yt-dlp) timed out: $e1 -> Killing orphaned process $procId');
+          await killProcess(procId);
         } catch (e1) {
           debugPrint('Method 1 (Native yt-dlp) error: $e1 -> Trying Method 2 (Direct Stream Fallback)');
         } finally {
@@ -958,7 +995,7 @@ class YouTubeService {
           reportProgress(0.20, '20%');
           final stream = localYt.videos.streamsClient.get(streamInfo);
           final timedStream = stream.timeout(
-            const Duration(seconds: 25),
+            const Duration(seconds: 15),
             onTimeout: (sink) => sink.addError(TimeoutException('Stream stalled')),
           );
 
@@ -981,7 +1018,7 @@ class YouTubeService {
                 }
               }
               await sink!.flush();
-            }).timeout(const Duration(seconds: 18));
+            }).timeout(const Duration(seconds: 90));
           } finally {
             await sink?.close();
           }
@@ -1049,8 +1086,12 @@ class YouTubeService {
         try {
           sink = tempDownloading2.openWrite();
           int lastProgressUpdate = DateTime.now().millisecondsSinceEpoch;
+          final deadline = DateTime.now().add(const Duration(seconds: 90));
 
           while (downloaded < totalBytes) {
+            if (DateTime.now().isAfter(deadline)) {
+              throw TimeoutException('Range download exceeded 90s limit');
+            }
             final end = (downloaded + chunkSize - 1) < totalBytes
                 ? (downloaded + chunkSize - 1)
                 : (totalBytes - 1);
@@ -1063,10 +1104,14 @@ class YouTubeService {
 
             final resp = await req.close().timeout(const Duration(seconds: 10));
             if (resp.statusCode != 200 && resp.statusCode != 206) {
-              break;
+              throw HttpException('Unexpected HTTP ${resp.statusCode} during chunk download');
             }
 
-            await for (final chunk in resp) {
+            final timedResp = resp.timeout(
+              const Duration(seconds: 15),
+              onTimeout: (s) => s.addError(TimeoutException('Chunk stream stalled')),
+            );
+            await for (final chunk in timedResp) {
               sink.add(chunk);
               downloaded += chunk.length;
             }
@@ -1173,30 +1218,41 @@ class YouTubeService {
             'convertToMp3': false,
             'fastMode': true,
             'matchFilter': 'duration > 90 & duration < 540',
-            'embedMetadata': true,
-          }).timeout(const Duration(seconds: 180));
+            'embedMetadata': false,
+          }).timeout(const Duration(seconds: 90));
 
           if (res != null && res['success'] == true) {
             final filePath = res['filePath'] as String;
             final nativeDur = (res['durationSecs'] as num?)?.toInt() ?? (resolved?.durationSecs ?? 240);
             final file = File(filePath);
+            final fileExists = await file.exists();
+            final fileLen = fileExists ? await file.length() : 0;
 
             reportProgress(0.95, 'Saving cover & metadata...');
 
-            final localCover = await storage.cacheCoverImageLocally(song.id, resolvedThumb);
-            await storage.saveLibraryMetadataEntry(song.id, {
-              'id': song.id,
-              'title': song.title,
-              'movie': song.movie,
-              'composer': song.composer,
-              'singers': song.singers,
-              'year': song.year,
-              'decade': song.decade,
-              'mood': song.mood,
-              'language': song.language,
-              'bannerUrl': resolvedThumb,
-              'localCoverPath': localCover,
-            });
+            String? localCover;
+            try {
+              localCover = await storage.cacheCoverImageLocally(song.id, resolvedThumb);
+            } catch (coverErr) {
+              debugPrint('Cover cache skipped (song already downloaded): $coverErr');
+            }
+            try {
+              await storage.saveLibraryMetadataEntry(song.id, {
+                'id': song.id,
+                'title': song.title,
+                'movie': song.movie,
+                'composer': song.composer,
+                'singers': song.singers,
+                'year': song.year,
+                'decade': song.decade,
+                'mood': song.mood,
+                'language': song.language,
+                'bannerUrl': resolvedThumb,
+                'localCoverPath': localCover,
+              });
+            } catch (metaErr) {
+              debugPrint('Metadata save skipped (song already downloaded): $metaErr');
+            }
 
             reportProgress(0.98, '98%');
 
@@ -1206,13 +1262,17 @@ class YouTubeService {
               artist: song.subtitle,
               filePath: file.path,
               durationSecs: nativeDur > 0 ? nativeDur : 240,
-              fileSize: await file.exists() ? await file.length() : 0,
+              fileSize: fileLen,
               thumbnailUrl: localCover ?? resolvedThumb,
               description: '${song.movie} (${song.year}) • Composer: ${song.composer} • Mood: ${song.mood}',
             );
 
             await storage.addTrack(track);
-            await TasteProfiler.instance.recordDownload(song);
+            try {
+              await TasteProfiler.instance.recordDownload(song);
+            } catch (profErr) {
+              debugPrint('TasteProfiler update skipped (song already downloaded): $profErr');
+            }
 
             reportProgress(1.0, '100%');
             _emitDownloadProgress(DownloadProgressEvent(
@@ -1225,8 +1285,14 @@ class YouTubeService {
 
             return track;
           }
+        } on TimeoutException catch (nativeErr) {
+          debugPrint('Native yt-dlp timed out: $nativeErr -> Killing orphaned process $procId');
+          await killProcess(procId);
         } catch (nativeErr) {
           debugPrint('Native yt-dlp error: $nativeErr -> Falling back to pure audio stream pipeline');
+        } finally {
+          _activeNativeVideoId = null;
+          _activeNativeProgressCallback = null;
         }
       }
 
@@ -1256,6 +1322,7 @@ class YouTubeService {
           selectedVid.id,
           title: song.title,
           channel: song.subtitle,
+          skipNativeYtDlp: true,
           onProgress: reportProgress,
         );
 

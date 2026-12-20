@@ -57,8 +57,118 @@ class MainActivity: FlutterActivity() {
     private var bassBoost: BassBoost? = null
     private var virtualizer: Virtualizer? = null
 
-    private var isYtDlpInitialized = false
-    private var isYtDlpInitializing = false
+    @Volatile private var isYtDlpInitialized = false
+    @Volatile private var isYtDlpInitializing = false
+    private val ytDlpInitLock = Any()
+
+    private fun getYoutubeCookiesFile(): File = File(applicationContext.cacheDir, "ytdlp_cookies.txt")
+
+    private fun hasYoutubeAuthCookies(): Boolean {
+        return try {
+            val cookieManager = android.webkit.CookieManager.getInstance()
+            val ytCookies = listOf(
+                cookieManager.getCookie("https://www.youtube.com") ?: "",
+                cookieManager.getCookie("https://m.youtube.com") ?: "",
+                cookieManager.getCookie("https://youtube.com") ?: "",
+            ).joinToString("; ")
+            ytCookies.contains("SAPISID=") ||
+                ytCookies.contains("__Secure-3PAPISID=") ||
+                ytCookies.contains("LOGIN_INFO=") ||
+                ytCookies.contains("SID=")
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    private fun writeYoutubeCookiesFile(): String {
+        return try {
+            val cookieManager = android.webkit.CookieManager.getInstance()
+            try {
+                cookieManager.flush()
+            } catch (_: Exception) {}
+
+            val domainSources = listOf(
+                "https://www.youtube.com" to ".youtube.com",
+                "https://m.youtube.com" to ".youtube.com",
+                "https://youtube.com" to ".youtube.com",
+                "https://accounts.google.com" to ".google.com",
+                "https://www.google.com" to ".google.com",
+            )
+
+            val seen = LinkedHashMap<Pair<String, String>, String>()
+            for ((url, domain) in domainSources) {
+                val raw = cookieManager.getCookie(url) ?: continue
+                for (pair in raw.split(';')) {
+                    val trimmed = pair.trim()
+                    val eqIdx = trimmed.indexOf('=')
+                    if (eqIdx <= 0) continue
+                    val name = trimmed.substring(0, eqIdx).trim()
+                    val value = trimmed.substring(eqIdx + 1).trim()
+                    if (name.isEmpty()) continue
+                    seen[domain to name] = value
+                }
+            }
+
+            val outFile = getYoutubeCookiesFile()
+            if (seen.isEmpty()) {
+                if (outFile.exists()) outFile.delete()
+                return ""
+            }
+
+            val expiry = (System.currentTimeMillis() / 1000L) + 365L * 24L * 3600L
+            val sb = StringBuilder()
+            sb.append("# Netscape HTTP Cookie File\n")
+            sb.append("# Generated locally by Chitauri Audio Suite\n\n")
+            for ((key, value) in seen) {
+                val (domain, name) = key
+                val secure = if (name.startsWith("__Secure-") || name.startsWith("__Host-")) "TRUE" else "FALSE"
+                sb.append("$domain\tTRUE\t/\t$secure\t$expiry\t$name\t$value\n")
+            }
+            outFile.writeText(sb.toString())
+            outFile.absolutePath
+        } catch (e: Exception) {
+            Log.w("ChitauriAudio", "Failed to write cookies file: ${e.message}")
+            ""
+        }
+    }
+
+    private fun applyYtDlpRuntimeAndCookies(request: YoutubeDLRequest, useCookies: Boolean) {
+        // Enable persistent cache directory so yt-dlp reuses player scripts across songs
+        // Note: youtubedl-android 0.18.1 already injects --js-runtimes quickjs:<libqjs.so>
+        // automatically, so we don't duplicate --js-runtimes here.
+        try {
+            val cacheDir = File(applicationContext.cacheDir, "ytdlp_cache")
+            if (!cacheDir.exists()) cacheDir.mkdirs()
+            request.addOption("--cache-dir", cacheDir.absolutePath)
+        } catch (_: Exception) {}
+
+        if (useCookies) {
+            val cookiePath = writeYoutubeCookiesFile()
+            if (cookiePath.isNotEmpty()) {
+                request.addOption("--cookies", cookiePath)
+                Log.i("ChitauriAudio", "yt-dlp Pass 2: using local WebView cookies.txt")
+                return
+            }
+        }
+
+        // Fast cookieless path: android_vr / ios bypass YouTube's slow web/tv JS challenge
+        request.addOption("--extractor-args", "youtube:player_client=android_vr,ios")
+        Log.i("ChitauriAudio", "yt-dlp Pass 1: fast cookieless android_vr,ios client")
+    }
+
+    private fun ensureYtDlpInitialized() {
+        if (isYtDlpInitialized) return
+        synchronized(ytDlpInitLock) {
+            if (isYtDlpInitialized) return
+            try {
+                YoutubeDL.getInstance().init(applicationContext)
+                FFmpeg.getInstance().init(applicationContext)
+                isYtDlpInitialized = true
+            } catch (e: Exception) {
+                Log.w("ChitauriAudio", "YtDlp lazy init error: ${e.message}")
+            }
+        }
+    }
     private var ytDlpChannel: MethodChannel? = null
     private var mediaChannel: MethodChannel? = null
 
@@ -192,6 +302,31 @@ class MainActivity: FlutterActivity() {
                             result.success("")
                         }
                     }
+                    "hasYoutubeAuthCookies" -> {
+                        result.success(hasYoutubeAuthCookies())
+                    }
+                    "writeYoutubeCookiesFile" -> {
+                        CoroutineScope(Dispatchers.IO).launch {
+                            val path = writeYoutubeCookiesFile()
+                            Handler(Looper.getMainLooper()).post {
+                                result.success(path)
+                            }
+                        }
+                    }
+                    "clearYoutubeCookies" -> {
+                        CoroutineScope(Dispatchers.IO).launch {
+                            try {
+                                val f = getYoutubeCookiesFile()
+                                if (f.exists()) f.delete()
+                                val cm = android.webkit.CookieManager.getInstance()
+                                cm.removeAllCookies(null)
+                                cm.flush()
+                            } catch (_: Exception) {}
+                            Handler(Looper.getMainLooper()).post {
+                                result.success(true)
+                            }
+                        }
+                    }
                     "getPlaylistVideos" -> {
                         val playlistUrl = call.argument<String>("url")
                         if (playlistUrl.isNullOrEmpty()) {
@@ -200,26 +335,7 @@ class MainActivity: FlutterActivity() {
                         }
                         CoroutineScope(Dispatchers.IO).launch {
                             try {
-                                if (!isYtDlpInitialized) {
-                                    try {
-                                        YoutubeDL.getInstance().init(applicationContext)
-                                        FFmpeg.getInstance().init(applicationContext)
-                                        isYtDlpInitialized = true
-                                    } catch (_: Exception) {}
-                                }
-                                val userAgent = try {
-                                    android.webkit.WebSettings.getDefaultUserAgent(applicationContext)
-                                } catch (_: Exception) {
-                                    "Mozilla/5.0 (Linux; Android 14; Pixel 8 Pro Build/UD1A.230803.041) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36"
-                                }
-                                val cookies = try {
-                                    val cookieManager = android.webkit.CookieManager.getInstance()
-                                    cookieManager.getCookie("https://www.youtube.com")
-                                        ?: cookieManager.getCookie("https://m.youtube.com")
-                                        ?: ""
-                                } catch (_: Exception) {
-                                    ""
-                                }
+                                ensureYtDlpInitialized()
                                 var canonicalUrl = playlistUrl
                                 val listIdMatch = Regex("[?&]list=([a-zA-Z0-9_-]+)").find(playlistUrl)
                                 if (listIdMatch != null) {
@@ -231,11 +347,7 @@ class MainActivity: FlutterActivity() {
                                     addOption("--dump-single-json")
                                     addOption("-J")
                                     addOption("--no-check-certificates")
-                                    addOption("--user-agent", userAgent)
-                                    addOption("--extractor-args", "youtube:player_client=android_vr,ios,android")
-                                    if (cookies.isNotEmpty()) {
-                                        addOption("--add-header", "Cookie: $cookies")
-                                    }
+                                    applyYtDlpRuntimeAndCookies(this, useCookies = hasYoutubeAuthCookies())
                                 }
                                 val response = YoutubeDL.getInstance().execute(request)
                                 val jsonOut = response.out
@@ -296,15 +408,7 @@ class MainActivity: FlutterActivity() {
 
                             try {
                                 // Ensure engine initialized
-                                if (!isYtDlpInitialized) {
-                                    try {
-                                        YoutubeDL.getInstance().init(applicationContext)
-                                        FFmpeg.getInstance().init(applicationContext)
-                                        isYtDlpInitialized = true
-                                    } catch (e: Exception) {
-                                        Log.w("ChitauriAudio", "YtDlp lazy init error: ${e.message}")
-                                    }
-                                }
+                                ensureYtDlpInitialized()
 
                                 val outDirFile = File(outputDir)
                                 if (!outDirFile.exists()) {
@@ -373,119 +477,161 @@ class MainActivity: FlutterActivity() {
                                 // Hold WakeLock and post ongoing Android Foreground Notification
                                 ChitauriDownloadService.notifyDownloadStarted(applicationContext, safeBase)
 
-                                val request = YoutubeDLRequest(targetUrl).apply {
-                                    addOption("--no-check-certificates")
-                                    addOption("--force-overwrites")
-                                    addOption("--no-continue")
-                                    addOption("--no-part")
-                                    addOption("--retries", "10")
-                                    addOption("--fragment-retries", "10")
-                                    addOption("--concurrent-fragments", "4")
-                                    // Let latest updated yt-dlp choose its optimal default clients (android_vr/tv/web)
-                                    // without forcing mismatched User-Agent headers.
-
-                                    if (isYtSearch) {
-                                        addOption("--max-downloads", "1")
-                                        addOption("--match-filter", matchFilter ?: "duration > 90 & duration < 540")
-                                    } else if (!matchFilter.isNullOrEmpty()) {
-                                        addOption("--match-filter", matchFilter)
-                                    }
-
-                                    if (embedMetadata) {
-                                        addOption("--add-metadata")
-                                        try {
-                                            addOption("--embed-thumbnail")
-                                        } catch (_: Exception) {}
-                                    }
-
-                                    if (convertToMp3) {
-                                        addOption("-f", "ba[ext=m4a]/ba/b")
-                                        addOption("-x")
-                                        addOption("--audio-format", "mp3")
-                                        addOption("--postprocessor-args", "ffmpeg:-threads 4 -b:a 128k -compression_level 9 -write_xing 1")
-                                    } else {
-                                        addOption("-f", "ba[ext=m4a]/140/ba/bestaudio/best")
-                                        addOption("-x")
-                                        addOption("--audio-format", "m4a")
-                                    }
-                                    if (!isYtSearch) {
-                                        addOption("--no-playlist")
-                                    }
-                                    addOption("--no-mtime")
-                                    addOption("--no-warnings")
-                                    addOption("--socket-timeout", "30")
-                                    addOption("-o", stagingTemplate)
-                                }
-
                                 val mainHandler = Handler(Looper.getMainLooper())
                                 var lastProgressTime = 0L
+                                var lastExecError: String? = null
+                                val minValidBytes = 50000L
+                                var resultFile: File? = null
+                                var preExtractedDurationSecs = 0
 
-                                try {
-                                    YoutubeDL.getInstance().execute(request, processId) { progress, etaInSeconds, line ->
-                                        Log.d("ChitauriAudio", "yt-dlp line: $line (progress=$progress)")
-                                        val now = System.currentTimeMillis()
-                                        if (now - lastProgressTime > 150 || progress >= 100f) {
-                                            lastProgressTime = now
+                                // Pass 0 (FASTEST PRIMARY): Native NewPipeExtractor on ART (zero Python, zero QuickJS)
+                                if (!isYtSearch && !convertToMp3 && targetUrl.contains("youtube.com")) {
+                                    try {
+                                        val npRes = NewPipeAudioDownloader.downloadAudio(
+                                            url = targetUrl,
+                                            stagingDir = stagingDir,
+                                            processId = processId,
+                                            onProgress = { normProgress, pctText ->
+                                                val pctInt = (normProgress * 100).toInt()
+                                                ChitauriDownloadService.notifyDownloadProgress(applicationContext, safeBase, pctInt)
+                                                mainHandler.post {
+                                                    ytDlpChannel?.invokeMethod("onProgress", mapOf(
+                                                        "videoId" to videoId,
+                                                        "progress" to normProgress,
+                                                        "statusText" to pctText,
+                                                        "eta" to 0
+                                                    ))
+                                                }
+                                            }
+                                        )
+                                        resultFile = npRes.file
+                                        preExtractedDurationSecs = npRes.durationSecs
+                                    } catch (npEx: Exception) {
+                                        lastExecError = "NewPipe: ${npEx.message}"
+                                        Log.w("ChitauriAudio", "NewPipe Pass 0 failed -> falling back to yt-dlp: ${npEx.message}")
+                                    }
+                                }
 
-                                            val normProgress = if (progress > 0) (progress / 100.0).coerceIn(0.05, 0.95) else 0.05
-                                            val pctInt = (normProgress * 100).toInt()
-                                            val pctText = "$pctInt%"
+                                fun buildRequest(useCookies: Boolean): YoutubeDLRequest {
+                                    return YoutubeDLRequest(targetUrl).apply {
+                                        addOption("--no-check-certificates")
+                                        addOption("--force-overwrites")
+                                        addOption("--no-continue")
+                                        addOption("--no-part")
+                                        addOption("--retries", "2")
+                                        addOption("--fragment-retries", "2")
+                                        addOption("--concurrent-fragments", "4")
+                                        applyYtDlpRuntimeAndCookies(this, useCookies = useCookies)
 
-                                            ChitauriDownloadService.notifyDownloadProgress(applicationContext, safeBase, pctInt)
+                                        if (isYtSearch) {
+                                            addOption("--max-downloads", "1")
+                                            addOption("--match-filter", matchFilter ?: "duration > 90 & duration < 540")
+                                        } else if (!matchFilter.isNullOrEmpty()) {
+                                            addOption("--match-filter", matchFilter)
+                                        }
 
-                                            mainHandler.post {
-                                                ytDlpChannel?.invokeMethod("onProgress", mapOf(
-                                                    "videoId" to videoId,
-                                                    "progress" to normProgress,
-                                                    "statusText" to pctText,
-                                                    "eta" to etaInSeconds
-                                                ))
+                                        if (embedMetadata && convertToMp3) {
+                                            addOption("--add-metadata")
+                                            addOption("--embed-thumbnail")
+                                        }
+
+                                        if (convertToMp3) {
+                                            addOption("-f", "ba[ext=m4a]/ba/b")
+                                            addOption("-x")
+                                            addOption("--audio-format", "mp3")
+                                            addOption("--postprocessor-args", "ffmpeg:-threads 4 -b:a 128k -compression_level 9 -write_xing 1")
+                                        } else {
+                                            // Fast mode: save native audio container directly with zero FFmpeg transcode/remux
+                                            addOption("-f", "ba[ext=m4a]/140/ba[ext=webm]/bestaudio/best")
+                                        }
+                                        if (!isYtSearch) {
+                                            addOption("--no-playlist")
+                                        }
+                                        addOption("--no-mtime")
+                                        addOption("--no-warnings")
+                                        addOption("--socket-timeout", "12")
+                                        addOption("-o", stagingTemplate)
+                                    }
+                                }
+
+                                fun runYtDlp(useCookies: Boolean) {
+                                    val req = buildRequest(useCookies)
+                                    try {
+                                        YoutubeDL.getInstance().execute(req, processId) { progress, etaInSeconds, line ->
+                                            Log.d("ChitauriAudio", "yt-dlp line: $line (progress=$progress)")
+                                            val now = System.currentTimeMillis()
+                                            if (now - lastProgressTime > 150 || progress >= 100f) {
+                                                lastProgressTime = now
+
+                                                val normProgress = if (progress > 0) (progress / 100.0).coerceIn(0.05, 0.95) else 0.05
+                                                val pctInt = (normProgress * 100).toInt()
+                                                val pctText = "$pctInt%"
+
+                                                ChitauriDownloadService.notifyDownloadProgress(applicationContext, safeBase, pctInt)
+
+                                                mainHandler.post {
+                                                    ytDlpChannel?.invokeMethod("onProgress", mapOf(
+                                                        "videoId" to videoId,
+                                                        "progress" to normProgress,
+                                                        "statusText" to pctText,
+                                                        "eta" to etaInSeconds
+                                                    ))
+                                                }
                                             }
                                         }
-                                    }
-                                } catch (execEx: Exception) {
-                                    val msg = execEx.message ?: ""
-                                    if (msg.contains("101") || msg.contains("MaxDownloadsReached") || msg.contains("max-downloads")) {
-                                        Log.i("ChitauriAudio", "yt-dlp reached max-downloads (code 101), inspecting staging output...")
-                                    } else {
-                                        Log.w("ChitauriAudio", "yt-dlp execution exception: ${execEx.message}")
+                                    } catch (execEx: Exception) {
+                                        val msg = execEx.message ?: "Unknown yt-dlp error"
+                                        if (msg.contains("101") || msg.contains("MaxDownloadsReached") || msg.contains("max-downloads")) {
+                                            Log.i("ChitauriAudio", "yt-dlp reached max-downloads (code 101), inspecting staging output...")
+                                        } else {
+                                            lastExecError = msg
+                                            Log.w("ChitauriAudio", "yt-dlp execution exception (useCookies=$useCookies): $msg")
+                                        }
                                     }
                                 }
 
-                                Log.d("ChitauriAudio", "yt-dlp execute complete for $processId. Inspecting stagingDir: ${stagingDir.listFiles()?.joinToString { "${it.name} (${it.length()})" }}")
-
-                                // Locate completed file deterministically via processId prefix (minimum 500 KB to avoid corrupted fragments)
-                                val minValidBytes = 500000L
-                                var resultFile: File? = File(stagingDir, "${processId}.mp3")
-                                if (resultFile?.exists() != true || resultFile.length() < minValidBytes) {
-                                    val m4aCandidate = File(stagingDir, "${processId}.m4a")
-                                    if (m4aCandidate.exists() && m4aCandidate.length() >= minValidBytes) {
-                                        resultFile = m4aCandidate
-                                    }
-                                }
-                                if (resultFile?.exists() != true || resultFile.length() < minValidBytes) {
+                                fun findValidOutput(): File? {
+                                    val mp3 = File(stagingDir, "${processId}.mp3")
+                                    if (mp3.exists() && mp3.length() >= minValidBytes) return mp3
+                                    val m4a = File(stagingDir, "${processId}.m4a")
+                                    if (m4a.exists() && m4a.length() >= minValidBytes) return m4a
                                     val candidates = stagingDir.listFiles { _, name ->
                                         name.startsWith(processId) &&
-                                        !name.endsWith(".part") &&
-                                        !name.endsWith(".ytdl") &&
-                                        !name.endsWith(".tmp")
+                                            !name.endsWith(".part") &&
+                                            !name.endsWith(".ytdl") &&
+                                            !name.endsWith(".tmp")
                                     }
                                     if (!candidates.isNullOrEmpty()) {
-                                        // Strongly prioritize true audio (.mp3, .m4a) over any video files
                                         candidates.sortByDescending { file ->
                                             val audioBonus = if (file.name.endsWith(".mp3") || file.name.endsWith(".m4a")) 1000000000L else 0L
                                             audioBonus + file.length()
                                         }
-                                        resultFile = candidates.firstOrNull { it.length() >= minValidBytes }
+                                        return candidates.firstOrNull { it.length() >= minValidBytes }
                                     }
+                                    return null
                                 }
+
+                                // Pass 1: Fast cookieless android_vr,ios client (bypasses slow QuickJS challenge)
+                                if (resultFile == null) {
+                                    runYtDlp(useCookies = false)
+                                    resultFile = findValidOutput()
+                                }
+
+                                // Pass 2: Only if Pass 1 failed and user is signed in, retry with real WebView cookies.txt
+                                if (resultFile == null && hasYoutubeAuthCookies()) {
+                                    Log.i("ChitauriAudio", "Pass 1 produced no valid output; retrying with WebView cookies.txt")
+                                    runYtDlp(useCookies = true)
+                                    resultFile = findValidOutput()
+                                }
+
+                                Log.d("ChitauriAudio", "downloadMp3 complete for $processId. Inspecting stagingDir: ${stagingDir.listFiles()?.joinToString { "${it.name} (${it.length()})" }}")
 
                                 if (resultFile != null && resultFile.exists() && resultFile.length() >= minValidBytes) {
                                     val finalExt = resultFile.extension.ifEmpty { if (convertToMp3) "mp3" else "m4a" }
                                     val destFile = File(outDirFile, "${safeBase}.$finalExt")
 
                                     // Extract true audio duration from file header using Android native OS
-                                    var trackDurationSecs = 0
+                                    var trackDurationSecs = preExtractedDurationSecs
                                     try {
                                         val retriever = android.media.MediaMetadataRetriever()
                                         retriever.setDataSource(resultFile.absolutePath)
@@ -524,8 +670,9 @@ class MainActivity: FlutterActivity() {
                                         ))
                                     }
                                 } else {
+                                    val detail = lastExecError?.let { ": $it" } ?: ""
                                     mainHandler.post {
-                                        result.error("DOWNLOAD_FAILED", "Output file not found in staging or smaller than 500 KB", null)
+                                        result.error("DOWNLOAD_FAILED", "Output file not found in staging or smaller than 50 KB$detail", null)
                                     }
                                 }
                             } catch (e: Exception) {
